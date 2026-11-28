@@ -4,6 +4,7 @@ from reciters import pick, RECITERS
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
+from fb_image import post_facebook_ayah
 
 def is_prayer_video_slot():
     slot = os.environ.get("SLOT", "")
@@ -65,8 +66,12 @@ def is_prayer_video_slot():
 p = json.load(open("progress.json"))
 n = p.get("n", 0)
 rc = pick(n)
-video, title, nxt = make_chunk(p["surah"], p["ayah"], rc)
-print("Made:", title)
+slot_type = os.environ.get("SLOT_TYPE", "video")
+if slot_type == "fb_image":
+    video, title, nxt = None, "", None
+else:
+    video, title, nxt = make_chunk(p["surah"], p["ayah"], rc)
+print("Made:", title or f"Facebook Quran image {p['surah']}:{p['ayah']}")
 
 # --- وضع التجربة ---
 if os.environ.get("TEST_MODE") == "true":
@@ -114,13 +119,20 @@ fb_ok = False
 pid, tok = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
 if pid and tok:
     try:
-        g = f"https://graph.facebook.com/v21.0/{pid}/video_reels"
-        s = requests.post(g, data={"upload_phase": "start", "access_token": tok}).json()
-        data = open(video, "rb").read()
-        requests.post(s["upload_url"], data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
-        requests.post(g, data={"upload_phase": "finish", "video_id": s["video_id"], "video_state": "PUBLISHED", "description": title + "\n\n#قرآن #shorts", "access_token": tok})
-        print("Facebook OK")
-        fb_ok = True
+        if slot_type == "fb_image":
+            os.makedirs("work", exist_ok=True)
+            from bg import make_bg
+            background, _ = make_bg(p["surah"] * 7 + p["ayah"], "work")
+            photo_id, nxt = post_facebook_ayah(pid, tok, p["surah"], p["ayah"], background, "font.ttf", "work/fb_ayah.jpg")
+            fb_ok = True
+        else:
+            g = f"https://graph.facebook.com/v21.0/{pid}/video_reels"
+            start = requests.post(g, data={"upload_phase": "start", "access_token": tok}).json()
+            data = open(video, "rb").read()
+            requests.post(start["upload_url"], data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
+            requests.post(g, data={"upload_phase": "finish", "video_id": start["video_id"], "video_state": "PUBLISHED", "description": title + "\n\n#قرآن #shorts", "access_token": tok})
+            print("Facebook OK")
+            fb_ok = True
     except Exception as e:
         print(f"❌ Facebook Upload Failed: {e}")
 else:
@@ -136,7 +148,8 @@ if yt_id or fb_ok:
     except Exception:
         st = {"log": []}
     st["log"].append({"t": datetime.datetime.utcnow().isoformat() + "Z",
-        "title": title, "reciter": reciter_name, "yt": yt_id or "N/A"})
+        "title": title or f"FB Quran image {p['surah']}:{p['ayah']}", "reciter": reciter_name,
+        "yt": yt_id or "N/A", "fb": photo_id if slot_type == "fb_image" else ("video" if fb_ok else None)})
     st["next"] = {"surah": nxt["surah"], "ayah": nxt["ayah"]}
     st["slots"] = (st.get("slots", []) + [os.environ.get("SLOT", "")])[-60:]
     json.dump(st, open("stats.json", "w"), ensure_ascii=False)

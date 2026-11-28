@@ -5,7 +5,7 @@
   },
   {
     "time": "05:00",
-    "type": "post"
+    "type": "fb_image"
   },
   {
     "time": "05:30",
@@ -17,7 +17,7 @@
   },
   {
     "time": "12:00",
-    "type": "post"
+    "type": "fb_image"
   },
   {
     "time": "12:30",
@@ -29,7 +29,7 @@
   },
   {
     "time": "15:30",
-    "type": "post"
+    "type": "fb_image"
   },
   {
     "time": "16:00",
@@ -37,7 +37,7 @@
   },
   {
     "time": "16:20",
-    "type": "post"
+    "type": "fb_image"
   },
   {
     "time": "17:00",
@@ -45,7 +45,7 @@
   },
   {
     "time": "18:30",
-    "type": "post"
+    "type": "fb_image"
   },
   {
     "time": "19:00",
@@ -57,7 +57,7 @@
   },
   {
     "time": "21:00",
-    "type": "post"
+    "type": "fb_image"
   },
   {
     "time": "21:30",
