@@ -1,10 +1,40 @@
-import json, os, datetime, requests, sys
+import json, os, datetime, requests, sys, shutil, subprocess, time
 from make import make_chunk
 from reciters import pick, RECITERS
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
-from fb_image import post_facebook_ayah
+from fb_image import render_ayah_image, post_facebook_image
+from ig import publish_image, publish_reel
+
+def publish_image_asset(image_path, surah, ayah):
+    """Commit a unique public JPEG so Meta can fetch it from raw.githubusercontent.com."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if repo != "zahrarj587-tech/quran-shorts":
+        raise RuntimeError("Expected public quran-shorts repository context")
+    branch = os.environ.get("GITHUB_REF_NAME", "main")
+    slot_key = os.environ.get("SLOT", f"manual-{int(time.time())}").replace(":", "-")
+    rel = f"instagram_images/{slot_key}_ayah_{surah}_{ayah}.jpg"
+    os.makedirs(os.path.dirname(rel), exist_ok=True)
+    shutil.copyfile(image_path, rel)
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+    subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=True)
+    subprocess.run(["git", "add", rel], check=True)
+    staged = subprocess.run(["git", "diff", "--cached", "--quiet"], check=False).returncode != 0
+    if staged:
+        subprocess.run(["git", "commit", "-m", f"Add Instagram image {surah}:{ayah}"], check=True)
+        subprocess.run(["git", "push", "origin", f"HEAD:{branch}"], check=True)
+    url = f"https://raw.githubusercontent.com/{repo}/{branch}/{rel}"
+    for attempt in range(5):
+        try:
+            r = requests.get(url, timeout=20)
+            if r.status_code == 200 and "image" in r.headers.get("content-type", "") and r.content:
+                return url
+        except Exception as e:
+            print("Instagram public image check:", e)
+        time.sleep(3)
+    raise RuntimeError("Public Instagram image URL did not become fetchable")
+
 
 def is_prayer_video_slot():
     slot = os.environ.get("SLOT", "")
@@ -81,6 +111,16 @@ if os.environ.get("TEST_MODE") == "true":
 # جلب اسم القارئ وعمل هاشتاج منه
 reciter_name = RECITERS.get(rc, rc)
 reciter_hashtag = "#" + reciter_name.replace(" ", "_")
+image_path = "work/fb_ayah.jpg"
+image_caption = None
+if slot_type == "fb_image":
+    try:
+        os.makedirs("work", exist_ok=True)
+        from bg import make_bg
+        background, _ = make_bg(p["surah"] * 7 + p["ayah"], "work")
+        image_caption, nxt = render_ayah_image(p["surah"], p["ayah"], background, "font.ttf", image_path)
+    except Exception as e:
+        print(f"❌ Quran image render failed: {e}")
 
 # 1. يوتيوب (في بلوك منفصل عشان لو فشل ميقفش الباقي)
 yt_id = None
@@ -116,15 +156,16 @@ else:
 
 # 2. فيسبوك (في بلوك منفصل)
 fb_ok = False
+photo_id = None
 pid, tok = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
 if pid and tok:
     try:
         if slot_type == "fb_image":
-            os.makedirs("work", exist_ok=True)
-            from bg import make_bg
-            background, _ = make_bg(p["surah"] * 7 + p["ayah"], "work")
-            photo_id, nxt = post_facebook_ayah(pid, tok, p["surah"], p["ayah"], background, "font.ttf", "work/fb_ayah.jpg")
-            fb_ok = True
+            if image_caption:
+                photo_id = post_facebook_image(pid, tok, image_path, image_caption)
+                fb_ok = True
+            else:
+                print("Facebook image skipped: image render failed.")
         else:
             g = f"https://graph.facebook.com/v21.0/{pid}/video_reels"
             start = requests.post(g, data={"upload_phase": "start", "access_token": tok}).json()
@@ -138,8 +179,23 @@ if pid and tok:
 else:
     print("Facebook skipped (No keys).")
 
+# 3. Instagram is isolated: its failure must not stop YouTube or Facebook.
+ig_media_id = None
+try:
+    if slot_type == "fb_image":
+        if image_caption and os.environ.get("IG_ACCESS_TOKEN", "").strip():
+            public_url = publish_image_asset(image_path, p["surah"], p["ayah"])
+            ig_media_id = publish_image(public_url, image_caption)
+        elif not os.environ.get("IG_ACCESS_TOKEN", "").strip():
+            print("Instagram: no token, skipped")
+    else:
+        reel_caption = f"{title}\n\n🎙️ بصوت الشيخ: {reciter_name}\n\n#قرآن #المصحف {reciter_hashtag}"
+        ig_media_id = publish_reel(video, reel_caption)
+except Exception as e:
+    print(f"❌ Instagram upload failed: {e}")
+
 # 3. تحديث التقدم (بنحدثه طالما تم الرفع على منصة واحدة على الأقل)
-if yt_id or fb_ok:
+if yt_id or fb_ok or ig_media_id:
     nxt["n"] = n + 1
     json.dump(nxt, open("progress.json", "w"))
 
@@ -149,7 +205,8 @@ if yt_id or fb_ok:
         st = {"log": []}
     st["log"].append({"t": datetime.datetime.utcnow().isoformat() + "Z",
         "title": title or f"FB Quran image {p['surah']}:{p['ayah']}", "reciter": reciter_name,
-        "yt": yt_id or "N/A", "fb": photo_id if slot_type == "fb_image" else ("video" if fb_ok else None)})
+        "yt": yt_id or "N/A", "fb": photo_id if slot_type == "fb_image" else ("video" if fb_ok else None),
+        "ig": ig_media_id or "N/A"})
     st["next"] = {"surah": nxt["surah"], "ayah": nxt["ayah"]}
     st["slots"] = (st.get("slots", []) + [os.environ.get("SLOT", "")])[-60:]
     json.dump(st, open("stats.json", "w"), ensure_ascii=False)

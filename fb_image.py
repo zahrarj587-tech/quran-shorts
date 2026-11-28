@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageOps
 W,H=1080,1350
 GOLD,WHITE=(212,175,55),(255,255,255)
 DIGITS=str.maketrans("0123456789","٠١٢٣٤٥٦٧٨٩")
-def post_facebook_ayah(page_id,token,surah,ayah,background,font_path,image_path):
+def render_ayah_image(surah,ayah,background,font_path,image_path):
     url=f"https://api.alquran.cloud/v1/ayah/{surah}:{ayah}/editions/quran-uthmani,ar.muyassar"
     r=requests.get(url,timeout=20); r.raise_for_status(); data=r.json()
     if data.get("status")!="OK" or len(data.get("data",[]))<2: raise ValueError("Quran text or tafsir unavailable")
@@ -27,10 +27,16 @@ def post_facebook_ayah(page_id,token,surah,ayah,background,font_path,image_path)
     for line in lines: d.text((W//2,y),line,font=f,fill=WHITE,anchor="mm",direction="rtl",align="center"); y+=step
     d.text((W//2,H-100),"المصحف",font=tf,fill=(220,195,130),anchor="mm",direction="rtl"); img.convert("RGB").save(image_path,"JPEG",quality=94,optimize=True)
     caption=f"{verse['surah']['name']}، الآية {num}\n\n📝 التفسير الميسر:\n{tafsir['text']}\n\n#القرآن_الكريم #المصحف"
+    nxt=(surah,ayah+1)
+    if ayah==verse["surah"]["numberOfAyahs"]: nxt=(surah+1,1) if surah<114 else (1,1)
+    return caption,{"surah":nxt[0],"ayah":nxt[1]}
+
+def post_facebook_image(page_id,token,image_path,caption):
     with open(image_path,"rb") as photo: r=requests.post(f"https://graph.facebook.com/v27.0/{page_id}/photos",data={"caption":caption,"published":"true","access_token":token},files={"source":(os.path.basename(image_path),photo,"image/jpeg")},timeout=120)
     r.raise_for_status(); photo_id=r.json().get("id")
     if not photo_id: raise ValueError("Facebook returned no photo ID")
-    nxt=(surah,ayah+1)
-    if ayah==verse["surah"]["numberOfAyahs"]: nxt=(surah+1,1) if surah<114 else (1,1)
-    return photo_id,{"surah":nxt[0],"ayah":nxt[1]}
+    return photo_id
 
+def post_facebook_ayah(page_id,token,surah,ayah,background,font_path,image_path):
+    caption,nxt=render_ayah_image(surah,ayah,background,font_path,image_path)
+    return post_facebook_image(page_id,token,image_path,caption),nxt

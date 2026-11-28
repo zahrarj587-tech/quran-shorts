@@ -184,3 +184,37 @@ def publish_reel(video_path, description):
     except Exception as e:
         print("Instagram error:", e)
     return None
+
+
+def publish_image(image_url, description):
+    """Publish one JPEG image from a publicly reachable URL."""
+    if not IG_TOK:
+        print("Instagram: no token, skipped")
+        return None
+    try:
+        ig_id = _ig_id()
+        if not ig_id:
+            return None
+        cap = _caption(description)
+        c = requests.post(
+            f"{API}/{ig_id}/media",
+            data={"image_url": image_url, "caption": cap,
+                  "access_token": IG_TOK},
+            timeout=60,
+        ).json()
+        cid = c.get("id")
+        if not cid:
+            print("IG image container rejected:", c)
+            return None
+        p = requests.post(
+            f"{API}/{ig_id}/media_publish",
+            data={"creation_id": cid, "access_token": IG_TOK},
+            timeout=60,
+        ).json()
+        if p.get("id"):
+            print("Instagram image OK:", p["id"])
+            return p["id"]
+        print("IG image publish rejected:", p)
+    except Exception as e:
+        print("Instagram image error:", e)
+    return None
