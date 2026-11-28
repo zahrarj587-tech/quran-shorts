@@ -9,10 +9,24 @@ def render_ayah_image(surah,ayah,background,font_path,image_path):
     if data.get("status")!="OK" or len(data.get("data",[]))<2: raise ValueError("Quran text or tafsir unavailable")
     verse,tafsir=data["data"][:2]
     if verse.get("numberInSurah")!=ayah or not verse.get("text") or not tafsir.get("text"): raise ValueError("Quran text or tafsir mismatch")
+    surah_name=verse["surah"]["name"]
+    text=verse["text"].strip()
+    if surah not in (1,9) and ayah==1:
+        words=text.split()
+        basmala_prefix=("بِسْمِ", "ٱللَّهِ", "ٱلرَّحْمَٰنِ", "ٱلرَّحِيمِ")
+        if len(words)>=4 and tuple(words[:4])==basmala_prefix:
+            text=" ".join(words[4:]).strip()
+        elif text.startswith("بِسْمِ"):
+            raise ValueError("Unexpected basmala text; refusing to render an incorrect first ayah")
+        if not text: raise ValueError("First ayah text is empty after removing basmala")
     img=ImageOps.fit(Image.open(background).convert("RGB"),(W,H)); img=ImageEnhance.Brightness(img).enhance(.38).convert("RGBA"); d=ImageDraw.Draw(img)
     d.rectangle((30,30,W-30,H-30),outline=GOLD,width=5); d.rectangle((50,50,W-50,H-50),outline=(190,155,55),width=2)
-    tf=ImageFont.truetype(font_path,44,layout_engine=ImageFont.Layout.RAQM); num=str(ayah).translate(DIGITS); text=verse["text"].strip()+f" ﴿{num}﴾"
-    d.text((W//2,135),verse["surah"]["name"],font=tf,fill=GOLD,anchor="mm",direction="rtl"); layout=None
+    title_font=ImageFont.truetype(font_path,44,layout_engine=ImageFont.Layout.RAQM)
+    title_clean=surah_name.replace("سُورَةُ","").replace("سورة","").strip(); title_text=f"سُورَةُ {title_clean}"
+    title_w=d.textlength(title_text,font=title_font,direction="rtl")
+    d.ellipse((W//2-title_w/2-48,85,W//2+title_w/2+48,185),outline=GOLD,width=3)
+    d.text((W//2,135),title_text,font=title_font,fill=GOLD,anchor="mm",direction="rtl")
+    num=str(ayah).translate(DIGITS); text=text+f" ﴿{num}﴾"; layout=None
     for size in range(68,29,-2):
         f=ImageFont.truetype(font_path,size,layout_engine=ImageFont.Layout.RAQM); lines=[]; cur=""
         for word in text.split():
@@ -25,8 +39,10 @@ def render_ayah_image(surah,ayah,background,font_path,image_path):
     if layout is None: raise ValueError("Ayah does not fit image")
     f,lines,step=layout; y=265+(970-len(lines)*step)//2
     for line in lines: d.text((W//2,y),line,font=f,fill=WHITE,anchor="mm",direction="rtl",align="center"); y+=step
-    d.text((W//2,H-100),"المصحف",font=tf,fill=(220,195,130),anchor="mm",direction="rtl"); img.convert("RGB").save(image_path,"JPEG",quality=94,optimize=True)
-    caption=f"{verse['surah']['name']}، الآية {num}\n\n📝 التفسير الميسر:\n{tafsir['text']}\n\n#القرآن_الكريم #المصحف"
+    logo_font=ImageFont.truetype(font_path,44,layout_engine=ImageFont.Layout.RAQM)
+    d.text((W//2,H-100),"المصحف | Almushaf",font=logo_font,fill=(220,195,130),anchor="mm")
+    img.convert("RGB").save(image_path,"JPEG",quality=94,optimize=True)
+    caption=f"{surah_name}، الآية {num}\n\n📝 التفسير الميسر:\n{tafsir['text']}\n\n#القرآن_الكريم #المصحف"
     nxt=(surah,ayah+1)
     if ayah==verse["surah"]["numberOfAyahs"]: nxt=(surah+1,1) if surah<114 else (1,1)
     return caption,{"surah":nxt[0],"ayah":nxt[1]}
