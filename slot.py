@@ -1,6 +1,7 @@
 import json, os, datetime
+from zoneinfo import ZoneInfo
 
-now = datetime.datetime.utcnow() + datetime.timedelta(hours=2) # توقيت مصر
+now = datetime.datetime.now(ZoneInfo("Africa/Cairo"))
 today = now.strftime("%Y-%m-%d")
 
 slots = []
