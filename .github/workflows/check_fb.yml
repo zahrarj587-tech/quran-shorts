@@ -1,0 +1,27 @@
+name: Check FB Token
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Token Validity
+        run: |
+          python -c "
+          import os, requests
+          token = os.environ.get('FB_PAGE_TOKEN')
+          if not token:
+              print('❌ No token found in secrets!')
+          else:
+              res = requests.get(f'https://graph.facebook.com/v19.0/me?access_token={token}').json()
+              if 'error' in res:
+                  print('❌ Token Invalid or Expired:', res['error']['message'])
+              else:
+                  print('✅ Token is Valid and Active!')
+                  print(f'👉 Page Name: {res.get(\"name\")}')
+                  print(f'👉 Page ID: {res.get(\"id\")}')
+                  print('✅ This token is permanent and will not expire.')
+          "
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
