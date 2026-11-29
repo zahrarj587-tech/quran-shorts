@@ -211,8 +211,15 @@ def get_ayahs(surah):
 
 def build_title(surah_name, reciter, first, last):
     name = surah_name.replace("سُورَةُ", "").replace("سورة", "").strip()
-    rng = f"({first}-{last})" if first != last else f"({first})"
-    return f"سورة {name} {rng} | {RECITERS[reciter]}"
+    rng = f"{first}-{last}" if first != last else f"{first}"
+    reader = RECITERS[reciter]
+    styles = (
+        f"تلاوة خاشعة من سورة {name}، الآيات {rng} | {reader}",
+        f"آيات من سورة {name} ({rng}) بصوت {reader}",
+        f"من سورة {name}، الآيات {rng} | القارئ {reader}",
+        f"سورة {name} ({rng}) | تلاوة بصوت {reader}",
+    )
+    return styles[(int(first) + int(last) + len(name)) % len(styles)]
 
 def make_chunk(surah, start_ayah, reciter=RECITER):
     os.makedirs(WORK, exist_ok=True)
