@@ -168,7 +168,11 @@ if pid and tok:
                 print("Facebook image skipped: image render failed.")
         else:
             g = f"https://graph.facebook.com/v21.0/{pid}/video_reels"
-            start = requests.post(g, data={"upload_phase": "start", "access_token": tok}).json()
+            start_response = requests.post(g, data={"upload_phase": "start", "access_token": tok})
+            start = start_response.json()
+            if not start.get("upload_url"):
+                print("Facebook Reel start failed:", start_response.status_code, start)
+                raise RuntimeError("Facebook Reel start response missing upload_url")
             data = open(video, "rb").read()
             requests.post(start["upload_url"], data=data, headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(len(data))})
             requests.post(g, data={"upload_phase": "finish", "video_id": start["video_id"], "video_state": "PUBLISHED", "description": title + "\n\n#قرآن #shorts", "access_token": tok})

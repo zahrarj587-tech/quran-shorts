@@ -147,6 +147,12 @@ def publish_reel(video_path, description):
         if not ig_id:
             return None
         path = _faststart(video_path)
+        probe = subprocess.run(
+            ["ffprobe", "-v", "error", "-show_entries",
+             "format=duration,size:stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate",
+             "-of", "json", path], capture_output=True, text=True, check=False,
+        )
+        print("IG final file ffprobe:", probe.stdout.strip() or probe.stderr.strip())
         cap = _caption(description)
         cid = _container_upload(ig_id, path, cap)
         if not cid:
@@ -159,17 +165,18 @@ def publish_reel(video_path, description):
                 return None
         for _ in range(40):
             time.sleep(15)
-            s = requests.get(
+            poll = requests.get(
                 f"{API}/{cid}",
-                params={"fields": "status_code", "access_token": IG_TOK},
+                params={"fields": "status,status_code", "access_token": IG_TOK},
                 timeout=30,
-            ).json()
+            )
+            s = {"http_status": poll.status_code, **poll.json()}
             code = s.get("status_code")
             print("IG status:", code)
             if code == "FINISHED":
                 break
             if code in ("ERROR", "EXPIRED"):
-                print("IG processing failed:", s)
+                print("IG processing failed; container:", cid, "response:", s)
                 return None
         else:
             print("IG processing took too long")
