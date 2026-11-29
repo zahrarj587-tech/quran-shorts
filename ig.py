@@ -24,7 +24,9 @@ def _faststart(path):
     out = path.replace(".mp4", "_ig.mp4")
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-i", path,
-         "-c", "copy", "-movflags", "+faststart", out],
+         "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p",
+         "-r", "30", "-c:a", "aac", "-ar", "44100", "-b:a", "128k",
+         "-movflags", "+faststart", out],
         check=False,
     )
     return out if os.path.exists(out) else path
