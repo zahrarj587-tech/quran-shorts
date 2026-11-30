@@ -30,12 +30,26 @@ svg{width:100%;height:auto;display:block}
 .tt{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}.tt div{background:rgba(255,255,255,.04);border-radius:12px;padding:10px;text-align:center}.tt b{display:block;font-size:20px;color:#25f4ee;font-family:"DejaVu Sans",sans-serif}.tt small{color:var(--mut);font-size:12px}
 .sb{display:flex;gap:8px;margin-bottom:10px}.sb span{padding:5px 14px;border-radius:99px;border:1px solid var(--line);font-size:13px;cursor:pointer;color:var(--mut)}.sb span.on{background:#25f4ee;color:#042;border-color:#25f4ee}
 .v{padding:10px 0;border-top:1px solid rgba(255,255,255,.07)}.v .t{font-size:14px;margin-bottom:6px}.v .m{display:flex;gap:16px;font-size:12px;color:var(--mut);font-family:"DejaVu Sans",sans-serif;flex-wrap:wrap}.v .m b{color:#fff}.v .br{height:5px;border-radius:5px;background:linear-gradient(90deg,#25f4ee,#fe2c55);margin-top:6px}
-@media(max-width:800px){.tt{grid-template-columns:repeat(2,1fr)}}.fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;border-radius:inherit;pointer-events:none}.me>*:not(.fx),.pn .hd>*:not(.fx){position:relative;z-index:1}.me{overflow:hidden}.pn .hd{position:relative;overflow:hidden;border-radius:14px;padding:14px}.me .st b,.me h3{text-shadow:0 1px 8px #000a}</style></head><body><div class="stars"></div><div class="wrap">
+@media(max-width:800px){.tt{grid-template-columns:repeat(2,1fr)}}.fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;border-radius:inherit;pointer-events:none}.me>*:not(.fx),.pn .hd>*:not(.fx){position:relative;z-index:1}.me{overflow:hidden}.pn .hd{position:relative;overflow:hidden;border-radius:14px;padding:14px}.me .st b,.me h3{text-shadow:0 1px 8px #000a}
+.mg{margin-top:34px}.mg h2{color:var(--gold)}.mgtop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.all{display:flex;align-items:center;gap:12px;padding:12px 22px 12px 14px;border:0;border-radius:14px;background:linear-gradient(135deg,#f3dba0,#c9972f);color:#1a1405;font:700 16px inherit;cursor:pointer;box-shadow:0 6px 24px #d9b25f33;font-family:inherit}.all:hover{filter:brightness(1.07)}
+.mgnote{font-size:12px;color:var(--mut);flex:1;min-width:220px}
+.bots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.bot .hd2{display:flex;align-items:center;gap:10px;margin-bottom:6px}.bot .hd2 b{font-size:17px}.logos{display:flex;gap:6px;margin-inline-start:auto}.logos svg{width:26px;height:26px;display:block}
+.act{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.07);font-size:14px}.act .d{font-size:12px;color:var(--mut)}.act .s{font-size:11px;margin-inline-start:auto;color:var(--mut);white-space:nowrap}.s.ok{color:#6fd3a0}.s.bad{color:#ff8a7a}
+.run{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);background:rgba(217,178,95,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:none;transition:.15s}.run:hover{background:var(--gold)}.run:hover svg path{fill:#1a1405}.run svg{width:16px;height:16px;margin-inline-start:2px}.run svg path{fill:var(--gold2)}
+.mgm{font-size:12px;margin-top:12px;color:var(--mut)}.mgm a,.mgm span.l{color:var(--gold);cursor:pointer;text-decoration:underline}
+#cl{display:none;position:fixed;inset:0;z-index:10;background:rgba(3,6,12,.86);padding:20px;overflow:auto}#cl.on{display:block}#cl .pn{max-width:520px}
+.st1{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.07)}.st1 a{color:var(--gold2);text-decoration:none}
+@media(max-width:800px){.bots{grid-template-columns:1fr}}</style></head><body><div class="stars"></div><div class="wrap">
 <header><h1>لوحة الإحصائيات<small>كل المشاهدات والمشتركين، لكل منصة ولكل قناة</small></h1><span class="badge" id="upd">...</span></header>
 <div class="kpis" id="kpis"></div>
 <h2>حسب المنصة والقناة</h2><div class="grid" id="cards"></div>
 <h2>آخر فيديوهات يوتيوب (المصحف)</h2><div class="card" id="vids"></div>
 <h2>نمو المشتركين</h2><div class="card"><svg id="ch" viewBox="0 0 700 200"></svg><div id="chn" style="color:var(--mut);font-size:12px;margin-top:6px"></div></div>
+<div class="mg"><h2>إدارة البوتات</h2>
+<div class="mgtop"><button class="all" id="allbtn" type="button"><svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1a1405"/><path d="M9.5 7.5v9l7-4.5z" fill="#f3dba0"/></svg>شغّل الكل مرة واحدة</button><div class="mgnote" id="mgnote"></div></div>
+<div class="bots" id="bots"></div><div class="mgm" id="mgm"></div></div>
+<div id="cl" onclick="if(event.target==this)this.classList.remove('on')"><div class="pn" id="clp"></div></div>
 <h2 style="margin-top:34px;color:#25f4ee">حسابي الشخصي</h2><div class="me" id="me" onclick="openTT()"></div><div id="ov" onclick="if(event.target==this)closeTT()"><div class="pn" id="pn"></div></div>
 <p style="color:var(--mut);font-size:12px;margin-top:24px">الأرقام من الصفحات العامة. يوتيوب بيقرّب المشتركين، ومشاهدات القناة الكلية مش ظاهرة علنًا فبنعرض مشاهدات آخر 15 فيديو. تيك توك وأي كارت واقف بيتحدث يدويًا من manual.json.</p>
 </div><script>
@@ -71,6 +85,36 @@ FX.forEach(function(o){if(!o.vis||!o.w)return;var x=o.x,w=o.w,h=o.h;x.clearRect(
 [[.18,'37,244,238',.0],[.82,'254,44,85',2.1],[.5,'110,90,255',4.2]].forEach(function(b,i){var cx=w*(b[0]+.16*Math.sin(t*.35+b[2])),cy=h*(.5+.32*Math.cos(t*.27+b[2]*1.3)),r=Math.max(w,h)*(.42+.06*Math.sin(t*.5+i));var g=x.createRadialGradient(cx,cy,0,cx,cy,r);g.addColorStop(0,'rgba('+b[1]+',.34)');g.addColorStop(1,'rgba('+b[1]+',0)');x.fillStyle=g;x.fillRect(0,0,w,h)});
 o.p.forEach(function(p){var px=((p.r*w+t*p.s*18*p.z)%(w+20))-10,py=h*(.5+.42*Math.sin(p.a+t*p.s));x.fillStyle='rgba(255,255,255,'+(.25+.25*Math.sin(t*p.z+p.a))+')';x.beginPath();x.arc(px,py,p.z*.9,0,6.283);x.fill()})})}
 if(!RM)requestAnimationFrame(frame);else setTimeout(function(){frame(1e5)},50);
+
+/* ===== bot management ===== */
+var LG={yt:'<svg viewBox="0 0 24 24"><rect x="1" y="4.5" width="22" height="15" rx="4.5" fill="#ff0000"/><path d="M10 9v6l5.2-3z" fill="#fff"/></svg>',
+fb:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11.5" fill="#1877f2"/><path d="M13.3 20v-6.4h2.2l.4-2.6h-2.6V9.4c0-.8.3-1.3 1.4-1.3h1.3V5.8c-.2 0-1-.1-1.9-.1-2 0-3.3 1.2-3.3 3.4V11H8.600v2.600h2.200V20z" fill="#fff"/></svg>',
+ig:'<svg viewBox="0 0 24 24"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.500" fill="url(#igg)"/><rect x="5.500" y="5.500" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.700"/><circle cx="12" cy="12" r="3.100" fill="none" stroke="#fff" stroke-width="1.700"/><circle cx="16.300" cy="7.700" r="1" fill="#fff"/></svg>',
+sp:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11.500" fill="#2a2f3d"/><path d="M8 12l3 3 5-6" fill="none" stroke="#f3dba0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+var PLAY='<svg viewBox="0 0 24 24"><path d="M6 3.500v17l15-8.500z"/></svg>';
+var Q='zahrarj587-tech/quran-shorts',P='zahrarj587-tech/psych-shorts-bot';
+var ACT=[
+ {bot:'المصحف (القرآن)',logos:['yt','fb','ig'],repo:Q,wf:'post.yml',name:'انشر الآن',d:'يوتيوب + فيسبوك + انستجرام في تشغيلة واحدة',inputs:{force:'true'},hint:'في صفحة GitHub اكتب force = true',all:true,pub:true},
+ {bot:'المصحف (القرآن)',logos:['yt','fb','ig'],repo:Q,wf:'post.yml',name:'تجربة بدون نشر',d:'بيولّد الفيديو وما بينشرش',inputs:{force:'true',test_mode:'true'},hint:'اكتب force = true و test_mode = true'},
+ {bot:'Behavior Lab (Psych)',logos:['yt'],repo:P,wf:'build_shorts.yml',name:'ارفع فيديو الآن',d:'يوتيوب بالإنجليزي. اللينك يفتح الإعداد private، غيّره لـ public',inputs:{privacy_status:'public'},hint:'غيّر Privacy status إلى public',all:true,pub:true},
+ {bot:'الأدوات',logos:['sp'],repo:Q,wf:'stats.yml',name:'حدّث الإحصائيات',d:'بيسحب أرقام اللوحة دي من الصفحات العامة',inputs:{},all:false},
+ {bot:'الأدوات',logos:['sp'],repo:Q,wf:'check-keys.yml',name:'فحص المفاتيح',d:'بيتأكد إن المفاتيح شغالة',inputs:{}},
+ {bot:'الأدوات',logos:['fb'],repo:Q,wf:'check_fb.yml',name:'فحص توكن فيسبوك',d:'هل توكن الصفحة لسه صالح',inputs:{}}];
+var PATK=function(){try{return localStorage.getItem('gh_pat')||''}catch(e){return''}};
+function wfUrl(a){return'https://github.com/'+a.repo+'/actions/workflows/'+a.wf}
+function runApi(a){return fetch('https://api.github.com/repos/'+a.repo+'/actions/workflows/'+a.wf+'/dispatches',{method:'POST',headers:{Authorization:'Bearer '+PATK(),Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:a.inputs})}).then(function(r){if(r.status!=204)throw new Error(r.status)})}
+function doRun(i){var a=ACT[i];if(!PATK()){window.open(wfUrl(a),'_blank');return}
+ if(a.pub&&!confirm('هيشغّل '+a.name+' وهينشر فعلاً. متأكد؟'))return;var el=document.getElementById('s'+i);el.textContent='...';runApi(a).then(function(){el.textContent='اتبعت ✓';el.className='s ok'}).catch(function(e){el.textContent='فشل ('+e.message+')';el.className='s bad'})}
+function runAll(){var L=ACT.map(function(a,i){return[a,i]}).filter(function(x){return x[0].all});
+ if(PATK()){if(!confirm('هيشغّل كل البوتات وينشر فعلاً. متأكد؟'))return;L.reduce(function(p,x){return p.then(function(){return runApi(x[0]).then(function(){var e=document.getElementById('s'+x[1]);e.textContent='اتبعت ✓';e.className='s ok'})})},Promise.resolve()).catch(function(e){alert('فشل: '+e.message)});return}
+ document.getElementById('clp').innerHTML='<h3 style="margin:0 0 6px">شغّل الكل — خطوة بخطوة</h3><div class="mgnote">اضغط كل زر، هيفتح GitHub، اضغط Run workflow هناك.</div>'+L.map(function(x,n){return'<div class="st1"><b style="color:var(--gold2)">'+(n+1)+'</b><span style="flex:1">'+x[0].bot+' — '+x[0].name+'<br><small style="color:var(--mut)">'+x[0].hint+'</small></span><a class="run" href="'+wfUrl(x[0])+'" target="_blank">'+PLAY+'</a></div>'}).join('')+'<p class="mgm"><span class="l" onclick="document.getElementById(\'cl\').classList.remove(\'on\')">إغلاق</span></p>';document.getElementById('cl').classList.add('on')}
+function drawMg(){var by={},ord=[];ACT.forEach(function(a,i){if(!by[a.bot]){by[a.bot]=[];ord.push(a.bot)}by[a.bot].push(i)});
+ document.getElementById('bots').innerHTML=ord.map(function(b){var ids=by[b],lg=ACT[ids[0]].logos.map(function(k){return LG[k]}).join('');return'<div class="card bot"><div class="hd2"><b>'+b+'</b><div class="logos">'+lg+'</div></div>'+ids.map(function(i){var a=ACT[i];return'<div class="act"><a class="run" href="'+(PATK()?'javascript:void(0)':wfUrl(a))+'" target="'+(PATK()?'_self':'_blank')+'" onclick="'+(PATK()?'doRun('+i+');return false':'')+'" title="'+a.name+'">'+PLAY+'</a><div><div>'+a.name+'</div><div class="d">'+a.d+'</div></div><span class="s" id="s'+i+'"></span></div>'}).join('')+'</div>'}).join('');
+ document.getElementById('allbtn').onclick=runAll;
+ document.getElementById('mgnote').textContent=PATK()?'وضع التشغيل المباشر شغال: الأزرار بتشغّل البوت من هنا.':'الأزرار بتفتح صفحة Run workflow على GitHub (اضغط Run workflow هناك).';
+ var m=document.getElementById('mgm');m.innerHTML=PATK()?'<span class="l" onclick="try{localStorage.removeItem(\'gh_pat\')}catch(e){};drawMg()">فصل التشغيل المباشر</span>':'<span class="l" onclick="var t=prompt(\'الصق GitHub token (بيتخزن في متصفحك بس)\');if(t){try{localStorage.setItem(\'gh_pat\',t)}catch(e){};drawMg()}">تشغيل مباشر بدون فتح GitHub (اختياري)</span>';
+ ACT.forEach(function(a,i){if(a.wf=='stats.yml'&&false)return;fetch('https://api.github.com/repos/'+a.repo+'/actions/workflows/'+a.wf+'/runs?per_page=1').then(function(r){return r.json()}).then(function(d){var r=d.workflow_runs&&d.workflow_runs[0];if(!r)return;var e=document.getElementById('s'+i);if(!e||e.textContent)return;var ok=r.conclusion=='success';e.textContent=(ok?'آخر تشغيل ✓ ':r.status!='completed'?'شغّال ... ':'آخر تشغيل ✗ ')+ago(r.created_at);e.className='s '+(ok?'ok':r.status!='completed'?'':'bad')}).catch(function(){})})}
+drawMg();
 function openTT(){document.getElementById('ov').classList.add('on');drawTT();hdFx()}
 function hdFx(){var hd=document.querySelector('#pn .hd');if(hd&&!hd.querySelector('.fx')){var o=aurora(hd);FX=FX.filter(function(z){return document.body.contains(z.box)})}}
 function closeTT(){document.getElementById('ov').classList.remove('on')}

@@ -1,7 +1,8 @@
 # Public-pages stats fetcher. No secrets. Writes channels.json + channels_history.json.
 # YouTube RSS + channel page were tested live. Facebook (bot UA) was tested live.
 # Instagram answered HTTP 429 in my test, so it may fail; last good value is kept.
-import json, re, html, datetime, urllib.request, subprocess, sys
+import json, re, html, datetime, urllib.request, subprocess, sys, os
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs"))  # GitHub Pages serves docs/; outputs land next to index.html
 
 CH = {
  "youtube_quran": ("yt", "https://www.youtube.com/@AlMushaf-2"),
