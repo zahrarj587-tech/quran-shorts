@@ -36,7 +36,7 @@ def publish_image_asset(image_path, surah, ayah):
     raise RuntimeError("Public Instagram image URL did not become fetchable")
 
 
-def is_prayer_video_slot():
+def _old_is_prayer_video_slot():
     slot = os.environ.get("SLOT", "")
     if not slot or os.environ.get("SLOT_TYPE", "video") != "video":
         print("YouTube skipped: not a video slot.")
@@ -91,6 +91,24 @@ def is_prayer_video_slot():
     except Exception as e:
         print("Prayer-time check failed; skipping YouTube only:", e)
         return False
+
+
+def is_prayer_video_slot():
+    """New plan: a video slot flagged yt in today's plan. Otherwise the old prayer logic."""
+    slot = os.environ.get("SLOT", "")
+    try:
+        if slot and os.environ.get("SLOT_TYPE", "video") == "video":
+            import plan
+            date_text, time_text = slot.rsplit("-", 1)
+            d = datetime.date.fromisoformat(date_text)
+            items = plan.plan_for(d)
+            for it in items or []:
+                if it["time"] == time_text and it["type"] == "video":
+                    print("YouTube planned slot:", time_text, it.get("yt"))
+                    return bool(it.get("yt"))
+    except Exception as e:
+        print("Plan lookup failed, using old prayer logic:", e)
+    return _old_is_prayer_video_slot()
 
 
 p = json.load(open("progress.json"))
