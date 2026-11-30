@@ -1,0 +1,22 @@
+name: stats
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install yt-dlp "curl_cffi>=0.10,<0.14"
+      - run: python fetch_stats.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add channels.json channels_history.json avatar.jpg tiktok_videos.json
+          git commit -m "stats [skip ci]" || echo none
+          git pull --rebase && git push

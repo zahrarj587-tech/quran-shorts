@@ -1,0 +1,81 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة الإحصائيات</title>
+<style>
+:root{--gold:#d9b25f;--gold2:#f3dba0;--bg:#070b14;--card:rgba(255,255,255,.04);--line:rgba(217,178,95,.22);--mut:#8f98ab}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#1b2a4a 0,transparent 60%),radial-gradient(900px 500px at 0 100%,#2a1f0d 0,transparent 60%),var(--bg);color:#eef1f7;font-family:"Noto Naskh Arabic","Noto Sans Arabic","DejaVu Sans",sans-serif;min-height:100vh}
+.stars{position:fixed;inset:0;background-image:radial-gradient(1px 1px at 20px 30px,#fff8,transparent),radial-gradient(1px 1px at 120px 90px,#fff6,transparent),radial-gradient(1.5px 1.5px at 210px 40px,#f3dba0aa,transparent);background-size:240px 140px;opacity:.5;animation:tw 6s ease-in-out infinite alternate;pointer-events:none}
+@keyframes tw{to{opacity:.2}}
+.wrap{position:relative;max-width:1180px;margin:auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:28px;color:var(--gold2)}h1 small{display:block;font-size:13px;color:var(--mut);font-weight:400;margin-top:4px}
+.badge{border:1px dashed var(--gold);color:var(--gold);padding:6px 12px;border-radius:99px;font-size:12px}
+.tabs{display:flex;gap:8px;margin:22px 0}.tab{padding:9px 18px;border-radius:10px;border:1px solid var(--line);color:var(--mut);font-size:14px}.tab.on{background:linear-gradient(135deg,#d9b25f,#a8802f);color:#1a1405;font-weight:700;border-color:transparent}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;backdrop-filter:blur(6px)}
+.k .l{color:var(--mut);font-size:13px}.k .v{font-size:34px;color:var(--gold2);font-weight:700;margin:6px 0;font-family:"DejaVu Sans",sans-serif}.k .d{font-size:12px;color:#6fd3a0;font-family:"DejaVu Sans",sans-serif}
+h2{font-size:17px;margin:30px 0 12px;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.p .top{display:flex;align-items:center;gap:10px;margin-bottom:12px}.dot{width:12px;height:12px;border-radius:50%}
+.p .nm{font-weight:700}.p .sub{font-size:12px;color:var(--mut)}
+.row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid rgba(255,255,255,.06);font-size:14px}
+.row b{font-family:"DejaVu Sans",sans-serif;color:#fff}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+svg{width:100%;height:auto;display:block}
+.bar{height:9px;border-radius:9px;background:rgba(255,255,255,.07);margin:6px 0 14px;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px}
+.pt{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid rgba(255,255,255,.06);font-size:14px}.pt b{color:var(--gold2);font-family:"DejaVu Sans",sans-serif}
+@media(max-width:800px){.kpis{grid-template-columns:repeat(2,1fr)}.grid,.two{grid-template-columns:1fr}}
+.stale{border-color:#b86a3a}.tag{font-size:11px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mut);margin-inline-start:auto}.tag.warn{color:#ffb27a;border-color:#b86a3a}.vid{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.06);font-size:14px}.vid b{color:var(--gold2);font-family:"DejaVu Sans",sans-serif;white-space:nowrap}.me{margin-top:34px;border:1px solid #25f4ee55;background:linear-gradient(135deg,rgba(37,244,238,.07),rgba(254,44,85,.07));border-radius:20px;padding:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}.av{width:84px;height:84px;border-radius:50%;border:3px solid #25f4ee;box-shadow:3px 3px 0 #fe2c55;background:#111 center/cover;display:flex;align-items:center;justify-content:center;font-size:30px;color:#25f4ee;flex:none}.me .st{display:flex;gap:26px;flex-wrap:wrap;margin-inline-start:auto}.me .st div{text-align:center}.me .st b{display:block;font-size:26px;font-family:"DejaVu Sans",sans-serif}.me h3{margin:0;font-size:19px}.me small{color:var(--mut)}.me{cursor:pointer;transition:transform .2s,box-shadow .2s;position:relative}.me:hover{transform:translateY(-3px);box-shadow:0 10px 30px #25f4ee22}.me .open{position:absolute;top:12px;left:16px;font-size:12px;color:#25f4ee;border:1px solid #25f4ee66;border-radius:99px;padding:3px 12px}
+#ov{display:none;position:fixed;inset:0;background:rgba(3,6,12,.86);backdrop-filter:blur(6px);z-index:9;overflow:auto;padding:20px}#ov.on{display:block}
+.pn{max-width:900px;margin:auto;background:#0b1220;border:1px solid #25f4ee55;border-radius:20px;padding:20px}.pn .hd{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.pn .x{margin-inline-start:auto;border:1px solid var(--line);border-radius:99px;padding:6px 16px;cursor:pointer;color:var(--gold2)}
+.tt{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}.tt div{background:rgba(255,255,255,.04);border-radius:12px;padding:10px;text-align:center}.tt b{display:block;font-size:20px;color:#25f4ee;font-family:"DejaVu Sans",sans-serif}.tt small{color:var(--mut);font-size:12px}
+.sb{display:flex;gap:8px;margin-bottom:10px}.sb span{padding:5px 14px;border-radius:99px;border:1px solid var(--line);font-size:13px;cursor:pointer;color:var(--mut)}.sb span.on{background:#25f4ee;color:#042;border-color:#25f4ee}
+.v{padding:10px 0;border-top:1px solid rgba(255,255,255,.07)}.v .t{font-size:14px;margin-bottom:6px}.v .m{display:flex;gap:16px;font-size:12px;color:var(--mut);font-family:"DejaVu Sans",sans-serif;flex-wrap:wrap}.v .m b{color:#fff}.v .br{height:5px;border-radius:5px;background:linear-gradient(90deg,#25f4ee,#fe2c55);margin-top:6px}
+@media(max-width:800px){.tt{grid-template-columns:repeat(2,1fr)}}.fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;border-radius:inherit;pointer-events:none}.me>*:not(.fx),.pn .hd>*:not(.fx){position:relative;z-index:1}.me{overflow:hidden}.pn .hd{position:relative;overflow:hidden;border-radius:14px;padding:14px}.me .st b,.me h3{text-shadow:0 1px 8px #000a}</style></head><body><div class="stars"></div><div class="wrap">
+<header><h1>لوحة الإحصائيات<small>كل المشاهدات والمشتركين، لكل منصة ولكل قناة</small></h1><span class="badge" id="upd">...</span></header>
+<div class="kpis" id="kpis"></div>
+<h2>حسب المنصة والقناة</h2><div class="grid" id="cards"></div>
+<h2>آخر فيديوهات يوتيوب (المصحف)</h2><div class="card" id="vids"></div>
+<h2>نمو المشتركين</h2><div class="card"><svg id="ch" viewBox="0 0 700 200"></svg><div id="chn" style="color:var(--mut);font-size:12px;margin-top:6px"></div></div>
+<h2 style="margin-top:34px;color:#25f4ee">حسابي الشخصي</h2><div class="me" id="me" onclick="openTT()"></div><div id="ov" onclick="if(event.target==this)closeTT()"><div class="pn" id="pn"></div></div>
+<p style="color:var(--mut);font-size:12px;margin-top:24px">الأرقام من الصفحات العامة. يوتيوب بيقرّب المشتركين، ومشاهدات القناة الكلية مش ظاهرة علنًا فبنعرض مشاهدات آخر 15 فيديو. تيك توك وأي كارت واقف بيتحدث يدويًا من manual.json.</p>
+</div><script>
+var TV=[],SORT='new',N={youtube_quran:['YouTube — المصحف','#ff3b3b','قناة القرآن'],youtube_psych:['YouTube — Behavior Lab','#ff3b3b','قناة إنجليزي'],facebook_quran:['Facebook — المصحف','#3b82f6','صفحة'],instagram_quran:['Instagram — almushaf_2','#e1306c','ريلز وصور'],tiktok:['TikTok','#25f4ee','إدخال يدوي']};
+var f=function(n){return n==null?'—':n>=1e6?(n/1e6).toFixed(2)+'M':n>=1e4?(n/1e3).toFixed(1)+'K':n.toLocaleString('en')};
+function ago(t){var m=Math.round((Date.now()-new Date(t))/6e4);return m<60?m+' د':m<1440?Math.round(m/60)+' س':Math.round(m/1440)+' يوم'}
+Promise.all([fetch('channels.json').then(r=>r.json()),fetch('channels_history.json').then(r=>r.json()).catch(function(){return[]})]).then(function(a){
+var d=a[0],h=a[1],c=d.channels;document.getElementById('upd').textContent='آخر تحديث: '+d.updated.replace('T',' ').slice(0,16)+' UTC';
+var tot=0,views=0;Object.keys(c).forEach(function(k){if(k=='tiktok')return;tot+=c[k].subs||0;views+=(c[k].recent_views_total||c[k].views||0)});
+var pk=Object.keys(c).filter(function(k){return k!='tiktok'}),ok=pk.filter(function(k){return c[k].ok}).length;
+document.getElementById('kpis').innerHTML=[['إجمالي المشتركين والمتابعين',f(tot)],['مشاهدات آخر فيديوهات يوتيوب',f(views)],['قنوات شغالة',ok+' / '+pk.length],['آخر تحديث',ago(d.updated)]].map(function(x){return'<div class="card k"><div class="l">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>'}).join('');
+delete N.tiktok;var t=c.tiktok;(function(){var e=document.getElementById('me');e.innerHTML='<span class="open">افتح ▸</span><div class="av" id="av">ر</div><div><h3>'+((t&&t.name)||'TikTok')+' — TikTok الشخصي</h3><small>'+(t?(t.manual?'إدخال يدوي':'حي · اضغط لعرض كل الفيديوهات'):'محتاج الرابط')+'</small></div><div class="st">'+[['متابعين',t&&t.subs],['مشاهدات كل الفيديوهات',t&&t.views],['لايكات',t&&t.likes],['فيديوهات',t&&t.videos]].map(function(x){return'<div><b>'+f(x[1]||null)+'</b><small>'+x[0]+'</small></div>'}).join('')+'</div>';aurora(e);var im=new Image();im.onload=function(){document.getElementById('av').style.backgroundImage='url(avatar.jpg)';document.getElementById('av').textContent=''};im.src='avatar.jpg';fetch('tiktok_videos.json').then(function(r){return r.json()}).then(function(v){TV=v;if(location.hash=='#open')openTT()}).catch(function(){})})();
+var html='';Object.keys(N).forEach(function(k){var v=c[k],n=N[k];if(!v){html+='<div class="card p stale"><div class="top"><span class="dot" style="background:'+n[1]+'"></span><div><div class="nm">'+n[0]+'</div><div class="sub">'+n[2]+'</div></div><span class="tag warn">محتاج إدخال يدوي</span></div><div class="row">متابعين<b>—</b></div></div>';return}
+var tag=v.manual?'<span class="tag">يدوي</span>':v.ok?'<span class="tag">حي</span>':'<span class="tag warn">واقف · آخر رقم من '+(v.at?ago(v.at):'؟')+'</span>';
+var rows='<div class="row">'+(k.indexOf('youtube')==0?'مشتركين':'متابعين')+'<b>'+f(v.subs)+(v.subs_rounded?' ~':'')+'</b></div>';
+if(v.recent_views_total!=null)rows+='<div class="row">مشاهدات آخر 15 فيديو<b>'+f(v.recent_views_total)+'</b></div>';if(v.views!=null)rows+='<div class="row">مشاهدات<b>'+f(v.views)+'</b></div>';if(v.likes!=null)rows+='<div class="row">لايكات<b>'+f(v.likes)+'</b></div>';if(v.posts!=null)rows+='<div class="row">منشورات<b>'+f(v.posts)+'</b></div>';
+html+='<div class="card p'+(v.ok?'':' stale')+'"><div class="top"><span class="dot" style="background:'+n[1]+'"></span><div><div class="nm">'+n[0]+'</div><div class="sub">'+n[2]+'</div></div>'+tag+'</div>'+rows+'</div>'});
+document.getElementById('cards').innerHTML=html;
+var q=c.youtube_quran;document.getElementById('vids').innerHTML=(q&&q.recent_videos||[]).map(function(v){return'<div class="vid"><span>'+v.title.replace(/ #Shorts/,'')+'</span><b>'+f(v.views)+' مشاهدة</b></div>'}).join('');
+var s=h.map(function(x){return x.youtube_quran}).filter(function(x){return x!=null});
+if(s.length<2){document.getElementById('ch').style.display='none';document.getElementById('chn').textContent='الرسم هيبدأ يتملي بعد كذا تحديث (كل تحديث بيحفظ لقطة).';}
+else{var mn=Math.min.apply(0,s),mx=Math.max.apply(0,s),r=mx-mn||1,p=s.map(function(v,i){return(10+i*680/(s.length-1))+' '+(180-(v-mn)/r*150)});document.getElementById('ch').innerHTML='<path d="M'+p.join(' L')+'" fill="none" stroke="#f3dba0" stroke-width="2.5"/>'}
+}).catch(function(e){document.getElementById('upd').textContent='مفيش بيانات بعد (شغّل stats workflow)'});
+
+/* light aurora: canvas, DPR<=2, ~30fps, pauses when hidden/offscreen, off with reduced-motion */
+var TQ=(location.search.match(/[?&]t=([0-9.]+)/)||[])[1];TQ=TQ==null?null:+TQ;var FX=[];function aurora(box){var c=document.createElement('canvas');c.className='fx';box.insertBefore(c,box.firstChild);var x=c.getContext('2d'),o={c:c,x:x,box:box,vis:true,w:0,h:0,p:[]};
+for(var i=0;i<22;i++)o.p.push({a:Math.random()*6.28,r:Math.random(),s:.15+Math.random()*.35,z:.6+Math.random()*1.6});
+function rs(){var d=Math.min(window.devicePixelRatio||1,2),b=box.getBoundingClientRect();o.w=b.width;o.h=b.height;c.width=Math.max(1,b.width*d);c.height=Math.max(1,b.height*d);x.setTransform(d,0,0,d,0,0)}rs();window.addEventListener('resize',rs);o.rs=rs;
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){o.vis=e[0].isIntersecting}).observe(box);FX.push(o);return o}
+var T0=performance.now(),last=0,RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function frame(now){requestAnimationFrame(frame);if(document.hidden||now-last<33)return;last=now;var t=TQ!=null?TQ:(now-T0)/1000;
+FX.forEach(function(o){if(!o.vis||!o.w)return;var x=o.x,w=o.w,h=o.h;x.clearRect(0,0,w,h);x.globalCompositeOperation='source-over';x.fillStyle='#070d18';x.fillRect(0,0,w,h);x.globalCompositeOperation='lighter';
+[[.18,'37,244,238',.0],[.82,'254,44,85',2.1],[.5,'110,90,255',4.2]].forEach(function(b,i){var cx=w*(b[0]+.16*Math.sin(t*.35+b[2])),cy=h*(.5+.32*Math.cos(t*.27+b[2]*1.3)),r=Math.max(w,h)*(.42+.06*Math.sin(t*.5+i));var g=x.createRadialGradient(cx,cy,0,cx,cy,r);g.addColorStop(0,'rgba('+b[1]+',.34)');g.addColorStop(1,'rgba('+b[1]+',0)');x.fillStyle=g;x.fillRect(0,0,w,h)});
+o.p.forEach(function(p){var px=((p.r*w+t*p.s*18*p.z)%(w+20))-10,py=h*(.5+.42*Math.sin(p.a+t*p.s));x.fillStyle='rgba(255,255,255,'+(.25+.25*Math.sin(t*p.z+p.a))+')';x.beginPath();x.arc(px,py,p.z*.9,0,6.283);x.fill()})})}
+if(!RM)requestAnimationFrame(frame);else setTimeout(function(){frame(1e5)},50);
+function openTT(){document.getElementById('ov').classList.add('on');drawTT();hdFx()}
+function hdFx(){var hd=document.querySelector('#pn .hd');if(hd&&!hd.querySelector('.fx')){var o=aurora(hd);FX=FX.filter(function(z){return document.body.contains(z.box)})}}
+function closeTT(){document.getElementById('ov').classList.remove('on')}
+function drawTT(){var v=TV.slice(),sum=function(k){return v.reduce(function(a,x){return a+(x[k]||0)},0)};
+if(SORT=='new')v.sort(function(a,b){return(b.ts||0)-(a.ts||0)});else v.sort(function(a,b){return(b[SORT]||0)-(a[SORT]||0)});
+var mx=Math.max.apply(0,v.map(function(x){return x.views||0}).concat([1])),S=[['new','الأحدث'],['views','الأكثر مشاهدة'],['likes','الأكثر لايكات'],['comments','الأكثر تعليقات']];
+document.getElementById('pn').innerHTML='<div class="hd"><div class="av" style="width:60px;height:60px;font-size:22px;background-image:url(avatar.jpg)"></div><div><h3 style="margin:0">TikTok — كل الفيديوهات</h3><small style="color:var(--mut)">'+v.length+' فيديو من الصفحة العامة</small></div><span class="x" onclick="closeTT()">إغلاق ✕</span></div><div class="tt">'+[['مشاهدات',sum('views')],['لايكات',sum('likes')],['تعليقات',sum('comments')],['مشاركات',sum('shares')],['متوسط المشاهدات',v.length?Math.round(sum('views')/v.length):0]].map(function(x){return'<div><b>'+f(x[1])+'</b><small>'+x[0]+'</small></div>'}).join('')+'</div><div class="sb">'+S.map(function(s){return'<span class="'+(SORT==s[0]?'on':'')+'" onclick="SORT=\''+s[0]+'\';drawTT()">'+s[1]+'</span>'}).join('')+'</div>'+(v.length?v.map(function(x){return'<a class="v" style="display:block;color:inherit;text-decoration:none" href="'+x.url+'" target="_blank"><div class="t">'+(x.title||'(بدون عنوان)')+'</div><div class="m"><span>مشاهدات <b>'+f(x.views)+'</b></span><span>لايكات <b>'+f(x.likes)+'</b></span><span>تعليقات <b>'+f(x.comments)+'</b></span><span>مشاركات <b>'+f(x.shares)+'</b></span><span>'+(x.ts?new Date(x.ts*1e3).toISOString().slice(0,10):'')+'</span></div><div class="br" style="width:'+Math.max(2,(x.views||0)/mx*100)+'%"></div></a>'}).join(''):'<p style="color:var(--mut)">لسه مفيش بيانات فيديوهات (شغّل stats workflow).</p>')}
+</script></body></html>
