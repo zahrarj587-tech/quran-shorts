@@ -1,60 +1,70 @@
 {
- "updated": "2026-11-30T06:52:39.715749Z",
+ "updated": "2026-11-30T07:17:35.597579Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-11-30T06:52:39.715749Z",
+   "at": "2026-11-30T07:17:35.597579Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 201,
    "subs_rounded": true,
-   "recent_views_total": 2681,
+   "recent_views_total": 2710,
    "recent_videos": [
     {
+     "id": "KVyfI_9eYPk",
      "title": "آيات من سورة البَقَرَةِ (207-208) بصوت صلاح بو خاطر #Shorts",
      "date": "2026-11-30T03:32:11+00:00",
      "views": 8
     },
     {
+     "id": "KLMhVkVFrOA",
      "title": "آيات من سورة البَقَرَةِ (199-200) بصوت ياسر سلامة #Shorts",
      "date": "2026-11-29T17:02:53+00:00",
      "views": 214
     },
     {
+     "id": "EiDJ_uLjjy8",
      "title": "سورة البَقَرَةِ (197) | سهل ياسين #Shorts",
      "date": "2026-11-29T15:02:45+00:00",
      "views": 187
     },
     {
+     "id": "AC8-wxlW38E",
      "title": "سورة البَقَرَةِ (194-195) | ياسر سلامة #Shorts",
      "date": "2026-11-29T14:02:53+00:00",
      "views": 42
     },
     {
+     "id": "D0UNJkWx88s",
      "title": "سورة البَقَرَةِ (190) | أحمد العجمي #Shorts",
      "date": "2026-11-29T10:49:48+00:00",
      "views": 238
     },
     {
+     "id": "bF7tf14XZiQ",
      "title": "سورة البَقَرَةِ (189) | أكرم العلاقمي #Shorts",
      "date": "2026-11-29T10:39:46+00:00",
      "views": 92
     },
     {
+     "id": "USA_jif0dX4",
      "title": "سورة البَقَرَةِ (175-176) | فارس عباد #Shorts",
      "date": "2026-11-28T15:02:23+00:00",
      "views": 250
     },
     {
+     "id": "XPBdunsBqdg",
      "title": "سورة البَقَرَةِ (174) | سهل ياسين #Shorts",
      "date": "2026-11-28T14:32:50+00:00",
      "views": 172
     },
     {
+     "id": "wQB8FgHW83c",
      "title": "سورة البَقَرَةِ (173) | ناصر القطامي #Shorts",
      "date": "2026-11-28T14:01:57+00:00",
      "views": 166
     },
     {
+     "id": "6UCs1hjplnE",
      "title": "سورة البَقَرَةِ (172) | سعد الغامدي #Shorts",
      "date": "2026-11-28T13:31:48+00:00",
      "views": 121
@@ -63,58 +73,68 @@
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-11-30T06:52:39.715749Z",
+   "at": "2026-11-30T07:17:35.597579Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 13,
    "subs_rounded": true,
-   "recent_views_total": 990,
+   "recent_views_total": 998,
    "recent_videos": [
     {
+     "id": "8Hm2UnDdLbg",
      "title": "The Loneliness Illusion #Shorts",
      "date": "2026-11-30T04:01:10+00:00",
      "views": 21
     },
     {
+     "id": "zcpw6GkBcsM",
      "title": "The Mirror Effect #Shorts",
      "date": "2026-11-30T02:17:46+00:00",
      "views": 28
     },
     {
+     "id": "69qlE_I4PrQ",
      "title": "The Busy Lie #Shorts",
      "date": "2026-11-29T23:34:56+00:00",
-     "views": 2
+     "views": 10
     },
     {
+     "id": "wK3eawQMxlA",
      "title": "The Relationship Trap #Shorts",
      "date": "2026-11-29T22:38:38+00:00",
      "views": 28
     },
     {
+     "id": "VVt8Ri4mwno",
      "title": "The Existential Truth #Shorts",
      "date": "2026-11-29T21:39:21+00:00",
      "views": 13
     },
     {
+     "id": "_QugMWTGByo",
      "title": "The Regret of Time #Shorts",
      "date": "2026-11-27T06:03:52+00:00",
      "views": 63
     },
     {
+     "id": "RAOhWdueTGA",
      "title": "The Corporate Illusion #Shorts",
      "date": "2026-11-27T05:54:22+00:00",
      "views": 14
     },
     {
+     "id": "Wi4pP8BheCY",
      "title": "The Harsh Truth About Empathy #Shorts",
      "date": "2026-11-25T07:25:22+00:00",
      "views": 135
     },
     {
+     "id": "Mg5W2KsoUnA",
      "title": "Social Proof #Shorts",
      "date": "2026-11-25T07:01:48+00:00",
      "views": 16
     },
     {
+     "id": "bdI7FMPCdPY",
      "title": "The Availability Heuristic #Shorts",
      "date": "2026-11-25T05:18:56+00:00",
      "views": 18
@@ -123,7 +143,7 @@
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-11-30T06:52:39.715749Z",
+   "at": "2026-11-30T07:17:35.597579Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 12,
    "likes": null
@@ -135,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-11-30T06:52:39.715749Z",
+   "at": "2026-11-30T07:17:35.597579Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6421,
    "likes": 45000,
    "videos": 141,
    "name": "رشاد الجمل",
-   "views": 1463487
+   "views": 1463490
   }
  }
 }
