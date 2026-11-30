@@ -12,11 +12,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: pip install yt-dlp "curl_cffi>=0.10,<0.14"
+      - run: pip install yt-dlp "curl_cffi>=0.10,<0.14" pillow
       - run: python fetch_stats.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/channels.json docs/channels_history.json docs/avatar.jpg docs/tiktok_videos.json
+          git add docs/channels.json docs/channels_history.json docs/avatar.jpg docs/tiktok_videos.json docs/thumbs
           git commit -m "stats [skip ci]" || echo none
           git pull --rebase && git push

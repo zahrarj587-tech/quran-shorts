@@ -32,7 +32,7 @@ def yt(url):
     rss = fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid)
     vids = []
     for e in re.findall(r"<entry>.*?</entry>", rss, re.S):
-        vids.append({"title": html.unescape(re.search(r"<title>(.*?)</title>", e, re.S).group(1)),
+        vids.append({"id": (re.search(r"<yt:videoId>(.*?)</yt:videoId>", e) or [None, None])[1], "title": html.unescape(re.search(r"<title>(.*?)</title>", e, re.S).group(1)),
                      "date": re.search(r"<published>(.*?)</published>", e).group(1),
                      "views": int(re.search(r'<media:statistics views="(\d+)"', e).group(1))})
     return {"subs": num(subs.group(1)) if subs else None, "subs_rounded": True,
@@ -68,8 +68,21 @@ def tt(url):
         r = subprocess.run([sys.executable, "-m", "yt_dlp", "--impersonate", "chrome", "--flat-playlist", "-J", url],
                            capture_output=True, text=True, timeout=240, check=True)
         vids = []
+        os.makedirs("thumbs/tt", exist_ok=True)
         for x in json.loads(r.stdout).get("entries") or []:
-            vids.append({"id": x.get("id"), "title": x.get("title"), "views": x.get("view_count"), "likes": x.get("like_count"),
+            th = "thumbs/tt/%s.jpg" % x.get("id")
+            if not os.path.exists(th):  # download once, small (TikTok cover links expire)
+                try:
+                    from PIL import Image
+                    import io
+                    cov = {t["id"]: t["url"] for t in x.get("thumbnails") or []}
+                    u = cov.get("cover") or cov.get("originCover") or next(iter(cov.values()), None)
+                    raw = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": BROWSER}), timeout=30).read()
+                    im = Image.open(io.BytesIO(raw)).convert("RGB"); im.thumbnail((120, 214))
+                    im.save(th, "JPEG", quality=68, optimize=True)
+                except Exception:
+                    pass
+            vids.append({"thumb": th if os.path.exists(th) else None, "id": x.get("id"), "title": x.get("title"), "views": x.get("view_count"), "likes": x.get("like_count"),
                          "comments": x.get("comment_count"), "shares": x.get("repost_count"), "ts": x.get("timestamp"),
                          "url": x.get("url") or "https://www.tiktok.com/@r__elgamal/video/%s" % x.get("id")})
         if vids:
