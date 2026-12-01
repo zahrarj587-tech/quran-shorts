@@ -43,6 +43,19 @@ except Exception:
     _st = {}
     done = set()
 
+# never two VIDEOS closer than 60 minutes (by the last real video publish time)
+video_blocked = False
+try:
+    for _e in reversed(_st.get("log", [])):
+        if not str(_e.get("title", "")).startswith("FB Quran image"):
+            _lv = datetime.datetime.fromisoformat(_e["t"].replace("Z", "+00:00"))
+            if _lv.tzinfo is None:
+                _lv = _lv.replace(tzinfo=datetime.timezone.utc)
+            video_blocked = (now - _lv) < datetime.timedelta(minutes=60)
+            break
+except Exception:
+    video_blocked = False
+
 # never two posts closer than 35 minutes (also spreads out any catch-up after a gap)
 recent = False
 try:
@@ -58,6 +71,8 @@ slot_type = ""
 for sid, t, stype in slots:
     if recent and planned:
         break
+    if stype == "video" and video_blocked:
+        continue  # wait, stays eligible until its window ends
     if sid not in done and t <= now < t + datetime.timedelta(hours=2 if planned else 3):
         slot = sid
         slot_type = stype
