@@ -1,149 +1,149 @@
 {
- "updated": "2026-12-01T16:10:14.775829Z",
+ "updated": "2026-12-02T15:08:56.873984Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-01T16:10:14.775829Z",
+   "at": "2026-12-02T15:08:56.873984Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 225,
+   "subs": 237,
    "subs_rounded": true,
-   "recent_views_total": 4556,
+   "recent_views_total": 6523,
    "recent_videos": [
+    {
+     "id": "A8gD0X0mMLY",
+     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 229 | محمد جبريل #Shorts",
+     "date": "2026-12-02T10:18:06+00:00",
+     "views": 88
+    },
+    {
+     "id": "k2YaNPmkIVI",
+     "title": "سورة البَقَرَةِ (226-227) | تلاوة بصوت ياسر سلامة #Shorts",
+     "date": "2026-12-02T03:47:01+00:00",
+     "views": 329
+    },
+    {
+     "id": "BsfE4K0jJNA",
+     "title": "آيات من سورة البَقَرَةِ (223-224) بصوت سعد الغامدي #Shorts",
+     "date": "2026-12-01T17:33:23+00:00",
+     "views": 404
+    },
     {
      "id": "mdA0Uo50eJg",
      "title": "من سورة البَقَرَةِ، الآيات 222 | القارئ فارس عباد #Shorts",
      "date": "2026-12-01T15:47:53+00:00",
-     "views": 0
+     "views": 696
     },
     {
      "id": "yjA9PqJjodk",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 221 | صلاح بو خاطر #Shorts",
      "date": "2026-12-01T14:18:26+00:00",
-     "views": 172
+     "views": 310
     },
     {
      "id": "FoyxmSDhvSM",
      "title": "من سورة البَقَرَةِ، الآيات 220 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-01T10:20:51+00:00",
-     "views": 325
+     "views": 491
     },
     {
      "id": "YATaIvVKWto",
      "title": "من سورة البَقَرَةِ، الآيات 218 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-01T03:16:54+00:00",
-     "views": 278
+     "views": 279
     },
     {
      "id": "OBYLzQEhblg",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 215 | ياسر سلامة #Shorts",
      "date": "2026-11-30T15:49:45+00:00",
-     "views": 743
+     "views": 848
     },
     {
      "id": "JIBnYjo92DY",
      "title": "من سورة البَقَرَةِ، الآيات 214 | القارئ فارس عباد #Shorts",
      "date": "2026-11-30T14:18:07+00:00",
-     "views": 1422
+     "views": 1966
     },
     {
      "id": "OiL-xpsG8LY",
      "title": "من سورة البَقَرَةِ، الآيات 212 | القارئ أحمد العجمي #Shorts",
      "date": "2026-11-30T10:32:14+00:00",
-     "views": 299
-    },
-    {
-     "id": "KVyfI_9eYPk",
-     "title": "آيات من سورة البَقَرَةِ (207-208) بصوت صلاح بو خاطر #Shorts",
-     "date": "2026-11-30T03:32:11+00:00",
-     "views": 94
-    },
-    {
-     "id": "KLMhVkVFrOA",
-     "title": "آيات من سورة البَقَرَةِ (199-200) بصوت ياسر سلامة #Shorts",
-     "date": "2026-11-29T17:02:53+00:00",
-     "views": 206
-    },
-    {
-     "id": "EiDJ_uLjjy8",
-     "title": "سورة البَقَرَةِ (197) | سهل ياسين #Shorts",
-     "date": "2026-11-29T15:02:45+00:00",
-     "views": 173
+     "views": 300
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-01T16:10:14.775829Z",
+   "at": "2026-12-02T15:08:56.873984Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
-   "subs": 13,
+   "subs": 14,
    "subs_rounded": true,
-   "recent_views_total": 810,
+   "recent_views_total": 860,
    "recent_videos": [
+    {
+     "id": "PVyLJAmebow",
+     "title": "Breadcrumbing Explained #Shorts",
+     "date": "2026-12-02T14:45:45+00:00",
+     "views": 10
+    },
+    {
+     "id": "N8UW11JDw7M",
+     "title": "The Danger of Love Bombing #Shorts",
+     "date": "2026-12-02T13:50:11+00:00",
+     "views": 8
+    },
+    {
+     "id": "FToaTiGEoS4",
+     "title": "DARVO Manipulation Tactic #Shorts",
+     "date": "2026-12-02T12:23:12+00:00",
+     "views": 37
+    },
     {
      "id": "6QvrdWKrt-k",
      "title": "Taking Extreme Ownership #Shorts",
      "date": "2026-12-01T11:37:01+00:00",
-     "views": 22
+     "views": 64
     },
     {
      "id": "C7QQ0orJmrQ",
      "title": "The Procrastination Truth #Shorts",
      "date": "2026-12-01T09:41:04+00:00",
-     "views": 49
+     "views": 85
     },
     {
      "id": "vUWm-lZPJ-c",
      "title": "The Egocentric Bias #Shorts",
      "date": "2026-12-01T08:15:40+00:00",
-     "views": 25
+     "views": 36
     },
     {
      "id": "5olK0Ml0xjY",
      "title": "The Brutal Reality of Success #Shorts",
      "date": "2026-12-01T06:41:19+00:00",
-     "views": 42
+     "views": 71
     },
     {
      "id": "fSgFJmqg34Y",
      "title": "The Invisible Program #Shorts",
      "date": "2026-12-01T04:36:09+00:00",
-     "views": 56
+     "views": 95
     },
     {
      "id": "8Hm2UnDdLbg",
      "title": "The Loneliness Illusion #Shorts",
      "date": "2026-11-30T04:01:10+00:00",
-     "views": 39
+     "views": 38
     },
     {
      "id": "zcpw6GkBcsM",
      "title": "The Mirror Effect #Shorts",
      "date": "2026-11-30T02:17:46+00:00",
-     "views": 63
-    },
-    {
-     "id": "69qlE_I4PrQ",
-     "title": "The Busy Lie #Shorts",
-     "date": "2026-11-29T23:34:56+00:00",
-     "views": 62
-    },
-    {
-     "id": "wK3eawQMxlA",
-     "title": "The Relationship Trap #Shorts",
-     "date": "2026-11-29T22:38:38+00:00",
-     "views": 97
-    },
-    {
-     "id": "VVt8Ri4mwno",
-     "title": "The Existential Truth #Shorts",
-     "date": "2026-11-29T21:39:21+00:00",
-     "views": 107
+     "views": 65
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-01T16:10:14.775829Z",
+   "at": "2026-12-02T15:08:56.873984Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 12,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-01T16:10:14.775829Z",
+   "at": "2026-12-02T15:08:56.873984Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6423,
    "likes": 45000,
    "videos": 141,
    "name": "رشاد الجمل",
-   "views": 1463839
+   "views": 1464241
   }
  }
 }
