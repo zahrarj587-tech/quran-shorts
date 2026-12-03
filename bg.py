@@ -1,5 +1,6 @@
 import os
 import math
+import hashlib
 import requests
 from PIL import Image, ImageDraw, ImageFilter, ImageOps, ImageStat
 
@@ -55,8 +56,42 @@ def _fallback_bg(base_path):
     img.save(base_path)
 
 
+def _pixabay_ids():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bg_ids.txt")
+    try:
+        return [l.strip() for l in open(p) if l.strip().isdigit()]
+    except Exception:
+        return []
+
+
+def _load_pixabay(seed, out_dir):
+    # صور Pixabay المعتمدة (بدون أشخاص). بننزّل الصورة على السيرفر مرة واحدة (الرابط المباشر ممنوع يتستخدم دايماً)
+    key = os.environ.get("PIXABAY_API_KEY", "").strip()
+    ids = _pixabay_ids()
+    if not key or not ids:
+        return None
+    h = int(hashlib.sha1(str(seed).encode()).hexdigest(), 16)
+    pid = ids[h % len(ids)]
+    path = os.path.join(out_dir, f"pbg_{pid}.jpg")
+    if not os.path.exists(path):
+        r = requests.get("https://pixabay.com/api/", params={"key": key, "id": pid}, timeout=15)
+        r.raise_for_status()
+        hit = r.json()["hits"][0]
+        url = hit.get("largeImageURL") or hit["webformatURL"]
+        d = requests.get(url, timeout=30)
+        d.raise_for_status()
+        open(path, "wb").write(d.content)
+    return Image.open(path).convert("RGB")
+
+
 def _load_photo(seed, out_dir):
-    # بيختار صورة من القائمة بالتناوب حسب رقم الآية، وبينزّلها مرة واحدة في فولدر الشغل
+    # الأول Pixabay، ولو فشل بأي شكل بنرجع لقائمة Pexels القديمة
+    try:
+        img = _load_pixabay(seed, out_dir)
+        if img is not None:
+            return img
+    except Exception as e:
+        print("Pixabay فشل، هنستخدم Pexels:", type(e).__name__)
     url = BACKGROUNDS[seed % len(BACKGROUNDS)]
     photo_id = url.split("/")[4]
     path = os.path.join(out_dir, f"bg_{photo_id}.jpg")
