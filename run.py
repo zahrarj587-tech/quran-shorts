@@ -118,7 +118,13 @@ slot_type = os.environ.get("SLOT_TYPE", "video")
 if slot_type == "fb_image":
     video, title, nxt = None, "", None
 else:
-    video, title, nxt = make_chunk(p["surah"], p["ayah"], rc)
+    try:
+        video, title, nxt = make_chunk(p["surah"], p["ayah"], rc)
+    except Exception as e:
+        # safe fallback: whole chunk again with the default EveryAyah reciter, so posting never stops
+        print("Reciter", rc, "failed:", e, "-> falling back to Yasser_Ad-Dussary_128kbps")
+        rc = "Yasser_Ad-Dussary_128kbps"
+        video, title, nxt = make_chunk(p["surah"], p["ayah"], rc)
 print("Made:", title or f"Facebook Quran image {p['surah']}:{p['ayah']}")
 
 # --- وضع التجربة ---

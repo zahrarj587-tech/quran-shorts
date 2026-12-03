@@ -2,6 +2,7 @@ import os, subprocess, requests
 from bg import make_bg
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from reciters import RECITERS
+from audio_src import fetch_ayah
 
 RECITER = "Yasser_Ad-Dussary_128kbps"
 W, H = 1080, 1920
@@ -234,9 +235,7 @@ def make_chunk(surah, start_ayah, reciter=RECITER):
         if i == 1 and surah not in (1, 9):
             text = " ".join(text.split()[4:])
         mp3 = f"{WORK}/{i}.mp3"
-        r = requests.get(f"https://everyayah.com/data/{reciter}/{surah:03d}{i:03d}.mp3")
-        r.raise_for_status()
-        open(mp3, "wb").write(r.content)
+        fetch_ayah(reciter, surah, i, mp3, WORK)
         dur = duration(mp3)
         if mp3s and total + dur > MAX_SECONDS:
             break

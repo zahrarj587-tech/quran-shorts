@@ -2,22 +2,22 @@ import json
 import os
 import requests
 import random
+from audio_src import probe
 
 JSON_PATH = os.path.join(os.path.dirname(__file__), "reciters.json")
 
 # تم تحديث القائمة لتشمل أصوات الخشوع والإبداع فقط
 KHUSHOO_KEYS = [
-    "Yasser_Ad-Dussary_128kbps",
-    "Idrees_Abkar_128kbps",
-    "Fares_Abbad_64kbps",
-    "Muhammad_Al_Luhaidan_128kbps",
-    "Khalid_Al_Jalil_128kbps",
-    "Abdullaah_3awwaad_Al-Juhaynee_128kbps",
-    "Mohammad_al_Tablaway_128kbps",
-    "Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net",
-    "Nasser_Alqatami_128kbps",
-    "Muhammad_Abdulkareem_128kbps",
-    "Abdul_Basit_Mujawwad_128kbps"
+ "Yasser_Ad-Dussary_128kbps",
+ "mp3quran:idrees-abkar/r1:12",
+ "Fares_Abbad_64kbps",
+ "mp3quran:khalid-jalil/r1:20",
+ "Nasser_Alqatami_128kbps",
+ "Muhammad_AbdulKareem_128kbps",
+ "Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net",
+ "Mohammad_al_Tablaway_128kbps",
+ "Minshawy_Murattal_128kbps",
+ "Husary_128kbps"
 ]
 
 def load_reciters():
@@ -34,15 +34,10 @@ def available():
     if _ok is None:
         _ok = []
         for k in RECITERS:
-            try:
-                r = requests.get(f"https://everyayah.com/data/{k}/001001.mp3", stream=True, timeout=20)
-                if r.status_code == 200:
-                    _ok.append(k)
-                r.close()
-            except Exception:
-                pass
-        if not _ok:
-            _ok = ["Yasser_Ad-Dussary_128kbps"]
+            if probe(k):
+                _ok.append(k)
+    if not _ok:
+        _ok = ["Yasser_Ad-Dussary_128kbps"]
     return _ok
 
 def pick(n):
