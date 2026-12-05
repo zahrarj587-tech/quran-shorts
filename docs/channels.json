@@ -1,37 +1,49 @@
 {
- "updated": "2026-12-05T12:01:36.589569Z",
+ "updated": "2026-12-05T20:33:23.924845Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-05T12:01:36.589569Z",
+   "at": "2026-12-05T20:33:23.924845Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 264,
+   "subs": 290,
    "subs_rounded": true,
-   "recent_views_total": 7473,
+   "recent_views_total": 8012,
    "recent_videos": [
+    {
+     "id": "fYH9wg7FOgA",
+     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 255 | محمد عبد الكريم #Shorts",
+     "date": "2026-12-05T16:48:42+00:00",
+     "views": 316
+    },
+    {
+     "id": "Vu-RC5xatdQ",
+     "title": "من سورة البَقَرَةِ، الآيات 254 | القارئ محمد عبد الكريم #Shorts",
+     "date": "2026-12-05T15:17:01+00:00",
+     "views": 641
+    },
     {
      "id": "ukzuSJTHaF4",
      "title": "من سورة البَقَرَةِ، الآيات 252 | القارئ محمد عبد الكريم #Shorts",
      "date": "2026-12-05T11:16:16+00:00",
-     "views": 1
+     "views": 796
     },
     {
      "id": "56jZCyP5h-s",
      "title": "من سورة البَقَرَةِ، الآيات 250 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-05T04:17:15+00:00",
-     "views": 182
+     "views": 268
     },
     {
      "id": "bELPEbeuIAE",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 249 | خالد الجليل #Shorts",
      "date": "2026-12-04T17:04:18+00:00",
-     "views": 192
+     "views": 195
     },
     {
      "id": "udYMiZ3s4NQ",
      "title": "من سورة البَقَرَةِ، الآيات 248 | القارئ فارس عباد #Shorts",
      "date": "2026-12-04T15:49:15+00:00",
-     "views": 1170
+     "views": 1241
     },
     {
      "id": "lWVgJpcPASE",
@@ -43,65 +55,59 @@
      "id": "rG888quCUOU",
      "title": "من سورة البَقَرَةِ، الآيات 246 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-04T10:18:41+00:00",
-     "views": 233
+     "views": 273
     },
     {
      "id": "IKbDaMNmRW4",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 245 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-04T04:46:54+00:00",
-     "views": 734
+     "views": 727
     },
     {
      "id": "oHFhDijRwEs",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 242-244 | ياسر الدوسري #Shorts",
      "date": "2026-12-03T18:08:16+00:00",
      "views": 5
-    },
-    {
-     "id": "hprHfyCJWm8",
-     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 242-244 | ياسر الدوسري #Shorts",
-     "date": "2026-12-03T17:58:00+00:00",
-     "views": 622
-    },
-    {
-     "id": "EVBrtPSVpSk",
-     "title": "سورة البَقَرَةِ (240-241) | تلاوة بصوت محمد صديق المنشاوي #Shorts",
-     "date": "2026-12-03T15:50:29+00:00",
-     "views": 190
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-05T12:01:36.589569Z",
+   "at": "2026-12-05T20:33:23.924845Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 3891,
+   "recent_views_total": 3832,
    "recent_videos": [
+    {
+     "id": "IcmCGe4Qki8",
+     "title": "Why Familiar Songs Change Your Memory #Shorts",
+     "date": "2026-12-05T16:20:41+00:00",
+     "views": 4
+    },
     {
      "id": "6vsb5La26oc",
      "title": "The Psychology of Cheating #Shorts",
      "date": "2026-12-03T22:06:27+00:00",
-     "views": 471
+     "views": 477
     },
     {
      "id": "FjSn_-fCYS8",
      "title": "The Psychology of Silent Treatment #Shorts",
      "date": "2026-12-03T20:48:00+00:00",
-     "views": 463
+     "views": 477
     },
     {
      "id": "HFDY6K4jsPU",
      "title": "The Dark Triad Personality #Shorts",
      "date": "2026-12-03T19:12:24+00:00",
-     "views": 570
+     "views": 586
     },
     {
      "id": "9fSJ3qtYCFY",
      "title": "Body Language of Deception #Shorts",
      "date": "2026-12-03T18:19:20+00:00",
-     "views": 156
+     "views": 161
     },
     {
      "id": "7n9Yq-AQV2s",
@@ -125,43 +131,37 @@
      "id": "PVyLJAmebow",
      "title": "Breadcrumbing Explained #Shorts",
      "date": "2026-12-02T14:45:45+00:00",
-     "views": 176
+     "views": 178
     },
     {
      "id": "N8UW11JDw7M",
      "title": "The Danger of Love Bombing #Shorts",
      "date": "2026-12-02T13:50:11+00:00",
      "views": 131
-    },
-    {
-     "id": "FToaTiGEoS4",
-     "title": "DARVO Manipulation Tactic #Shorts",
-     "date": "2026-12-02T12:23:12+00:00",
-     "views": 169
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-05T12:01:36.589569Z",
+   "at": "2026-12-05T20:33:23.924845Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 12,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-05T12:01:36.589569Z",
+   "at": "2026-12-05T20:33:23.924845Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6417,
    "likes": 45000,
    "videos": 141,
    "name": "رشاد الجمل",
-   "views": 1449585
+   "views": 1449663
   }
  }
 }
