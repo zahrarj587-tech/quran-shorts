@@ -1,4 +1,5 @@
 import os, subprocess, requests
+import video_bg
 from bg import make_bg
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from reciters import RECITERS
@@ -170,17 +171,23 @@ def render_stack(texts, first_ayah, out_dir):
             k += 1
     return per_ayah
 
-def build_clip(base_png, chrome_png, static_pngs, new_pngs, mp3, dur, zoom_off, out, new_weights=None):
+def build_clip(base_png, chrome_png, static_pngs, new_pngs, mp3, dur, zoom_off, out, new_weights=None,
+               bg_video=None, bg_offset=0.0):
     # خلفية بزوم بطيء مستمر عبر المقاطع + الإطار ثابت + الآيات السابقة ثابتة +
     # أسطر الآية الجديدة بتدخل سطر ورا سطر موزعة على مدة الآية بنسبة طول كل سطر
-    inputs = ["-loop", "1", "-i", base_png, "-loop", "1", "-i", chrome_png]
+    if bg_video:
+        inputs = ["-ss", f"{bg_offset:.3f}", "-t", f"{dur:.3f}", "-i", bg_video,
+                  "-loop", "1", "-i", chrome_png]
+    else:
+        inputs = ["-loop", "1", "-i", base_png, "-loop", "1", "-i", chrome_png]
     for p in static_pngs + new_pngs:
         inputs += ["-loop", "1", "-i", p]
     inputs += ["-i", mp3]
     ns, nn = len(static_pngs), len(new_pngs)
     zoom = (f"zoompan=z='min(1.08,1+0.0002*(on+{zoom_off}))':"
             "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920")
-    fc = [f"[0:v]{zoom}[v0]", "[v0][1:v]overlay=0:0[v1]"]
+    bg_filter = "setsar=1,fps=30" if bg_video else zoom
+    fc = [f"[0:v]{bg_filter}[v0]", "[v0][1:v]overlay=0:0[v1]"]
     cur, idx = "v1", 2
     for k in range(ns):
         fc.append(f"[{cur}][{idx}:v]overlay=0:0[v{idx}]")
@@ -200,7 +207,7 @@ def build_clip(base_png, chrome_png, static_pngs, new_pngs, mp3, dur, zoom_off, 
     subprocess.run(["ffmpeg", "-y", *inputs,
         "-filter_complex", ";".join(fc),
         "-map", "[vout]", "-map", f"{ns+nn+2}:a", "-shortest", "-r", "30",
-        "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage",
+        "-c:v", "libx264", "-preset", "veryfast", *(["-tune", "stillimage"] if not bg_video else []),
         "-pix_fmt", "yuv420p",
         "-af", "loudnorm=I=-14:TP=-1.0:LRA=11",
         "-c:a", "aac", out], check=True)
@@ -242,15 +249,26 @@ def make_chunk(surah, start_ayah, reciter=RECITER):
         mp3s.append(mp3); durs.append(dur); texts.append(text)
         total += dur; last = i; i += 1
     per_ayah = render_stack(texts, start_ayah, WORK)
+    bg_video, bg_off = None, 0.0
+    try:
+        theme = video_bg.pick_theme(texts)
+        if theme:
+            clip = video_bg.fetch(theme, WORK, surah * 7 + start_ayah)
+            bg_video = video_bg.prepare(clip, theme, WORK, total + 1.0)
+    except Exception as e:
+        print("moving background skipped:", type(e).__name__, e)
+        bg_video = None
     clips, zoom_off = [], 0
     for j, (mp3, dur) in enumerate(zip(mp3s, durs)):
         static_pngs = [p for aj in range(j) for p, _ in per_ayah[aj]]
         new_pngs = [p for p, _ in per_ayah[j]]
         new_weights = [w for _, w in per_ayah[j]]
         clip = f"{WORK}/{start_ayah + j}.mp4"
-        build_clip(frame_png, chrome_png, static_pngs, new_pngs, mp3, dur, zoom_off, clip, new_weights)
+        build_clip(frame_png, chrome_png, static_pngs, new_pngs, mp3, dur, zoom_off, clip, new_weights,
+                   bg_video=bg_video, bg_offset=bg_off)
         clips.append(clip)
         zoom_off += int(round((dur + 0.04) * 30))
+        bg_off += dur
     lst = f"{WORK}/list.txt"
     open(lst, "w").write("".join(f"file '{os.path.basename(c)}'\n" for c in clips))
     final = f"{WORK}/final.mp4"
