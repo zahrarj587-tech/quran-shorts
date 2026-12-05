@@ -1,43 +1,55 @@
 {
- "updated": "2026-12-05T02:55:37.580352Z",
+ "updated": "2026-12-05T12:01:36.589569Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-05T02:55:37.580352Z",
+   "at": "2026-12-05T12:01:36.589569Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 263,
+   "subs": 264,
    "subs_rounded": true,
-   "recent_views_total": 7263,
+   "recent_views_total": 7473,
    "recent_videos": [
+    {
+     "id": "ukzuSJTHaF4",
+     "title": "من سورة البَقَرَةِ، الآيات 252 | القارئ محمد عبد الكريم #Shorts",
+     "date": "2026-12-05T11:16:16+00:00",
+     "views": 1
+    },
+    {
+     "id": "56jZCyP5h-s",
+     "title": "من سورة البَقَرَةِ، الآيات 250 | القارئ إدريس أبكر #Shorts",
+     "date": "2026-12-05T04:17:15+00:00",
+     "views": 182
+    },
     {
      "id": "bELPEbeuIAE",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 249 | خالد الجليل #Shorts",
      "date": "2026-12-04T17:04:18+00:00",
-     "views": 188
+     "views": 192
     },
     {
      "id": "udYMiZ3s4NQ",
      "title": "من سورة البَقَرَةِ، الآيات 248 | القارئ فارس عباد #Shorts",
      "date": "2026-12-04T15:49:15+00:00",
-     "views": 1035
+     "views": 1170
     },
     {
      "id": "lWVgJpcPASE",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 247 | ياسر الدوسري #Shorts",
      "date": "2026-12-04T13:02:32+00:00",
-     "views": 1073
+     "views": 1164
     },
     {
      "id": "rG888quCUOU",
      "title": "من سورة البَقَرَةِ، الآيات 246 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-04T10:18:41+00:00",
-     "views": 212
+     "views": 233
     },
     {
      "id": "IKbDaMNmRW4",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 245 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-04T04:46:54+00:00",
-     "views": 700
+     "views": 734
     },
     {
      "id": "oHFhDijRwEs",
@@ -49,77 +61,65 @@
      "id": "hprHfyCJWm8",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 242-244 | ياسر الدوسري #Shorts",
      "date": "2026-12-03T17:58:00+00:00",
-     "views": 596
+     "views": 622
     },
     {
      "id": "EVBrtPSVpSk",
      "title": "سورة البَقَرَةِ (240-241) | تلاوة بصوت محمد صديق المنشاوي #Shorts",
      "date": "2026-12-03T15:50:29+00:00",
-     "views": 187
-    },
-    {
-     "id": "2wXzdp20pvU",
-     "title": "سورة البَقَرَةِ (238-239) | تلاوة بصوت إدريس أبكر #Shorts",
-     "date": "2026-12-03T14:17:11+00:00",
-     "views": 1015
-    },
-    {
-     "id": "yD0N4ddpJ3g",
-     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 237 | أحمد العجمي #Shorts",
-     "date": "2026-12-03T12:05:34+00:00",
-     "views": 300
+     "views": 190
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-05T02:55:37.580352Z",
+   "at": "2026-12-05T12:01:36.589569Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 3727,
+   "recent_views_total": 3891,
    "recent_videos": [
     {
      "id": "6vsb5La26oc",
      "title": "The Psychology of Cheating #Shorts",
      "date": "2026-12-03T22:06:27+00:00",
-     "views": 415
+     "views": 471
     },
     {
      "id": "FjSn_-fCYS8",
      "title": "The Psychology of Silent Treatment #Shorts",
      "date": "2026-12-03T20:48:00+00:00",
-     "views": 418
+     "views": 463
     },
     {
      "id": "HFDY6K4jsPU",
      "title": "The Dark Triad Personality #Shorts",
      "date": "2026-12-03T19:12:24+00:00",
-     "views": 537
+     "views": 570
     },
     {
      "id": "9fSJ3qtYCFY",
      "title": "Body Language of Deception #Shorts",
      "date": "2026-12-03T18:19:20+00:00",
-     "views": 146
+     "views": 156
     },
     {
      "id": "7n9Yq-AQV2s",
      "title": "The Psychology of Isolation #Shorts",
      "date": "2026-12-03T16:27:00+00:00",
-     "views": 293
+     "views": 310
     },
     {
      "id": "xh6dR9GNNiw",
      "title": "The 80/20 Rule in Relationships #Shorts",
      "date": "2026-12-02T18:03:58+00:00",
-     "views": 952
+     "views": 954
     },
     {
      "id": "Y9Ds_YPmmUk",
      "title": "How Gaslighting Works #Shorts",
      "date": "2026-12-02T16:28:56+00:00",
-     "views": 98
+     "views": 99
     },
     {
      "id": "PVyLJAmebow",
@@ -143,7 +143,7 @@
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-05T02:55:37.580352Z",
+   "at": "2026-12-05T12:01:36.589569Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 12,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-05T02:55:37.580352Z",
+   "at": "2026-12-05T12:01:36.589569Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6417,
    "likes": 45000,
    "videos": 141,
    "name": "رشاد الجمل",
-   "views": 1449540
+   "views": 1449585
   }
  }
 }
