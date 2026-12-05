@@ -78,6 +78,10 @@ for sid, t, stype in slots:
         slot_type = stype
         break
 
+if os.environ.get("TEST_MODE") == "true" and not slot:
+    slot = f"{today}-test-{now:%H%M}"
+    slot_type = "video"
+
 if os.environ.get("FORCE") == "true" and not slot:
     slot = f"{today}-manual-{now:%H%M}"
     slot_type = "video"
