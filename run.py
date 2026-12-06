@@ -7,6 +7,11 @@ from googleapiclient.http import MediaFileUpload
 from fb_image import render_ayah_image, post_facebook_image
 from ig import publish_image, publish_reel
 
+def _pub(name):
+    return os.environ.get(name, "").strip().lower() != "false"
+PUB_YT, PUB_FB, PUB_IG = _pub("PUBLISH_YT"), _pub("PUBLISH_FB"), _pub("PUBLISH_IG")
+FORCE_YT = PUB_YT and os.environ.get("FORCE_YOUTUBE", "").strip().lower() == "true"
+
 def publish_image_asset(image_path, surah, ayah):
     """Commit a unique public JPEG so Meta can fetch it from raw.githubusercontent.com."""
     repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -148,7 +153,7 @@ if slot_type == "fb_image":
 
 # 1. يوتيوب (في بلوك منفصل عشان لو فشل ميقفش الباقي)
 yt_id = None
-if is_prayer_video_slot():
+if (FORCE_YT or is_prayer_video_slot()):
     try:
         creds = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
             token_uri="https://oauth2.googleapis.com/token",
@@ -176,13 +181,14 @@ if is_prayer_video_slot():
     except Exception as e:
         print(f"❌ YouTube Upload Failed: {e}")
 else:
-    print("YouTube skipped: not one of the five Cairo prayer slots.")
+    print("YouTube skipped: gate closed or YouTube not selected.")
 
 # 2. فيسبوك (في بلوك منفصل)
 fb_ok = False
 photo_id = None
 pid, tok = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
-if pid and tok:
+fb_err = None
+if PUB_FB and pid and tok:
     try:
         if slot_type == "fb_image":
             if image_caption:
@@ -195,6 +201,7 @@ if pid and tok:
             start_response = requests.post(g, data={"upload_phase": "start", "access_token": tok})
             start = start_response.json()
             if not start.get("upload_url"):
+                fb_err = "%d %s" % (start_response.status_code, start_response.text[:300])
                 print("Facebook Reel start failed:", start_response.status_code, start)
                 raise RuntimeError("Facebook Reel start response missing upload_url")
             data = open(video, "rb").read()
@@ -204,13 +211,16 @@ if pid and tok:
             fb_ok = True
     except Exception as e:
         print(f"❌ Facebook Upload Failed: {e}")
+        fb_err = fb_err or str(e)
 else:
-    print("Facebook skipped (No keys).")
+    print("Facebook skipped: not selected or no keys.")
 
 # 3. Instagram is isolated: its failure must not stop YouTube or Facebook.
 ig_media_id = None
 try:
-    if slot_type == "fb_image":
+    if not PUB_IG:
+        print("Instagram skipped: not selected.")
+    elif slot_type == "fb_image":
         if image_caption and os.environ.get("IG_ACCESS_TOKEN", "").strip():
             public_url = publish_image_asset(image_path, p["surah"], p["ayah"])
             ig_media_id = publish_image(public_url, image_caption)
@@ -234,7 +244,7 @@ if yt_id or fb_ok or ig_media_id:
     st["log"].append({"t": datetime.datetime.utcnow().isoformat() + "Z",
         "title": title or f"FB Quran image {p['surah']}:{p['ayah']}", "reciter": reciter_name,
         "yt": yt_id or "N/A", "fb": photo_id if slot_type == "fb_image" else ("video" if fb_ok else None),
-        "ig": ig_media_id or "N/A"})
+        "ig": ig_media_id or "N/A", "fb_err": fb_err})
     st["next"] = {"surah": nxt["surah"], "ayah": nxt["ayah"]}
     st["slots"] = (st.get("slots", []) + [os.environ.get("SLOT", "")])[-60:]
     json.dump(st, open("stats.json", "w"), ensure_ascii=False)

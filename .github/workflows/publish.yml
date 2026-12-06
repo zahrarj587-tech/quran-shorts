@@ -1,0 +1,82 @@
+name: publish
+on:
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: 'Platforms'
+        type: choice
+        options:
+          - 'yt+fb+ig'
+          - 'yt+fb'
+          - 'yt+ig'
+          - 'fb+ig'
+          - 'yt'
+          - 'fb'
+          - 'ig'
+        default: 'yt+fb+ig'
+      test_mode:
+        description: 'Test Mode - render only, do not publish'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+        default: 'false'
+      allow_recent:
+        description: 'Publish even if a video went out less than 60 min ago'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+        default: 'false'
+concurrency:
+  group: post
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Guard
+        id: g
+        run: python publish_guard.py
+        env:
+          PLATFORMS: ${{ github.event.inputs.platforms }}
+          ALLOW_RECENT: ${{ github.event.inputs.allow_recent }}
+      - name: Publish
+        if: steps.g.outputs.go == 'true'
+        run: python run.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SLOT: ${{ steps.g.outputs.slot }}
+          SLOT_TYPE: video
+          TEST_MODE: ${{ github.event.inputs.test_mode }}
+          PUBLISH_YT: ${{ steps.g.outputs.yt }}
+          PUBLISH_FB: ${{ steps.g.outputs.fb }}
+          PUBLISH_IG: ${{ steps.g.outputs.ig }}
+          FORCE_YOUTUBE: ${{ steps.g.outputs.force_yt }}
+      - name: Commit progress
+        if: steps.g.outputs.go == 'true' && github.event.inputs.test_mode != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add progress.json stats.json tafsir_state.json
+          git commit -m "Manual publish [skip ci]" || echo "No changes"
+          git pull --rebase
+          git push
