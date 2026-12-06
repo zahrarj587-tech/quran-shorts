@@ -10,7 +10,7 @@ on:
         options:
           - 'true'
           - 'false'
-        default: 'true'
+        default: 'false'
       force:
         description: 'Force a post now (ignore the schedule)'
         type: choice
