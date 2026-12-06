@@ -171,6 +171,18 @@ def render_stack(texts, first_ayah, out_dir):
             k += 1
     return per_ayah
 
+STILL_TARGET, STILL_MIN_FACTOR = 65, 0.80
+
+def still_filter(base_png):
+    # الخلفية الثابتة: مفيش أي حركة، وتغميق بسيط محسوب على شريط الكلام
+    from PIL import Image, ImageStat
+    zone = Image.open(base_png).convert("L").crop((0, STACK_TOP, W, STACK_BOTTOM))
+    lum = ImageStat.Stat(zone).mean[0]
+    k = 1.0 if lum <= STILL_TARGET else max(STILL_MIN_FACTOR, STILL_TARGET / lum)
+    print("still: zone_luma=%.0f darken=%.2f" % (lum, k))
+    return ("setsar=1,fps=30,lutrgb=r='val*%.3f':g='val*%.3f':b='val*%.3f'"
+            % (k, k, k))
+
 def build_clip(base_png, chrome_png, static_pngs, new_pngs, mp3, dur, zoom_off, out, new_weights=None,
                bg_video=None, bg_offset=0.0):
     # خلفية بزوم بطيء مستمر عبر المقاطع + الإطار ثابت + الآيات السابقة ثابتة +
@@ -184,9 +196,7 @@ def build_clip(base_png, chrome_png, static_pngs, new_pngs, mp3, dur, zoom_off, 
         inputs += ["-loop", "1", "-i", p]
     inputs += ["-i", mp3]
     ns, nn = len(static_pngs), len(new_pngs)
-    zoom = (f"zoompan=z='min(1.08,1+0.0002*(on+{zoom_off}))':"
-            "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920")
-    bg_filter = "setsar=1,fps=30" if bg_video else zoom
+    bg_filter = "setsar=1,fps=30" if bg_video else still_filter(base_png)
     fc = [f"[0:v]{bg_filter}[v0]", "[v0][1:v]overlay=0:0[v1]"]
     cur, idx = "v1", 2
     for k in range(ns):

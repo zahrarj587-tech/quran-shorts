@@ -23,15 +23,15 @@ import requests
 #              enough on its own.
 CLIPS = {
     "rain": [("47872",
-              "https://cdn.pixabay.com/video/2020/08/23/47872-452577384_medium.mp4",
+              "https://cdn.pixabay.com/video/2020/08/23/47872-452577384_large.mp4",
               "https://pixabay.com/videos/rain-river-lake-mountains-nature-47872/",
               "Ambient_Nature_Atmosphere", "full")],
     "sky": [("169951",
-             "https://cdn.pixabay.com/video/2023/07/04/169951-842348732_medium.mp4",
+             "https://cdn.pixabay.com/video/2023/07/04/169951-842348732_large.mp4",
              "https://pixabay.com/videos/starry-sky-mountains-milky-way-169951/",
              "Kanenori", "full")],
     "fire": [("175974",
-              "https://cdn.pixabay.com/video/2023/08/14/175974-854481146_medium.mp4",
+              "https://cdn.pixabay.com/video/2023/08/14/175974-854481146_large.mp4",
               "https://pixabay.com/videos/flames-fire-campfire-bonfire-175974/",
               "Phile-Rain", "band")],
 }
