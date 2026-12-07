@@ -1,83 +1,83 @@
 {
- "updated": "2026-12-07T02:35:08.963541Z",
+ "updated": "2026-12-07T13:33:34.010614Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-07T02:35:08.963541Z",
+   "at": "2026-12-07T13:33:34.010614Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 309,
+   "subs": 317,
    "subs_rounded": true,
-   "recent_views_total": 9492,
+   "recent_views_total": 8912,
    "recent_videos": [
+    {
+     "id": "ZsDXQDP6NGk",
+     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 271 | محمد عبد الكريم #Shorts",
+     "date": "2026-12-07T10:47:13+00:00",
+     "views": 240
+    },
+    {
+     "id": "ZrBvukNL-oU",
+     "title": "سورة البَقَرَةِ (268-269) | تلاوة بصوت إدريس أبكر #Shorts",
+     "date": "2026-12-07T04:48:04+00:00",
+     "views": 54
+    },
     {
      "id": "V_0Y3wxF14g",
      "title": "من سورة البَقَرَةِ، الآيات 266 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-06T18:04:30+00:00",
-     "views": 837
+     "views": 935
     },
     {
      "id": "w4vci9Yq6G8",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 265 | محمد الطبلاوي #Shorts",
      "date": "2026-12-06T16:48:07+00:00",
-     "views": 802
+     "views": 891
     },
     {
      "id": "mm98xEba8IA",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 263 | فارس عباد #Shorts",
      "date": "2026-12-06T14:31:23+00:00",
-     "views": 881
+     "views": 1019
     },
     {
      "id": "YvNw8kD8u_k",
      "title": "آيات من سورة البَقَرَةِ (261-262) بصوت خالد الجليل #Shorts",
      "date": "2026-12-06T13:18:35+00:00",
-     "views": 247
+     "views": 274
     },
     {
      "id": "x8NQ6Pmyj5M",
      "title": "من سورة البَقَرَةِ، الآيات 260 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-06T11:32:59+00:00",
-     "views": 487
+     "views": 645
     },
     {
      "id": "A782oLkd-gg",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 259 | خالد الجليل #Shorts",
      "date": "2026-12-06T10:21:18+00:00",
-     "views": 169
+     "views": 177
     },
     {
      "id": "odsmUUWn08g",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 257 | محمد الطبلاوي #Shorts",
      "date": "2026-12-06T04:21:15+00:00",
-     "views": 178
+     "views": 199
     },
     {
      "id": "fYH9wg7FOgA",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 255 | محمد عبد الكريم #Shorts",
      "date": "2026-12-05T16:48:42+00:00",
-     "views": 639
-    },
-    {
-     "id": "Vu-RC5xatdQ",
-     "title": "من سورة البَقَرَةِ، الآيات 254 | القارئ محمد عبد الكريم #Shorts",
-     "date": "2026-12-05T15:17:01+00:00",
-     "views": 877
-    },
-    {
-     "id": "ukzuSJTHaF4",
-     "title": "من سورة البَقَرَةِ، الآيات 252 | القارئ محمد عبد الكريم #Shorts",
-     "date": "2026-12-05T11:16:16+00:00",
-     "views": 843
+     "views": 644
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-07T02:35:08.963541Z",
+   "at": "2026-12-07T13:33:34.010614Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 3503,
+   "recent_views_total": 3507,
    "recent_videos": [
     {
      "id": "KgvlI9RtFKc",
@@ -95,13 +95,13 @@
      "id": "nyRpw7yyWj4",
      "title": "Why a Familiar Room Feels Different #Shorts",
      "date": "2026-12-05T23:43:25+00:00",
-     "views": 22
+     "views": 23
     },
     {
      "id": "trQVxAZZINs",
      "title": "Why Embarrassment Feels Like a Spotlight #Shorts",
      "date": "2026-12-05T22:44:03+00:00",
-     "views": 12
+     "views": 13
     },
     {
      "id": "dVTBwY7Ighk",
@@ -125,7 +125,7 @@
      "id": "FjSn_-fCYS8",
      "title": "The Psychology of Silent Treatment #Shorts",
      "date": "2026-12-03T20:48:00+00:00",
-     "views": 490
+     "views": 491
     },
     {
      "id": "HFDY6K4jsPU",
@@ -143,25 +143,25 @@
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-07T02:35:08.963541Z",
+   "at": "2026-12-07T13:33:34.010614Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
-   "subs": 12,
+   "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-07T02:35:08.963541Z",
+   "at": "2026-12-07T13:33:34.010614Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6417,
+   "subs": 6416,
    "likes": 45000,
    "videos": 141,
    "name": "رشاد الجمل",
-   "views": 1450102
+   "views": 1450179
   }
  }
 }
