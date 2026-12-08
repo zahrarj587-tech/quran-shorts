@@ -1,83 +1,83 @@
 {
- "updated": "2026-12-07T13:33:34.010614Z",
+ "updated": "2026-12-08T04:25:54.887479Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-07T13:33:34.010614Z",
+   "at": "2026-12-08T04:25:54.887479Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 317,
+   "subs": 327,
    "subs_rounded": true,
-   "recent_views_total": 8912,
+   "recent_views_total": 8177,
    "recent_videos": [
+    {
+     "id": "iY3hTQc13dw",
+     "title": "آيات من سورة البَقَرَةِ (277-278) بصوت محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-08T04:17:59+00:00",
+     "views": 0
+    },
+    {
+     "id": "IKm1trCiSGg",
+     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 275 | محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-07T17:50:28+00:00",
+     "views": 361
+    },
+    {
+     "id": "cKmkPpMwJgs",
+     "title": "من سورة البَقَرَةِ، الآيات 274 | القارئ إدريس أبكر #Shorts",
+     "date": "2026-12-07T16:32:23+00:00",
+     "views": 636
+    },
+    {
+     "id": "VfO7CKVLmaw",
+     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 273 | محمد الطبلاوي #Shorts",
+     "date": "2026-12-07T15:18:14+00:00",
+     "views": 256
+    },
+    {
+     "id": "nWSoK7yLM4Q",
+     "title": "من سورة البَقَرَةِ، الآيات 272 | القارئ خالد الجليل #Shorts",
+     "date": "2026-12-07T14:02:39+00:00",
+     "views": 754
+    },
     {
      "id": "ZsDXQDP6NGk",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 271 | محمد عبد الكريم #Shorts",
      "date": "2026-12-07T10:47:13+00:00",
-     "views": 240
+     "views": 306
     },
     {
      "id": "ZrBvukNL-oU",
      "title": "سورة البَقَرَةِ (268-269) | تلاوة بصوت إدريس أبكر #Shorts",
      "date": "2026-12-07T04:48:04+00:00",
-     "views": 54
+     "views": 260
     },
     {
      "id": "V_0Y3wxF14g",
      "title": "من سورة البَقَرَةِ، الآيات 266 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-06T18:04:30+00:00",
-     "views": 935
+     "views": 1099
     },
     {
      "id": "w4vci9Yq6G8",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 265 | محمد الطبلاوي #Shorts",
      "date": "2026-12-06T16:48:07+00:00",
-     "views": 891
+     "views": 944
     },
     {
      "id": "mm98xEba8IA",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 263 | فارس عباد #Shorts",
      "date": "2026-12-06T14:31:23+00:00",
-     "views": 1019
-    },
-    {
-     "id": "YvNw8kD8u_k",
-     "title": "آيات من سورة البَقَرَةِ (261-262) بصوت خالد الجليل #Shorts",
-     "date": "2026-12-06T13:18:35+00:00",
-     "views": 274
-    },
-    {
-     "id": "x8NQ6Pmyj5M",
-     "title": "من سورة البَقَرَةِ، الآيات 260 | القارئ إدريس أبكر #Shorts",
-     "date": "2026-12-06T11:32:59+00:00",
-     "views": 645
-    },
-    {
-     "id": "A782oLkd-gg",
-     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 259 | خالد الجليل #Shorts",
-     "date": "2026-12-06T10:21:18+00:00",
-     "views": 177
-    },
-    {
-     "id": "odsmUUWn08g",
-     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 257 | محمد الطبلاوي #Shorts",
-     "date": "2026-12-06T04:21:15+00:00",
-     "views": 199
-    },
-    {
-     "id": "fYH9wg7FOgA",
-     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 255 | محمد عبد الكريم #Shorts",
-     "date": "2026-12-05T16:48:42+00:00",
-     "views": 644
+     "views": 1362
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-07T13:33:34.010614Z",
+   "at": "2026-12-08T04:25:54.887479Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 3507,
+   "recent_views_total": 3522,
    "recent_videos": [
     {
      "id": "KgvlI9RtFKc",
@@ -89,7 +89,7 @@
      "id": "AlgKx8vkY3E",
      "title": "Why a Small Favor Can Change a Friendship #Shorts",
      "date": "2026-12-06T02:03:25+00:00",
-     "views": 21
+     "views": 22
     },
     {
      "id": "nyRpw7yyWj4",
@@ -101,13 +101,13 @@
      "id": "trQVxAZZINs",
      "title": "Why Embarrassment Feels Like a Spotlight #Shorts",
      "date": "2026-12-05T22:44:03+00:00",
-     "views": 13
+     "views": 14
     },
     {
      "id": "dVTBwY7Ighk",
      "title": "Why Waiting Changes Your Memory #Shorts",
      "date": "2026-12-05T21:53:32+00:00",
-     "views": 9
+     "views": 10
     },
     {
      "id": "IcmCGe4Qki8",
@@ -119,19 +119,19 @@
      "id": "6vsb5La26oc",
      "title": "The Psychology of Cheating #Shorts",
      "date": "2026-12-03T22:06:27+00:00",
-     "views": 486
+     "views": 489
     },
     {
      "id": "FjSn_-fCYS8",
      "title": "The Psychology of Silent Treatment #Shorts",
      "date": "2026-12-03T20:48:00+00:00",
-     "views": 491
+     "views": 492
     },
     {
      "id": "HFDY6K4jsPU",
      "title": "The Dark Triad Personality #Shorts",
      "date": "2026-12-03T19:12:24+00:00",
-     "views": 589
+     "views": 590
     },
     {
      "id": "9fSJ3qtYCFY",
@@ -143,25 +143,25 @@
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-07T13:33:34.010614Z",
+   "at": "2026-12-08T04:25:54.887479Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "ValueError",
+   "error": "HTTPError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-07T13:33:34.010614Z",
+   "at": "2026-12-08T04:25:54.887479Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6416,
    "likes": 45000,
    "videos": 141,
    "name": "رشاد الجمل",
-   "views": 1450179
+   "views": 1450388
   }
  }
 }
