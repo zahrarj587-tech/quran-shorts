@@ -1,78 +1,78 @@
 {
- "updated": "2026-12-08T18:33:30.056277Z",
+ "updated": "2026-12-09T05:51:23.084709Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-08T18:33:30.056277Z",
+   "at": "2026-12-09T05:51:23.084709Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 333,
+   "subs": 339,
    "subs_rounded": true,
-   "recent_views_total": 7934,
+   "recent_views_total": 9151,
    "recent_videos": [
+    {
+     "id": "8qk8OSDkYdE",
+     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 285 | ياسر الدوسري #Shorts",
+     "date": "2026-12-09T04:03:50+00:00",
+     "views": 2
+    },
     {
      "id": "LMOLlATyzGY",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 283 | ياسر الدوسري #Shorts",
      "date": "2026-12-08T17:22:25+00:00",
-     "views": 0
+     "views": 4
     },
     {
      "id": "TieaLqjcNVY",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 283 | ياسر الدوسري #Shorts",
      "date": "2026-12-08T17:19:00+00:00",
-     "views": 71
+     "views": 856
     },
     {
      "id": "x0IjZdnplYk",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 281 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-08T13:01:54+00:00",
-     "views": 578
+     "views": 799
     },
     {
      "id": "3Gz2AuyRIrQ",
      "title": "من سورة البَقَرَةِ، الآيات 280 | القارئ محمود خليل الحصري #Shorts",
      "date": "2026-12-08T10:47:02+00:00",
-     "views": 204
+     "views": 260
     },
     {
      "id": "iY3hTQc13dw",
      "title": "آيات من سورة البَقَرَةِ (277-278) بصوت محمد صديق المنشاوي #Shorts",
      "date": "2026-12-08T04:17:59+00:00",
-     "views": 292
+     "views": 447
     },
     {
      "id": "IKm1trCiSGg",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 275 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-07T17:50:28+00:00",
-     "views": 489
+     "views": 547
     },
     {
      "id": "cKmkPpMwJgs",
      "title": "من سورة البَقَرَةِ، الآيات 274 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-07T16:32:23+00:00",
-     "views": 752
+     "views": 797
     },
     {
      "id": "VfO7CKVLmaw",
      "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 273 | محمد الطبلاوي #Shorts",
      "date": "2026-12-07T15:18:14+00:00",
-     "views": 291
+     "views": 301
     },
     {
      "id": "nWSoK7yLM4Q",
      "title": "من سورة البَقَرَةِ، الآيات 272 | القارئ خالد الجليل #Shorts",
      "date": "2026-12-07T14:02:39+00:00",
-     "views": 791
-    },
-    {
-     "id": "ZsDXQDP6NGk",
-     "title": "تلاوة خاشعة من سورة البَقَرَةِ، الآيات 271 | محمد عبد الكريم #Shorts",
-     "date": "2026-12-07T10:47:13+00:00",
-     "views": 306
+     "views": 819
     }
    ]
   },
   "youtube_psych": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-08T18:33:30.056277Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
@@ -139,29 +139,30 @@
      "date": "2026-12-03T20:48:00+00:00",
      "views": 492
     }
-   ]
+   ],
+   "error": "HTTPError"
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-08T18:33:30.056277Z",
+   "at": "2026-12-09T05:51:23.084709Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "ValueError",
+   "error": "HTTPError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T18:33:30.056277Z",
+   "at": "2026-12-09T05:51:23.084709Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6416,
+   "subs": 6417,
    "likes": 45000,
-   "videos": 141,
+   "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1450563
+   "views": 1450910
   }
  }
 }
