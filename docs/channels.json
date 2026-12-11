@@ -1,95 +1,119 @@
 {
- "updated": "2026-12-11T05:55:07.739833Z",
+ "updated": "2026-12-11T23:36:22.388535Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-11T05:55:07.739833Z",
+   "at": "2026-12-11T23:36:22.388535Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 381,
+   "subs": 408,
    "subs_rounded": true,
-   "recent_views_total": 10653,
+   "recent_views_total": 13114,
    "recent_videos": [
+    {
+     "id": "hJxhLOMMfL0",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (27-28) بصوت خالد الجليل #Shorts",
+     "date": "2026-12-11T17:18:02+00:00",
+     "views": 761
+    },
+    {
+     "id": "xcYafIpHcOI",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 26 | القارئ محمد عبد الكريم #Shorts",
+     "date": "2026-12-11T16:02:12+00:00",
+     "views": 583
+    },
+    {
+     "id": "VJf62VxNMSY",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 25 | ناصر القطامي #Shorts",
+     "date": "2026-12-11T13:34:24+00:00",
+     "views": 510
+    },
+    {
+     "id": "lHgj-futMfs",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (23-24) بصوت ناصر القطامي #Shorts",
+     "date": "2026-12-11T11:33:59+00:00",
+     "views": 633
+    },
     {
      "id": "XeiK-i_TR6Q",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 21 | ياسر الدوسري #Shorts",
      "date": "2026-12-11T03:32:28+00:00",
-     "views": 84
+     "views": 1155
     },
     {
      "id": "WkWbJXwYPBQ",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 19 | فارس عباد #Shorts",
      "date": "2026-12-10T17:17:52+00:00",
-     "views": 847
+     "views": 1130
     },
     {
      "id": "gUpMITs8JbQ",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 18 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-10T15:33:16+00:00",
-     "views": 763
+     "views": 1045
     },
     {
      "id": "vL8uxySSa7w",
      "title": "سورة آلِ عِمۡرَانَ (16-17) | تلاوة بصوت محمود خليل الحصري #Shorts",
      "date": "2026-12-10T13:48:43+00:00",
-     "views": 641
+     "views": 907
     },
     {
      "id": "gdFbOM5iU0k",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 14 | القارئ محمد صديق المنشاوي #Shorts",
      "date": "2026-12-10T10:17:54+00:00",
-     "views": 674
+     "views": 801
     },
     {
      "id": "JAWAfmGr4bM",
      "title": "آيات من سورة آلِ عِمۡرَانَ (11-12) بصوت محمد صديق المنشاوي #Shorts",
      "date": "2026-12-10T04:47:24+00:00",
-     "views": 662
-    },
-    {
-     "id": "nXIUiC4BS4I",
-     "title": "سورة آلِ عِمۡرَانَ (8-9) | تلاوة بصوت أحمد العجمي #Shorts",
-     "date": "2026-12-09T17:47:23+00:00",
-     "views": 1027
-    },
-    {
-     "id": "i0EaGuoOSPA",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 7 | أحمد العجمي #Shorts",
-     "date": "2026-12-09T16:04:33+00:00",
-     "views": 596
-    },
-    {
-     "id": "NDZQ_GExcW0",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 4-6 | إدريس أبكر #Shorts",
-     "date": "2026-12-09T14:19:18+00:00",
-     "views": 471
-    },
-    {
-     "id": "oZYkDLkz6Nk",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 1-3 | القارئ أحمد العجمي #Shorts",
-     "date": "2026-12-09T11:03:25+00:00",
-     "views": 1287
+     "views": 843
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-11T05:55:07.739833Z",
+   "at": "2026-12-11T23:36:22.388535Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 228,
+   "recent_views_total": 163,
    "recent_videos": [
+    {
+     "id": "TQTy7pet4ZI",
+     "title": "Why Rehearsed Stories Feel More True #Shorts",
+     "date": "2026-12-11T16:12:42+00:00",
+     "views": 0
+    },
+    {
+     "id": "nc7hFBxAffM",
+     "title": "Why Your Mind Hears Your Name in Noise #Shorts",
+     "date": "2026-12-11T11:18:15+00:00",
+     "views": 8
+    },
+    {
+     "id": "Xy1Z931LMwA",
+     "title": "Why Your Mind Fills in Missing Details #Shorts",
+     "date": "2026-12-11T08:49:05+00:00",
+     "views": 1
+    },
+    {
+     "id": "skXkw5NIpYQ",
+     "title": "Why a Small Win Can Change Your Mood #Shorts",
+     "date": "2026-12-11T07:33:25+00:00",
+     "views": 2
+    },
     {
      "id": "TZ8-lIxwjtI",
      "title": "Why Your Accent Changes Around Friends #Shorts",
      "date": "2026-12-11T05:35:39+00:00",
-     "views": 0
+     "views": 2
     },
     {
      "id": "1B1DskAqO9c",
      "title": "Why Familiar Smells Bring Back Old Feelings #Shorts",
      "date": "2026-12-10T15:10:06+00:00",
-     "views": 28
+     "views": 33
     },
     {
      "id": "ItU11zIPua0",
@@ -101,67 +125,43 @@
      "id": "ye8uUGLYNJE",
      "title": "Why a Song Can Bring Back a Feeling #Shorts",
      "date": "2026-12-10T07:18:45+00:00",
-     "views": 7
+     "views": 8
     },
     {
      "id": "Xax1ZX4gvJI",
      "title": "Why Borrowed Stress Feels Like Your Own #Shorts",
      "date": "2026-12-10T05:37:09+00:00",
-     "views": 3
+     "views": 5
     },
     {
      "id": "7BYMv-oFKo4",
      "title": "Why Your Brain Rehearses Awkward Moments #Shorts",
      "date": "2026-12-10T02:41:45+00:00",
      "views": 6
-    },
-    {
-     "id": "55z0QpefcDQ",
-     "title": "Why Your Hand Keeps Reaching for the Wrong Mug #Shorts",
-     "date": "2026-12-09T12:28:15+00:00",
-     "views": 31
-    },
-    {
-     "id": "qPC1E8OMDC4",
-     "title": "Why Tiny Details Feel So Familiar #Shorts",
-     "date": "2026-12-09T06:19:00+00:00",
-     "views": 18
-    },
-    {
-     "id": "40frcNd821Y",
-     "title": "Why Your Mind Remembers the Almost #Shorts",
-     "date": "2026-12-09T03:09:20+00:00",
-     "views": 1
-    },
-    {
-     "id": "GsJRsdQZfDs",
-     "title": "Why Handwriting Changes What You Remember #Shorts",
-     "date": "2026-12-09T01:15:57+00:00",
-     "views": 17
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-11T05:55:07.739833Z",
+   "at": "2026-12-11T23:36:22.388535Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-11T05:55:07.739833Z",
+   "at": "2026-12-11T23:36:22.388535Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6414,
+   "subs": 6413,
    "likes": 45100,
    "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1451623
+   "views": 1451809
   }
  }
 }
