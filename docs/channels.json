@@ -1,84 +1,102 @@
 {
- "updated": "2026-12-13T05:58:21.473042Z",
+ "updated": "2026-12-13T21:42:57.650800Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-13T05:58:21.473042Z",
+   "at": "2026-12-13T21:42:57.650800Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 433,
+   "subs": 470,
    "subs_rounded": true,
-   "recent_views_total": 14301,
+   "recent_views_total": 16139,
    "recent_videos": [
+    {
+     "id": "Gc8F4w6aYdo",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (47-48) بصوت محمد عبد الكريم #Shorts",
+     "date": "2026-12-13T17:17:13+00:00",
+     "views": 786
+    },
+    {
+     "id": "YtfQqpiTR80",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (45-46) بصوت فارس عباد #Shorts",
+     "date": "2026-12-13T16:02:21+00:00",
+     "views": 929
+    },
+    {
+     "id": "9uADY5-uUCU",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (43-44) بصوت ناصر القطامي #Shorts",
+     "date": "2026-12-13T13:32:26+00:00",
+     "views": 836
+    },
+    {
+     "id": "p5Oi1h5-yYI",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (41-42) بصوت ياسر الدوسري #Shorts",
+     "date": "2026-12-13T10:33:10+00:00",
+     "views": 1100
+    },
     {
      "id": "TSa_DbTi7xY",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 39 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-13T04:02:16+00:00",
-     "views": 48
+     "views": 687
     },
     {
      "id": "jUSfi6vL95w",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 37 | أحمد العجمي #Shorts",
      "date": "2026-12-12T17:17:48+00:00",
-     "views": 866
+     "views": 1018
     },
     {
      "id": "vlifIyHYmwA",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 36 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-12T16:02:42+00:00",
-     "views": 879
+     "views": 1183
     },
     {
      "id": "R6X6eYxjuew",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 35 | خالد الجليل #Shorts",
      "date": "2026-12-12T13:01:47+00:00",
-     "views": 988
+     "views": 1541
     },
     {
      "id": "dWzW4SyAV0g",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 32-34 | إدريس أبكر #Shorts",
      "date": "2026-12-12T11:02:52+00:00",
-     "views": 886
+     "views": 1257
     },
     {
      "id": "1vtDAAfa7w0",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 30 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-12T04:49:01+00:00",
-     "views": 471
-    },
-    {
-     "id": "hJxhLOMMfL0",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (27-28) بصوت خالد الجليل #Shorts",
-     "date": "2026-12-11T17:18:02+00:00",
-     "views": 1079
-    },
-    {
-     "id": "xcYafIpHcOI",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 26 | القارئ محمد عبد الكريم #Shorts",
-     "date": "2026-12-11T16:02:12+00:00",
-     "views": 1313
-    },
-    {
-     "id": "VJf62VxNMSY",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 25 | ناصر القطامي #Shorts",
-     "date": "2026-12-11T13:34:24+00:00",
-     "views": 529
-    },
-    {
-     "id": "lHgj-futMfs",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (23-24) بصوت ناصر القطامي #Shorts",
-     "date": "2026-12-11T11:33:59+00:00",
-     "views": 976
+     "views": 655
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-13T05:58:21.473042Z",
+   "at": "2026-12-13T21:42:57.650800Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 112,
+   "recent_views_total": 63,
    "recent_videos": [
+    {
+     "id": "1zwkiK4KwY8",
+     "title": "Why Explaining Yourself Can Backfire #Shorts",
+     "date": "2026-12-13T14:15:59+00:00",
+     "views": 0
+    },
+    {
+     "id": "DPLRqDqGFGA",
+     "title": "Why Your Mind Copies a Crowd's Mood #Shorts",
+     "date": "2026-12-13T09:24:03+00:00",
+     "views": 1
+    },
+    {
+     "id": "aXaVwRLYgWs",
+     "title": "Why a Room Changes What You Notice #Shorts",
+     "date": "2026-12-13T07:16:19+00:00",
+     "views": 1
+    },
     {
      "id": "7v0KGAOoEJM",
      "title": "Why Your Brain Sees Patterns in Randomness #Shorts",
@@ -89,13 +107,13 @@
      "id": "vcWI_f-TveM",
      "title": "Why Shared Rhythm Builds Trust #Shorts",
      "date": "2026-12-13T04:06:45+00:00",
-     "views": 0
+     "views": 1
     },
     {
      "id": "c3WcwVOjz38",
      "title": "Why Clapping Changes What You Remember #Shorts",
      "date": "2026-12-12T15:28:34+00:00",
-     "views": 12
+     "views": 17
     },
     {
      "id": "L3uy_QE_nyc",
@@ -107,43 +125,25 @@
      "id": "pYOQ_0p-Eh8",
      "title": "Why Naming Feelings Can Change Them #Shorts",
      "date": "2026-12-12T09:02:23+00:00",
-     "views": 4
+     "views": 6
     },
     {
      "id": "S7pNhucxuAU",
      "title": "Why a Different View Can Change Your Choice #Shorts",
      "date": "2026-12-12T07:31:07+00:00",
-     "views": 9
+     "views": 11
     },
     {
      "id": "2DxW2VlafTw",
      "title": "Why a Label Can Change What You Feel #Shorts",
      "date": "2026-12-12T05:30:41+00:00",
      "views": 0
-    },
-    {
-     "id": "TQTy7pet4ZI",
-     "title": "Why Rehearsed Stories Feel More True #Shorts",
-     "date": "2026-12-11T16:12:42+00:00",
-     "views": 0
-    },
-    {
-     "id": "nc7hFBxAffM",
-     "title": "Why Your Mind Hears Your Name in Noise #Shorts",
-     "date": "2026-12-11T11:18:15+00:00",
-     "views": 15
-    },
-    {
-     "id": "Xy1Z931LMwA",
-     "title": "Why Your Mind Fills in Missing Details #Shorts",
-     "date": "2026-12-11T08:49:05+00:00",
-     "views": 1
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-13T05:58:21.473042Z",
+   "at": "2026-12-13T21:42:57.650800Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-13T05:58:21.473042Z",
+   "at": "2026-12-13T21:42:57.650800Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6410,
+   "subs": 6408,
    "likes": 45100,
    "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1452189
+   "views": 1452321
   }
  }
 }
