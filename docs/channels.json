@@ -1,84 +1,102 @@
 {
- "updated": "2026-12-12T14:51:21.313756Z",
+ "updated": "2026-12-13T05:58:21.473042Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-12T14:51:21.313756Z",
+   "at": "2026-12-13T05:58:21.473042Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 414,
+   "subs": 433,
    "subs_rounded": true,
-   "recent_views_total": 12471,
+   "recent_views_total": 14301,
    "recent_videos": [
+    {
+     "id": "TSa_DbTi7xY",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 39 | محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-13T04:02:16+00:00",
+     "views": 48
+    },
+    {
+     "id": "jUSfi6vL95w",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 37 | أحمد العجمي #Shorts",
+     "date": "2026-12-12T17:17:48+00:00",
+     "views": 866
+    },
+    {
+     "id": "vlifIyHYmwA",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 36 | القارئ محمد الطبلاوي #Shorts",
+     "date": "2026-12-12T16:02:42+00:00",
+     "views": 879
+    },
     {
      "id": "R6X6eYxjuew",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 35 | خالد الجليل #Shorts",
      "date": "2026-12-12T13:01:47+00:00",
-     "views": 395
+     "views": 988
     },
     {
      "id": "dWzW4SyAV0g",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 32-34 | إدريس أبكر #Shorts",
      "date": "2026-12-12T11:02:52+00:00",
-     "views": 323
+     "views": 886
     },
     {
      "id": "1vtDAAfa7w0",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 30 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-12T04:49:01+00:00",
-     "views": 216
+     "views": 471
     },
     {
      "id": "hJxhLOMMfL0",
      "title": "آيات من سورة آلِ عِمۡرَانَ (27-28) بصوت خالد الجليل #Shorts",
      "date": "2026-12-11T17:18:02+00:00",
-     "views": 922
+     "views": 1079
     },
     {
      "id": "xcYafIpHcOI",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 26 | القارئ محمد عبد الكريم #Shorts",
      "date": "2026-12-11T16:02:12+00:00",
-     "views": 1010
+     "views": 1313
     },
     {
      "id": "VJf62VxNMSY",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 25 | ناصر القطامي #Shorts",
      "date": "2026-12-11T13:34:24+00:00",
-     "views": 531
+     "views": 529
     },
     {
      "id": "lHgj-futMfs",
      "title": "آيات من سورة آلِ عِمۡرَانَ (23-24) بصوت ناصر القطامي #Shorts",
      "date": "2026-12-11T11:33:59+00:00",
-     "views": 837
-    },
-    {
-     "id": "XeiK-i_TR6Q",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 21 | ياسر الدوسري #Shorts",
-     "date": "2026-12-11T03:32:28+00:00",
-     "views": 1427
-    },
-    {
-     "id": "WkWbJXwYPBQ",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 19 | فارس عباد #Shorts",
-     "date": "2026-12-10T17:17:52+00:00",
-     "views": 1191
-    },
-    {
-     "id": "gUpMITs8JbQ",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 18 | القارئ أحمد العجمي #Shorts",
-     "date": "2026-12-10T15:33:16+00:00",
-     "views": 1082
+     "views": 976
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-12T14:51:21.313756Z",
+   "at": "2026-12-13T05:58:21.473042Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 131,
+   "recent_views_total": 112,
    "recent_videos": [
+    {
+     "id": "7v0KGAOoEJM",
+     "title": "Why Your Brain Sees Patterns in Randomness #Shorts",
+     "date": "2026-12-13T05:53:56+00:00",
+     "views": 0
+    },
+    {
+     "id": "vcWI_f-TveM",
+     "title": "Why Shared Rhythm Builds Trust #Shorts",
+     "date": "2026-12-13T04:06:45+00:00",
+     "views": 0
+    },
+    {
+     "id": "c3WcwVOjz38",
+     "title": "Why Clapping Changes What You Remember #Shorts",
+     "date": "2026-12-12T15:28:34+00:00",
+     "views": 12
+    },
     {
      "id": "L3uy_QE_nyc",
      "title": "Why Scent Can Change Your Judgment #Shorts",
@@ -89,13 +107,13 @@
      "id": "pYOQ_0p-Eh8",
      "title": "Why Naming Feelings Can Change Them #Shorts",
      "date": "2026-12-12T09:02:23+00:00",
-     "views": 1
+     "views": 4
     },
     {
      "id": "S7pNhucxuAU",
      "title": "Why a Different View Can Change Your Choice #Shorts",
      "date": "2026-12-12T07:31:07+00:00",
-     "views": 4
+     "views": 9
     },
     {
      "id": "2DxW2VlafTw",
@@ -113,37 +131,19 @@
      "id": "nc7hFBxAffM",
      "title": "Why Your Mind Hears Your Name in Noise #Shorts",
      "date": "2026-12-11T11:18:15+00:00",
-     "views": 14
+     "views": 15
     },
     {
      "id": "Xy1Z931LMwA",
      "title": "Why Your Mind Fills in Missing Details #Shorts",
      "date": "2026-12-11T08:49:05+00:00",
      "views": 1
-    },
-    {
-     "id": "skXkw5NIpYQ",
-     "title": "Why a Small Win Can Change Your Mood #Shorts",
-     "date": "2026-12-11T07:33:25+00:00",
-     "views": 2
-    },
-    {
-     "id": "TZ8-lIxwjtI",
-     "title": "Why Your Accent Changes Around Friends #Shorts",
-     "date": "2026-12-11T05:35:39+00:00",
-     "views": 2
-    },
-    {
-     "id": "1B1DskAqO9c",
-     "title": "Why Familiar Smells Bring Back Old Feelings #Shorts",
-     "date": "2026-12-10T15:10:06+00:00",
-     "views": 33
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-12T14:51:21.313756Z",
+   "at": "2026-12-13T05:58:21.473042Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-12T14:51:21.313756Z",
+   "at": "2026-12-13T05:58:21.473042Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6411,
+   "subs": 6410,
    "likes": 45100,
    "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1452019
+   "views": 1452189
   }
  }
 }
