@@ -1,95 +1,113 @@
 {
- "updated": "2026-12-14T14:13:26.667295Z",
+ "updated": "2026-12-15T12:02:14.327436Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-14T14:13:26.667295Z",
+   "at": "2026-12-15T12:02:14.327436Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 478,
+   "subs": 490,
    "subs_rounded": true,
-   "recent_views_total": 14645,
+   "recent_views_total": 13794,
    "recent_videos": [
+    {
+     "id": "LB2TwTbWDW8",
+     "title": "سورة آلِ عِمۡرَانَ (62-63) | تلاوة بصوت محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-15T10:47:10+00:00",
+     "views": 48
+    },
+    {
+     "id": "nBUWPPx1RCk",
+     "title": "سورة آلِ عِمۡرَانَ (60-61) | تلاوة بصوت محمد عبد الكريم #Shorts",
+     "date": "2026-12-15T04:02:41+00:00",
+     "views": 58
+    },
+    {
+     "id": "NvkRye4jjyM",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 57-59 | القارئ محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-14T17:47:46+00:00",
+     "views": 564
+    },
+    {
+     "id": "kgl7_2z4C7o",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 56 | القارئ محمود خليل الحصري #Shorts",
+     "date": "2026-12-14T16:16:51+00:00",
+     "views": 569
+    },
     {
      "id": "n2xsYT1f3eg",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 55 | إدريس أبكر #Shorts",
      "date": "2026-12-14T13:03:00+00:00",
-     "views": 21
+     "views": 644
     },
     {
      "id": "Vb4uWTTwpxY",
      "title": "آيات من سورة آلِ عِمۡرَانَ (53-54) بصوت محمد عبد الكريم #Shorts",
      "date": "2026-12-14T10:31:34+00:00",
-     "views": 254
+     "views": 688
     },
     {
      "id": "-b4kbhX9fF0",
      "title": "سورة آلِ عِمۡرَانَ (50-51) | تلاوة بصوت محمد عبد الكريم #Shorts",
      "date": "2026-12-14T03:46:55+00:00",
-     "views": 196
+     "views": 492
     },
     {
      "id": "Gc8F4w6aYdo",
      "title": "آيات من سورة آلِ عِمۡرَانَ (47-48) بصوت محمد عبد الكريم #Shorts",
      "date": "2026-12-13T17:17:13+00:00",
-     "views": 871
+     "views": 916
     },
     {
      "id": "YtfQqpiTR80",
      "title": "آيات من سورة آلِ عِمۡرَانَ (45-46) بصوت فارس عباد #Shorts",
      "date": "2026-12-13T16:02:21+00:00",
-     "views": 1192
+     "views": 1539
     },
     {
      "id": "9uADY5-uUCU",
      "title": "آيات من سورة آلِ عِمۡرَانَ (43-44) بصوت ناصر القطامي #Shorts",
      "date": "2026-12-13T13:32:26+00:00",
-     "views": 1067
-    },
-    {
-     "id": "p5Oi1h5-yYI",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (41-42) بصوت ياسر الدوسري #Shorts",
-     "date": "2026-12-13T10:33:10+00:00",
-     "views": 1569
-    },
-    {
-     "id": "TSa_DbTi7xY",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 39 | محمد صديق المنشاوي #Shorts",
-     "date": "2026-12-13T04:02:16+00:00",
-     "views": 874
-    },
-    {
-     "id": "jUSfi6vL95w",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 37 | أحمد العجمي #Shorts",
-     "date": "2026-12-12T17:17:48+00:00",
-     "views": 1097
-    },
-    {
-     "id": "vlifIyHYmwA",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 36 | القارئ محمد الطبلاوي #Shorts",
-     "date": "2026-12-12T16:02:42+00:00",
-     "views": 1305
+     "views": 1194
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-14T14:13:26.667295Z",
+   "at": "2026-12-15T12:02:14.327436Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 47,
+   "recent_views_total": 41,
    "recent_videos": [
+    {
+     "id": "pgHG5iqhoow",
+     "title": "The Art of Emotional Detachment #Shorts",
+     "date": "2026-12-15T11:55:49+00:00",
+     "views": 0
+    },
+    {
+     "id": "q43eRX4YN-k",
+     "title": "The Proximity Effect #Shorts",
+     "date": "2026-12-15T09:48:13+00:00",
+     "views": 1
+    },
+    {
+     "id": "W9La0aP1znE",
+     "title": "Why Grief Can Arrive Before Goodbye #Shorts",
+     "date": "2026-12-14T15:24:20+00:00",
+     "views": 2
+    },
     {
      "id": "KJslgv3B3yc",
      "title": "Why Borrowed Gestures Feel Like Yours #Shorts",
      "date": "2026-12-14T09:48:34+00:00",
-     "views": 1
+     "views": 4
     },
     {
      "id": "u5luizZGazQ",
      "title": "Why Your Brain Hates a Lopsided Rhythm #Shorts",
      "date": "2026-12-14T07:20:41+00:00",
-     "views": 0
+     "views": 1
     },
     {
      "id": "1HqHyTiNrmU",
@@ -113,37 +131,19 @@
      "id": "DPLRqDqGFGA",
      "title": "Why Your Mind Copies a Crowd's Mood #Shorts",
      "date": "2026-12-13T09:24:03+00:00",
-     "views": 4
+     "views": 2
     },
     {
      "id": "aXaVwRLYgWs",
      "title": "Why a Room Changes What You Notice #Shorts",
      "date": "2026-12-13T07:16:19+00:00",
      "views": 1
-    },
-    {
-     "id": "7v0KGAOoEJM",
-     "title": "Why Your Brain Sees Patterns in Randomness #Shorts",
-     "date": "2026-12-13T05:53:56+00:00",
-     "views": 0
-    },
-    {
-     "id": "vcWI_f-TveM",
-     "title": "Why Shared Rhythm Builds Trust #Shorts",
-     "date": "2026-12-13T04:06:45+00:00",
-     "views": 1
-    },
-    {
-     "id": "c3WcwVOjz38",
-     "title": "Why Clapping Changes What You Remember #Shorts",
-     "date": "2026-12-12T15:28:34+00:00",
-     "views": 19
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-14T14:13:26.667295Z",
+   "at": "2026-12-15T12:02:14.327436Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-14T14:13:26.667295Z",
+   "at": "2026-12-15T12:02:14.327436Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6407,
+   "subs": 6408,
    "likes": 45100,
    "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1452649
+   "views": 1452903
   }
  }
 }
