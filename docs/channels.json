@@ -1,151 +1,149 @@
 {
- "updated": "2026-12-16T05:58:13.930879Z",
+ "updated": "2026-12-16T17:17:57.052137Z",
  "channels": {
   "youtube_quran": {
-   "ok": false,
-   "at": "2026-12-15T12:02:14.327436Z",
+   "ok": true,
+   "at": "2026-12-16T17:17:57.052137Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 490,
+   "subs": 505,
    "subs_rounded": true,
-   "recent_views_total": 13794,
+   "recent_views_total": 9568,
    "recent_videos": [
+    {
+     "id": "iFrXrcSrRI8",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 74 | القارئ أحمد العجمي #Shorts",
+     "date": "2026-12-16T16:01:40+00:00",
+     "views": 56
+    },
+    {
+     "id": "pzIbOmZZT3s",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 73 | ناصر القطامي #Shorts",
+     "date": "2026-12-16T14:20:46+00:00",
+     "views": 236
+    },
+    {
+     "id": "e24Kd3Wyhl0",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (71-72) بصوت أحمد العجمي #Shorts",
+     "date": "2026-12-16T11:34:16+00:00",
+     "views": 131
+    },
+    {
+     "id": "NPGQlzb0ijI",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (69-70) بصوت محمد الطبلاوي #Shorts",
+     "date": "2026-12-16T04:02:12+00:00",
+     "views": 124
+    },
+    {
+     "id": "goLrZVsA3xM",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (67-68) بصوت ياسر الدوسري #Shorts",
+     "date": "2026-12-15T17:17:32+00:00",
+     "views": 1537
+    },
+    {
+     "id": "0CvWSInb6bc",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (65-66) بصوت فارس عباد #Shorts",
+     "date": "2026-12-15T15:48:15+00:00",
+     "views": 617
+    },
+    {
+     "id": "fZvyRk2yGoc",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 64 | القارئ أحمد العجمي #Shorts",
+     "date": "2026-12-15T13:17:52+00:00",
+     "views": 927
+    },
     {
      "id": "LB2TwTbWDW8",
      "title": "سورة آلِ عِمۡرَانَ (62-63) | تلاوة بصوت محمد صديق المنشاوي #Shorts",
      "date": "2026-12-15T10:47:10+00:00",
-     "views": 48
+     "views": 811
     },
     {
      "id": "nBUWPPx1RCk",
      "title": "سورة آلِ عِمۡرَانَ (60-61) | تلاوة بصوت محمد عبد الكريم #Shorts",
      "date": "2026-12-15T04:02:41+00:00",
-     "views": 58
+     "views": 236
     },
     {
      "id": "NvkRye4jjyM",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 57-59 | القارئ محمد صديق المنشاوي #Shorts",
      "date": "2026-12-14T17:47:46+00:00",
-     "views": 564
-    },
-    {
-     "id": "kgl7_2z4C7o",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 56 | القارئ محمود خليل الحصري #Shorts",
-     "date": "2026-12-14T16:16:51+00:00",
-     "views": 569
-    },
-    {
-     "id": "n2xsYT1f3eg",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 55 | إدريس أبكر #Shorts",
-     "date": "2026-12-14T13:03:00+00:00",
-     "views": 644
-    },
-    {
-     "id": "Vb4uWTTwpxY",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (53-54) بصوت محمد عبد الكريم #Shorts",
-     "date": "2026-12-14T10:31:34+00:00",
-     "views": 688
-    },
-    {
-     "id": "-b4kbhX9fF0",
-     "title": "سورة آلِ عِمۡرَانَ (50-51) | تلاوة بصوت محمد عبد الكريم #Shorts",
-     "date": "2026-12-14T03:46:55+00:00",
-     "views": 492
-    },
-    {
-     "id": "Gc8F4w6aYdo",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (47-48) بصوت محمد عبد الكريم #Shorts",
-     "date": "2026-12-13T17:17:13+00:00",
-     "views": 916
-    },
-    {
-     "id": "YtfQqpiTR80",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (45-46) بصوت فارس عباد #Shorts",
-     "date": "2026-12-13T16:02:21+00:00",
-     "views": 1539
-    },
-    {
-     "id": "9uADY5-uUCU",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (43-44) بصوت ناصر القطامي #Shorts",
-     "date": "2026-12-13T13:32:26+00:00",
-     "views": 1194
+     "views": 888
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "youtube_psych": {
-   "ok": false,
-   "at": "2026-12-15T12:02:14.327436Z",
+   "ok": true,
+   "at": "2026-12-16T17:17:57.052137Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 17,
    "subs_rounded": true,
-   "recent_views_total": 41,
+   "recent_views_total": 196,
    "recent_videos": [
+    {
+     "id": "3f7nXVek7t0",
+     "title": "The Imposter Syndrome #Shorts",
+     "date": "2026-12-16T12:10:02+00:00",
+     "views": 3
+    },
+    {
+     "id": "2cLCZQJPxIY",
+     "title": "The Intermittent Reinforcement #Shorts",
+     "date": "2026-12-16T09:41:32+00:00",
+     "views": 16
+    },
+    {
+     "id": "jljc-vNxYes",
+     "title": "The Curse of Empathy #Shorts",
+     "date": "2026-12-16T08:20:03+00:00",
+     "views": 31
+    },
+    {
+     "id": "sI7vsOM7aZA",
+     "title": "The Guilt Trip Manipulation #Shorts",
+     "date": "2026-12-16T07:22:01+00:00",
+     "views": 25
+    },
+    {
+     "id": "8V6g7q6dJro",
+     "title": "Actions Over Words #Shorts",
+     "date": "2026-12-16T05:44:54+00:00",
+     "views": 3
+    },
+    {
+     "id": "aR2cSBUdOuE",
+     "title": "The FOMO Effect #Shorts",
+     "date": "2026-12-15T20:06:24+00:00",
+     "views": 16
+    },
+    {
+     "id": "o2QbPEMkaiM",
+     "title": "Attracting the Wrong People #Shorts",
+     "date": "2026-12-15T15:54:04+00:00",
+     "views": 17
+    },
+    {
+     "id": "yyJAb__4ADw",
+     "title": "The Rescuer Syndrome #Shorts",
+     "date": "2026-12-15T13:38:34+00:00",
+     "views": 25
+    },
     {
      "id": "pgHG5iqhoow",
      "title": "The Art of Emotional Detachment #Shorts",
      "date": "2026-12-15T11:55:49+00:00",
-     "views": 0
+     "views": 47
     },
     {
      "id": "q43eRX4YN-k",
      "title": "The Proximity Effect #Shorts",
      "date": "2026-12-15T09:48:13+00:00",
-     "views": 1
-    },
-    {
-     "id": "W9La0aP1znE",
-     "title": "Why Grief Can Arrive Before Goodbye #Shorts",
-     "date": "2026-12-14T15:24:20+00:00",
-     "views": 2
-    },
-    {
-     "id": "KJslgv3B3yc",
-     "title": "Why Borrowed Gestures Feel Like Yours #Shorts",
-     "date": "2026-12-14T09:48:34+00:00",
-     "views": 4
-    },
-    {
-     "id": "u5luizZGazQ",
-     "title": "Why Your Brain Hates a Lopsided Rhythm #Shorts",
-     "date": "2026-12-14T07:20:41+00:00",
-     "views": 1
-    },
-    {
-     "id": "1HqHyTiNrmU",
-     "title": "Why a Label Can Change Your Memory #Shorts",
-     "date": "2026-12-14T05:32:28+00:00",
-     "views": 0
-    },
-    {
-     "id": "azh2rX6xal4",
-     "title": "Why Your Brain Copies a Yawn #Shorts",
-     "date": "2026-12-14T03:32:30+00:00",
-     "views": 0
-    },
-    {
-     "id": "1zwkiK4KwY8",
-     "title": "Why Explaining Yourself Can Backfire #Shorts",
-     "date": "2026-12-13T14:15:59+00:00",
-     "views": 0
-    },
-    {
-     "id": "DPLRqDqGFGA",
-     "title": "Why Your Mind Copies a Crowd's Mood #Shorts",
-     "date": "2026-12-13T09:24:03+00:00",
-     "views": 2
-    },
-    {
-     "id": "aXaVwRLYgWs",
-     "title": "Why a Room Changes What You Notice #Shorts",
-     "date": "2026-12-13T07:16:19+00:00",
-     "views": 1
+     "views": 5
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-16T05:58:13.930879Z",
+   "at": "2026-12-16T17:17:57.052137Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -157,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-16T05:58:13.930879Z",
+   "at": "2026-12-16T17:17:57.052137Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6407,
+   "subs": 6406,
    "likes": 45100,
    "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1453390
+   "views": 1453476
   }
  }
 }
