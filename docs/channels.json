@@ -1,14 +1,26 @@
 {
- "updated": "2026-12-17T05:56:27.373472Z",
+ "updated": "2026-12-17T13:11:20.895672Z",
  "channels": {
   "youtube_quran": {
-   "ok": false,
-   "at": "2026-12-17T00:08:26.109499Z",
+   "ok": true,
+   "at": "2026-12-17T13:11:20.895672Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 514,
+   "subs": 516,
    "subs_rounded": true,
-   "recent_views_total": 10179,
+   "recent_views_total": 9021,
    "recent_videos": [
+    {
+     "id": "k0zswCMWHGM",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 77 | محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-17T11:33:15+00:00",
+     "views": 16
+    },
+    {
+     "id": "mYaHoKumi_0",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 76 | القارئ محمود خليل الحصري #Shorts",
+     "date": "2026-12-17T03:46:48+00:00",
+     "views": 82
+    },
     {
      "id": "DB_enllwK2M",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 75 | محمد الطبلاوي #Shorts",
@@ -19,133 +31,119 @@
      "id": "iFrXrcSrRI8",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 74 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-16T16:01:40+00:00",
-     "views": 668
+     "views": 683
     },
     {
      "id": "pzIbOmZZT3s",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 73 | ناصر القطامي #Shorts",
      "date": "2026-12-16T14:20:46+00:00",
-     "views": 577
+     "views": 614
     },
     {
      "id": "e24Kd3Wyhl0",
      "title": "آيات من سورة آلِ عِمۡرَانَ (71-72) بصوت أحمد العجمي #Shorts",
      "date": "2026-12-16T11:34:16+00:00",
-     "views": 205
+     "views": 219
     },
     {
      "id": "NPGQlzb0ijI",
      "title": "آيات من سورة آلِ عِمۡرَانَ (69-70) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-16T04:02:12+00:00",
-     "views": 207
+     "views": 209
     },
     {
      "id": "goLrZVsA3xM",
      "title": "آيات من سورة آلِ عِمۡرَانَ (67-68) بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-15T17:17:32+00:00",
-     "views": 1639
+     "views": 1647
     },
     {
      "id": "0CvWSInb6bc",
      "title": "آيات من سورة آلِ عِمۡرَانَ (65-66) بصوت فارس عباد #Shorts",
      "date": "2026-12-15T15:48:15+00:00",
-     "views": 679
+     "views": 680
     },
     {
      "id": "fZvyRk2yGoc",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 64 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-15T13:17:52+00:00",
-     "views": 987
-    },
-    {
-     "id": "LB2TwTbWDW8",
-     "title": "سورة آلِ عِمۡرَانَ (62-63) | تلاوة بصوت محمد صديق المنشاوي #Shorts",
-     "date": "2026-12-15T10:47:10+00:00",
-     "views": 846
-    },
-    {
-     "id": "nBUWPPx1RCk",
-     "title": "سورة آلِ عِمۡرَانَ (60-61) | تلاوة بصوت محمد عبد الكريم #Shorts",
-     "date": "2026-12-15T04:02:41+00:00",
-     "views": 264
+     "views": 991
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "youtube_psych": {
-   "ok": false,
-   "at": "2026-12-17T00:08:26.109499Z",
+   "ok": true,
+   "at": "2026-12-17T13:11:20.895672Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 18,
    "subs_rounded": true,
-   "recent_views_total": 328,
+   "recent_views_total": 551,
    "recent_videos": [
+    {
+     "id": "Zh2KxkWeFno",
+     "title": "Stonewalling Abuse #Shorts",
+     "date": "2026-12-17T06:58:04+00:00",
+     "views": 38
+    },
+    {
+     "id": "rb7j9B8BgaI",
+     "title": "The Fake Apology #Shorts",
+     "date": "2026-12-17T02:00:02+00:00",
+     "views": 56
+    },
     {
      "id": "4uTBhltssPM",
      "title": "The Mirroring Tactic #Shorts",
      "date": "2026-12-16T23:42:07+00:00",
-     "views": 1
+     "views": 9
     },
     {
      "id": "p2XGqzXTuPk",
      "title": "The Mask of Sanity #Shorts",
      "date": "2026-12-16T22:33:35+00:00",
-     "views": 23
+     "views": 44
     },
     {
      "id": "J4zzytCqNW0",
      "title": "The Narcissist's Test #Shorts",
      "date": "2026-12-16T20:55:17+00:00",
-     "views": 96
+     "views": 148
     },
     {
      "id": "3f7nXVek7t0",
      "title": "The Imposter Syndrome #Shorts",
      "date": "2026-12-16T12:10:02+00:00",
-     "views": 3
+     "views": 5
     },
     {
      "id": "2cLCZQJPxIY",
      "title": "The Intermittent Reinforcement #Shorts",
      "date": "2026-12-16T09:41:32+00:00",
-     "views": 20
+     "views": 25
     },
     {
      "id": "jljc-vNxYes",
      "title": "The Curse of Empathy #Shorts",
      "date": "2026-12-16T08:20:03+00:00",
-     "views": 32
+     "views": 36
     },
     {
      "id": "sI7vsOM7aZA",
      "title": "The Guilt Trip Manipulation #Shorts",
      "date": "2026-12-16T07:22:01+00:00",
-     "views": 30
+     "views": 69
     },
     {
      "id": "8V6g7q6dJro",
      "title": "Actions Over Words #Shorts",
      "date": "2026-12-16T05:44:54+00:00",
      "views": 4
-    },
-    {
-     "id": "aR2cSBUdOuE",
-     "title": "The FOMO Effect #Shorts",
-     "date": "2026-12-15T20:06:24+00:00",
-     "views": 16
-    },
-    {
-     "id": "o2QbPEMkaiM",
-     "title": "Attracting the Wrong People #Shorts",
-     "date": "2026-12-15T15:54:04+00:00",
-     "views": 17
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-17T05:56:27.373472Z",
+   "at": "2026-12-17T13:11:20.895672Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -157,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-17T05:56:27.373472Z",
+   "at": "2026-12-17T13:11:20.895672Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6406,
    "likes": 45100,
    "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1453693
+   "views": 1453741
   }
  }
 }
