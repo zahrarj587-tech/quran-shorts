@@ -1,89 +1,95 @@
 {
- "updated": "2026-12-18T09:40:38.698019Z",
+ "updated": "2026-12-18T17:44:06.436782Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-18T09:40:38.698019Z",
+   "at": "2026-12-18T17:44:06.436782Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 522,
    "subs_rounded": true,
-   "recent_views_total": 7837,
+   "recent_views_total": 3964,
    "recent_videos": [
+    {
+     "id": "Rp-4HYT9j-s",
+     "title": "سورة آلِ عِمۡرَانَ (88-89) | تلاوة بصوت أحمد العجمي #Shorts",
+     "date": "2026-12-18T17:17:04+00:00",
+     "views": 2
+    },
+    {
+     "id": "qmaOriwqfFg",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 85-87 | القارئ خالد الجليل #Shorts",
+     "date": "2026-12-18T15:48:05+00:00",
+     "views": 4
+    },
+    {
+     "id": "iDorFUikrm4",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 84 | القارئ ياسر الدوسري #Shorts",
+     "date": "2026-12-18T13:47:41+00:00",
+     "views": 56
+    },
+    {
+     "id": "zOmMtGMA7mM",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 83 | إدريس أبكر #Shorts",
+     "date": "2026-12-18T11:17:22+00:00",
+     "views": 87
+    },
     {
      "id": "kYSg0MG9oL0",
      "title": "آيات من سورة آلِ عِمۡرَانَ (81-82) بصوت محمد عبد الكريم #Shorts",
      "date": "2026-12-18T04:18:03+00:00",
-     "views": 16
+     "views": 46
     },
     {
      "id": "PUHXZqYSyeg",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 80 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-17T17:02:18+00:00",
-     "views": 978
+     "views": 1011
     },
     {
      "id": "KQBtPWLqrws",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 79 | ياسر الدوسري #Shorts",
      "date": "2026-12-17T15:47:44+00:00",
-     "views": 383
+     "views": 510
     },
     {
      "id": "DzInS5-0OEA",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 78 | القارئ محمد عبد الكريم #Shorts",
      "date": "2026-12-17T14:17:08+00:00",
-     "views": 142
+     "views": 160
     },
     {
      "id": "k0zswCMWHGM",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 77 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-17T11:33:15+00:00",
-     "views": 77
+     "views": 78
     },
     {
      "id": "mYaHoKumi_0",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 76 | القارئ محمود خليل الحصري #Shorts",
      "date": "2026-12-17T03:46:48+00:00",
      "views": 94
-    },
-    {
-     "id": "DB_enllwK2M",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 75 | محمد الطبلاوي #Shorts",
-     "date": "2026-12-16T18:03:29+00:00",
-     "views": 154
-    },
-    {
-     "id": "iFrXrcSrRI8",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 74 | القارئ أحمد العجمي #Shorts",
-     "date": "2026-12-16T16:01:40+00:00",
-     "views": 691
-    },
-    {
-     "id": "pzIbOmZZT3s",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 73 | ناصر القطامي #Shorts",
-     "date": "2026-12-16T14:20:46+00:00",
-     "views": 618
-    },
-    {
-     "id": "e24Kd3Wyhl0",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (71-72) بصوت أحمد العجمي #Shorts",
-     "date": "2026-12-16T11:34:16+00:00",
-     "views": 244
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-18T09:40:38.698019Z",
+   "at": "2026-12-18T17:44:06.436782Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 20,
    "subs_rounded": true,
-   "recent_views_total": 1173,
+   "recent_views_total": 1304,
    "recent_videos": [
+    {
+     "id": "I4GR7z5WE_g",
+     "title": "The Avoidant Attachment Trap #Shorts",
+     "date": "2026-12-18T17:32:08+00:00",
+     "views": 0
+    },
     {
      "id": "_q47gBs_Mt0",
      "title": "The Victim Card #Shorts",
      "date": "2026-12-18T06:20:56+00:00",
-     "views": 116
+     "views": 196
     },
     {
      "id": "nqUnrSdIWOw",
@@ -95,25 +101,25 @@
      "id": "QVA9ae0_h8g",
      "title": "The Energy Vampire #Shorts",
      "date": "2026-12-17T21:40:51+00:00",
-     "views": 13
+     "views": 17
     },
     {
      "id": "QraUnYYukEw",
      "title": "The Covert Narcissist #Shorts",
      "date": "2026-12-17T19:38:34+00:00",
-     "views": 521
+     "views": 565
     },
     {
      "id": "cws33Etfb5Q",
      "title": "Triangulation Manipulation #Shorts",
      "date": "2026-12-17T17:48:55+00:00",
-     "views": 5
+     "views": 7
     },
     {
      "id": "Zh2KxkWeFno",
      "title": "Stonewalling Abuse #Shorts",
      "date": "2026-12-17T06:58:04+00:00",
-     "views": 43
+     "views": 45
     },
     {
      "id": "rb7j9B8BgaI",
@@ -132,36 +138,30 @@
      "title": "The Mask of Sanity #Shorts",
      "date": "2026-12-16T22:33:35+00:00",
      "views": 48
-    },
-    {
-     "id": "J4zzytCqNW0",
-     "title": "The Narcissist's Test #Shorts",
-     "date": "2026-12-16T20:55:17+00:00",
-     "views": 165
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-18T09:40:38.698019Z",
+   "at": "2026-12-18T17:44:06.436782Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-18T09:40:38.698019Z",
+   "at": "2026-12-18T17:44:06.436782Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6407,
-   "likes": 45100,
-   "videos": 142,
+   "subs": 6406,
+   "likes": 45200,
+   "videos": 143,
    "name": "رشاد الجمل",
-   "views": 1454215
+   "views": 1454414
   }
  }
 }
