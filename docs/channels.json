@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-17T19:45:49.832314Z",
+ "updated": "2026-12-18T00:38:38.213126Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-17T19:45:49.832314Z",
+   "at": "2026-12-18T00:38:38.213126Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 527,
    "subs_rounded": true,
-   "recent_views_total": 7492,
+   "recent_views_total": 7976,
    "recent_videos": [
     {
      "id": "PUHXZqYSyeg",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 80 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-17T17:02:18+00:00",
-     "views": 715
+     "views": 950
     },
     {
      "id": "KQBtPWLqrws",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 79 | ياسر الدوسري #Shorts",
      "date": "2026-12-17T15:47:44+00:00",
-     "views": 156
+     "views": 315
     },
     {
      "id": "DzInS5-0OEA",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 78 | القارئ محمد عبد الكريم #Shorts",
      "date": "2026-12-17T14:17:08+00:00",
-     "views": 110
+     "views": 140
     },
     {
      "id": "k0zswCMWHGM",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 77 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-17T11:33:15+00:00",
-     "views": 47
+     "views": 71
     },
     {
      "id": "mYaHoKumi_0",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 76 | القارئ محمود خليل الحصري #Shorts",
      "date": "2026-12-17T03:46:48+00:00",
-     "views": 91
+     "views": 93
     },
     {
      "id": "DB_enllwK2M",
@@ -49,19 +49,19 @@
      "id": "iFrXrcSrRI8",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 74 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-16T16:01:40+00:00",
-     "views": 682
+     "views": 690
     },
     {
      "id": "pzIbOmZZT3s",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 73 | ناصر القطامي #Shorts",
      "date": "2026-12-16T14:20:46+00:00",
-     "views": 616
+     "views": 618
     },
     {
      "id": "e24Kd3Wyhl0",
      "title": "آيات من سورة آلِ عِمۡرَانَ (71-72) بصوت أحمد العجمي #Shorts",
      "date": "2026-12-16T11:34:16+00:00",
-     "views": 233
+     "views": 243
     },
     {
      "id": "NPGQlzb0ijI",
@@ -73,35 +73,41 @@
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-17T19:45:49.832314Z",
+   "at": "2026-12-18T00:38:38.213126Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
-   "subs": 18,
+   "subs": 20,
    "subs_rounded": true,
-   "recent_views_total": 520,
+   "recent_views_total": 892,
    "recent_videos": [
+    {
+     "id": "QVA9ae0_h8g",
+     "title": "The Energy Vampire #Shorts",
+     "date": "2026-12-17T21:40:51+00:00",
+     "views": 8
+    },
     {
      "id": "QraUnYYukEw",
      "title": "The Covert Narcissist #Shorts",
      "date": "2026-12-17T19:38:34+00:00",
-     "views": 1
+     "views": 367
     },
     {
      "id": "cws33Etfb5Q",
      "title": "Triangulation Manipulation #Shorts",
      "date": "2026-12-17T17:48:55+00:00",
-     "views": 0
+     "views": 3
     },
     {
      "id": "Zh2KxkWeFno",
      "title": "Stonewalling Abuse #Shorts",
      "date": "2026-12-17T06:58:04+00:00",
-     "views": 36
+     "views": 38
     },
     {
      "id": "rb7j9B8BgaI",
      "title": "The Fake Apology #Shorts",
      "date": "2026-12-17T02:00:02+00:00",
-     "views": 56
+     "views": 59
     },
     {
      "id": "4uTBhltssPM",
@@ -113,13 +119,13 @@
      "id": "p2XGqzXTuPk",
      "title": "The Mask of Sanity #Shorts",
      "date": "2026-12-16T22:33:35+00:00",
-     "views": 47
+     "views": 48
     },
     {
      "id": "J4zzytCqNW0",
      "title": "The Narcissist's Test #Shorts",
      "date": "2026-12-16T20:55:17+00:00",
-     "views": 157
+     "views": 163
     },
     {
      "id": "3f7nXVek7t0",
@@ -132,18 +138,12 @@
      "title": "The Intermittent Reinforcement #Shorts",
      "date": "2026-12-16T09:41:32+00:00",
      "views": 25
-    },
-    {
-     "id": "jljc-vNxYes",
-     "title": "The Curse of Empathy #Shorts",
-     "date": "2026-12-16T08:20:03+00:00",
-     "views": 38
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-17T19:45:49.832314Z",
+   "at": "2026-12-18T00:38:38.213126Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-17T19:45:49.832314Z",
+   "at": "2026-12-18T00:38:38.213126Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6405,
+   "subs": 6407,
    "likes": 45100,
    "videos": 142,
    "name": "رشاد الجمل",
-   "views": 1453799
+   "views": 1454057
   }
  }
 }
