@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T21:22:57.177430Z",
+ "updated": "2026-12-20T05:06:42.792246Z",
  "channels": {
   "youtube_quran": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-19T21:22:57.177430Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 547,
@@ -69,81 +69,82 @@
      "date": "2026-12-18T04:18:03+00:00",
      "views": 115
     }
-   ]
+   ],
+   "error": "HTTPError"
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-19T21:22:57.177430Z",
+   "at": "2026-12-20T05:06:42.792246Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 20,
    "subs_rounded": true,
-   "recent_views_total": 1317,
+   "recent_views_total": 1350,
    "recent_videos": [
+    {
+     "id": "cw2DUHxFfik",
+     "title": "The Sunk Cost Fallacy in Love #Shorts",
+     "date": "2026-12-20T00:18:01+00:00",
+     "views": 12
+    },
     {
      "id": "glj1lEnvwj0",
      "title": "Inconsistent Effort #Shorts",
      "date": "2026-12-19T20:46:17+00:00",
-     "views": 0
+     "views": 11
     },
     {
      "id": "btcPVwfeKxU",
      "title": "The 'No Label' Trap #Shorts",
      "date": "2026-12-19T19:04:24+00:00",
-     "views": 0
+     "views": 6
     },
     {
      "id": "ymmevZefdEo",
      "title": "Unmet Needs Behind Fights #Shorts",
      "date": "2026-12-19T16:45:21+00:00",
-     "views": 6
+     "views": 18
     },
     {
      "id": "ApX165XESlw",
      "title": "The Smear Campaign #Shorts",
      "date": "2026-12-19T05:59:52+00:00",
-     "views": 30
+     "views": 45
     },
     {
      "id": "4InnspbiweM",
      "title": "The Double Standard #Shorts",
      "date": "2026-12-19T00:59:39+00:00",
-     "views": 32
+     "views": 39
     },
     {
      "id": "7L5KhdL2pRw",
      "title": "Narcissistic Supply #Shorts",
      "date": "2026-12-18T21:28:41+00:00",
-     "views": 59
+     "views": 76
     },
     {
      "id": "JneJ5_ZECHs",
      "title": "Trauma Bonding #Shorts",
      "date": "2026-12-18T19:37:41+00:00",
-     "views": 22
+     "views": 24
     },
     {
      "id": "I4GR7z5WE_g",
      "title": "The Avoidant Attachment Trap #Shorts",
      "date": "2026-12-18T17:32:08+00:00",
-     "views": 104
+     "views": 110
     },
     {
      "id": "_q47gBs_Mt0",
      "title": "The Victim Card #Shorts",
      "date": "2026-12-18T06:20:56+00:00",
-     "views": 269
-    },
-    {
-     "id": "nqUnrSdIWOw",
-     "title": "Intermittent Reinforcement #Shorts",
-     "date": "2026-12-18T01:07:57+00:00",
-     "views": 6
+     "views": 272
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-19T21:22:57.177430Z",
+   "at": "2026-12-20T05:06:42.792246Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +156,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-19T21:22:57.177430Z",
+   "at": "2026-12-20T05:06:42.792246Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6406,
    "likes": 45200,
    "videos": 143,
    "name": "رشاد الجمل",
-   "views": 1455202
+   "views": 1455269
   }
  }
 }
