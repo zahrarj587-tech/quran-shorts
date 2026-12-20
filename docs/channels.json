@@ -1,168 +1,167 @@
 {
- "updated": "2026-12-20T05:06:42.792246Z",
+ "updated": "2026-12-20T12:23:43.848450Z",
  "channels": {
   "youtube_quran": {
-   "ok": false,
-   "at": "2026-12-19T21:22:57.177430Z",
+   "ok": true,
+   "at": "2026-12-20T12:23:43.848450Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 547,
+   "subs": 553,
    "subs_rounded": true,
-   "recent_views_total": 6270,
+   "recent_views_total": 7065,
    "recent_videos": [
+    {
+     "id": "V4HwC-uTXZg",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 100 | القارئ محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-20T11:31:54+00:00",
+     "views": 0
+    },
+    {
+     "id": "PEKky131LTs",
+     "title": "سورة آلِ عِمۡرَانَ (98-99) | تلاوة بصوت خالد الجليل #Shorts",
+     "date": "2026-12-20T04:18:01+00:00",
+     "views": 19
+    },
     {
      "id": "slWXcl4HMSM",
      "title": "سورة آلِ عِمۡرَانَ (96-97) | تلاوة بصوت إدريس أبكر #Shorts",
      "date": "2026-12-19T17:17:51+00:00",
-     "views": 241
+     "views": 427
     },
     {
      "id": "hCGXdjABUF8",
      "title": "سورة آلِ عِمۡرَانَ (94-95) | تلاوة بصوت أحمد العجمي #Shorts",
      "date": "2026-12-19T15:32:33+00:00",
-     "views": 249
+     "views": 287
     },
     {
      "id": "XvVyrEuXJNM",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 93 | محمود خليل الحصري #Shorts",
      "date": "2026-12-19T13:02:48+00:00",
-     "views": 39
+     "views": 56
     },
     {
      "id": "7qLgx5Q1Qvk",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 92 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-19T11:16:57+00:00",
-     "views": 510
+     "views": 772
     },
     {
      "id": "AI9e4h2pFKI",
      "title": "سورة آلِ عِمۡرَانَ (90-91) | تلاوة بصوت محمد عبد الكريم #Shorts",
      "date": "2026-12-19T04:18:24+00:00",
-     "views": 96
+     "views": 119
     },
     {
      "id": "Rp-4HYT9j-s",
      "title": "سورة آلِ عِمۡرَانَ (88-89) | تلاوة بصوت أحمد العجمي #Shorts",
      "date": "2026-12-18T17:17:04+00:00",
-     "views": 422
+     "views": 703
     },
     {
      "id": "qmaOriwqfFg",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 85-87 | القارئ خالد الجليل #Shorts",
      "date": "2026-12-18T15:48:05+00:00",
-     "views": 852
+     "views": 855
     },
     {
      "id": "iDorFUikrm4",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 84 | القارئ ياسر الدوسري #Shorts",
      "date": "2026-12-18T13:47:41+00:00",
-     "views": 895
-    },
-    {
-     "id": "zOmMtGMA7mM",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 83 | إدريس أبكر #Shorts",
-     "date": "2026-12-18T11:17:22+00:00",
-     "views": 573
-    },
-    {
-     "id": "kYSg0MG9oL0",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (81-82) بصوت محمد عبد الكريم #Shorts",
-     "date": "2026-12-18T04:18:03+00:00",
-     "views": 115
+     "views": 921
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-20T05:06:42.792246Z",
+   "at": "2026-12-20T12:23:43.848450Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 20,
    "subs_rounded": true,
-   "recent_views_total": 1350,
+   "recent_views_total": 1358,
    "recent_videos": [
+    {
+     "id": "YX20JWI0oJk",
+     "title": "The Push-Pull Technique #Shorts",
+     "date": "2026-12-20T05:58:39+00:00",
+     "views": 11
+    },
     {
      "id": "cw2DUHxFfik",
      "title": "The Sunk Cost Fallacy in Love #Shorts",
      "date": "2026-12-20T00:18:01+00:00",
-     "views": 12
+     "views": 16
     },
     {
      "id": "glj1lEnvwj0",
      "title": "Inconsistent Effort #Shorts",
      "date": "2026-12-19T20:46:17+00:00",
-     "views": 11
+     "views": 14
     },
     {
      "id": "btcPVwfeKxU",
      "title": "The 'No Label' Trap #Shorts",
      "date": "2026-12-19T19:04:24+00:00",
-     "views": 6
+     "views": 7
     },
     {
      "id": "ymmevZefdEo",
      "title": "Unmet Needs Behind Fights #Shorts",
      "date": "2026-12-19T16:45:21+00:00",
-     "views": 18
+     "views": 22
     },
     {
      "id": "ApX165XESlw",
      "title": "The Smear Campaign #Shorts",
      "date": "2026-12-19T05:59:52+00:00",
-     "views": 45
+     "views": 57
     },
     {
      "id": "4InnspbiweM",
      "title": "The Double Standard #Shorts",
      "date": "2026-12-19T00:59:39+00:00",
-     "views": 39
+     "views": 44
     },
     {
      "id": "7L5KhdL2pRw",
      "title": "Narcissistic Supply #Shorts",
      "date": "2026-12-18T21:28:41+00:00",
-     "views": 76
+     "views": 84
     },
     {
      "id": "JneJ5_ZECHs",
      "title": "Trauma Bonding #Shorts",
      "date": "2026-12-18T19:37:41+00:00",
-     "views": 24
+     "views": 27
     },
     {
      "id": "I4GR7z5WE_g",
      "title": "The Avoidant Attachment Trap #Shorts",
      "date": "2026-12-18T17:32:08+00:00",
-     "views": 110
-    },
-    {
-     "id": "_q47gBs_Mt0",
-     "title": "The Victim Card #Shorts",
-     "date": "2026-12-18T06:20:56+00:00",
-     "views": 272
+     "views": 111
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-20T05:06:42.792246Z",
+   "at": "2026-12-20T12:23:43.848450Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-20T05:06:42.792246Z",
+   "at": "2026-12-20T12:23:43.848450Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6406,
    "likes": 45200,
    "videos": 143,
    "name": "رشاد الجمل",
-   "views": 1455269
+   "views": 1455323
   }
  }
 }
