@@ -1,119 +1,125 @@
 {
- "updated": "2026-12-21T10:40:26.952334Z",
+ "updated": "2026-12-21T21:05:56.176632Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-21T10:40:26.952334Z",
+   "at": "2026-12-21T21:05:56.176632Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 563,
+   "subs": 578,
    "subs_rounded": true,
-   "recent_views_total": 6864,
+   "recent_views_total": 7318,
    "recent_videos": [
+    {
+     "id": "U_35EMIbkq0",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 111 | محمد عبد الكريم #Shorts",
+     "date": "2026-12-21T17:16:38+00:00",
+     "views": 474
+    },
+    {
+     "id": "0w07CFnbazo",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 110 | القارئ إدريس أبكر #Shorts",
+     "date": "2026-12-21T15:32:46+00:00",
+     "views": 390
+    },
+    {
+     "id": "ht9bKhDMWkI",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 107-109 | القارئ فارس عباد #Shorts",
+     "date": "2026-12-21T14:03:00+00:00",
+     "views": 806
+    },
     {
      "id": "4eQK9D513Tc",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 106 | القارئ خالد الجليل #Shorts",
      "date": "2026-12-21T10:32:04+00:00",
-     "views": 0
+     "views": 619
     },
     {
      "id": "qCx5aps_dtQ",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 105 | محمد الطبلاوي #Shorts",
      "date": "2026-12-21T04:17:08+00:00",
-     "views": 52
+     "views": 262
     },
     {
      "id": "fhQSSVBMDbU",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 104 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-20T17:31:55+00:00",
-     "views": 553
+     "views": 848
     },
     {
      "id": "bbQvwoOfJyc",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 103 | فارس عباد #Shorts",
      "date": "2026-12-20T15:34:08+00:00",
-     "views": 643
+     "views": 763
     },
     {
      "id": "vyYKvUYoiG0",
      "title": "آيات من سورة آلِ عِمۡرَانَ (101-102) بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-20T13:02:36+00:00",
-     "views": 681
+     "views": 848
     },
     {
      "id": "V4HwC-uTXZg",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 100 | القارئ محمد صديق المنشاوي #Shorts",
      "date": "2026-12-20T11:31:54+00:00",
-     "views": 373
+     "views": 448
     },
     {
      "id": "PEKky131LTs",
      "title": "سورة آلِ عِمۡرَانَ (98-99) | تلاوة بصوت خالد الجليل #Shorts",
      "date": "2026-12-20T04:18:01+00:00",
-     "views": 41
-    },
-    {
-     "id": "slWXcl4HMSM",
-     "title": "سورة آلِ عِمۡرَانَ (96-97) | تلاوة بصوت إدريس أبكر #Shorts",
-     "date": "2026-12-19T17:17:51+00:00",
-     "views": 520
-    },
-    {
-     "id": "hCGXdjABUF8",
-     "title": "سورة آلِ عِمۡرَانَ (94-95) | تلاوة بصوت أحمد العجمي #Shorts",
-     "date": "2026-12-19T15:32:33+00:00",
-     "views": 285
-    },
-    {
-     "id": "XvVyrEuXJNM",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 93 | محمود خليل الحصري #Shorts",
-     "date": "2026-12-19T13:02:48+00:00",
-     "views": 77
+     "views": 42
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-21T10:40:26.952334Z",
+   "at": "2026-12-21T21:05:56.176632Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 20,
    "subs_rounded": true,
-   "recent_views_total": 681,
+   "recent_views_total": 619,
    "recent_videos": [
+    {
+     "id": "RUEaI7a7rQQ",
+     "title": "The Nice Guy Syndrome #Shorts",
+     "date": "2026-12-21T20:57:17+00:00",
+     "views": 0
+    },
     {
      "id": "AK4fd3Mp_Cc",
      "title": "The Love vs. Trauma Bond #Shorts",
      "date": "2026-12-21T07:00:29+00:00",
-     "views": 4
+     "views": 11
     },
     {
      "id": "4TAefbPya1k",
      "title": "The Vulnerability Factor #Shorts",
      "date": "2026-12-21T00:52:23+00:00",
-     "views": 1
+     "views": 3
     },
     {
      "id": "MgGgHS31v_M",
      "title": "The First Red Flag #Shorts",
      "date": "2026-12-20T20:58:10+00:00",
-     "views": 144
+     "views": 152
     },
     {
      "id": "-DOvkSkl4cg",
      "title": "The 80/20 Rule #Shorts",
      "date": "2026-12-20T19:10:26+00:00",
-     "views": 1
+     "views": 2
     },
     {
      "id": "V7AfXVXS_y8",
      "title": "The Effort Rule #Shorts",
      "date": "2026-12-20T17:02:19+00:00",
-     "views": 75
+     "views": 97
     },
     {
      "id": "YX20JWI0oJk",
      "title": "The Push-Pull Technique #Shorts",
      "date": "2026-12-20T05:58:39+00:00",
-     "views": 37
+     "views": 44
     },
     {
      "id": "cw2DUHxFfik",
@@ -125,25 +131,19 @@
      "id": "glj1lEnvwj0",
      "title": "Inconsistent Effort #Shorts",
      "date": "2026-12-19T20:46:17+00:00",
-     "views": 18
+     "views": 19
     },
     {
      "id": "btcPVwfeKxU",
      "title": "The 'No Label' Trap #Shorts",
      "date": "2026-12-19T19:04:24+00:00",
-     "views": 7
-    },
-    {
-     "id": "ymmevZefdEo",
-     "title": "Unmet Needs Behind Fights #Shorts",
-     "date": "2026-12-19T16:45:21+00:00",
-     "views": 24
+     "views": 8
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-21T10:40:26.952334Z",
+   "at": "2026-12-21T21:05:56.176632Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-21T10:40:26.952334Z",
+   "at": "2026-12-21T21:05:56.176632Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6405,
+   "subs": 6406,
    "likes": 45200,
    "videos": 143,
    "name": "رشاد الجمل",
-   "views": 1455605
+   "views": 1455810
   }
  }
 }
