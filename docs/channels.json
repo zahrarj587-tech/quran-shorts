@@ -1,95 +1,107 @@
 {
- "updated": "2026-12-21T21:05:56.176632Z",
+ "updated": "2026-12-22T02:42:03.006417Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-21T21:05:56.176632Z",
+   "at": "2026-12-22T02:42:03.006417Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 578,
    "subs_rounded": true,
-   "recent_views_total": 7318,
+   "recent_views_total": 8512,
    "recent_videos": [
     {
      "id": "U_35EMIbkq0",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 111 | محمد عبد الكريم #Shorts",
      "date": "2026-12-21T17:16:38+00:00",
-     "views": 474
+     "views": 814
     },
     {
      "id": "0w07CFnbazo",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 110 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-21T15:32:46+00:00",
-     "views": 390
+     "views": 782
     },
     {
      "id": "ht9bKhDMWkI",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 107-109 | القارئ فارس عباد #Shorts",
      "date": "2026-12-21T14:03:00+00:00",
-     "views": 806
+     "views": 905
     },
     {
      "id": "4eQK9D513Tc",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 106 | القارئ خالد الجليل #Shorts",
      "date": "2026-12-21T10:32:04+00:00",
-     "views": 619
+     "views": 642
     },
     {
      "id": "qCx5aps_dtQ",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 105 | محمد الطبلاوي #Shorts",
      "date": "2026-12-21T04:17:08+00:00",
-     "views": 262
+     "views": 459
     },
     {
      "id": "fhQSSVBMDbU",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 104 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-20T17:31:55+00:00",
-     "views": 848
+     "views": 854
     },
     {
      "id": "bbQvwoOfJyc",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 103 | فارس عباد #Shorts",
      "date": "2026-12-20T15:34:08+00:00",
-     "views": 763
+     "views": 825
     },
     {
      "id": "vyYKvUYoiG0",
      "title": "آيات من سورة آلِ عِمۡرَانَ (101-102) بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-20T13:02:36+00:00",
-     "views": 848
+     "views": 859
     },
     {
      "id": "V4HwC-uTXZg",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 100 | القارئ محمد صديق المنشاوي #Shorts",
      "date": "2026-12-20T11:31:54+00:00",
-     "views": 448
+     "views": 503
     },
     {
      "id": "PEKky131LTs",
      "title": "سورة آلِ عِمۡرَانَ (98-99) | تلاوة بصوت خالد الجليل #Shorts",
      "date": "2026-12-20T04:18:01+00:00",
-     "views": 42
+     "views": 43
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-21T21:05:56.176632Z",
+   "at": "2026-12-22T02:42:03.006417Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 20,
    "subs_rounded": true,
-   "recent_views_total": 619,
+   "recent_views_total": 568,
    "recent_videos": [
+    {
+     "id": "p1cPl72lWIU",
+     "title": "The Gottman 5:1 Ratio #Shorts",
+     "date": "2026-12-21T23:58:06+00:00",
+     "views": 28
+    },
+    {
+     "id": "Ju6l6ar4dV0",
+     "title": "The Silent Treatment #Shorts",
+     "date": "2026-12-21T22:28:10+00:00",
+     "views": 26
+    },
     {
      "id": "RUEaI7a7rQQ",
      "title": "The Nice Guy Syndrome #Shorts",
      "date": "2026-12-21T20:57:17+00:00",
-     "views": 0
+     "views": 1
     },
     {
      "id": "AK4fd3Mp_Cc",
      "title": "The Love vs. Trauma Bond #Shorts",
      "date": "2026-12-21T07:00:29+00:00",
-     "views": 11
+     "views": 16
     },
     {
      "id": "4TAefbPya1k",
@@ -101,7 +113,7 @@
      "id": "MgGgHS31v_M",
      "title": "The First Red Flag #Shorts",
      "date": "2026-12-20T20:58:10+00:00",
-     "views": 152
+     "views": 161
     },
     {
      "id": "-DOvkSkl4cg",
@@ -113,55 +125,43 @@
      "id": "V7AfXVXS_y8",
      "title": "The Effort Rule #Shorts",
      "date": "2026-12-20T17:02:19+00:00",
-     "views": 97
+     "views": 103
     },
     {
      "id": "YX20JWI0oJk",
      "title": "The Push-Pull Technique #Shorts",
      "date": "2026-12-20T05:58:39+00:00",
-     "views": 44
+     "views": 47
     },
     {
      "id": "cw2DUHxFfik",
      "title": "The Sunk Cost Fallacy in Love #Shorts",
      "date": "2026-12-20T00:18:01+00:00",
-     "views": 24
-    },
-    {
-     "id": "glj1lEnvwj0",
-     "title": "Inconsistent Effort #Shorts",
-     "date": "2026-12-19T20:46:17+00:00",
-     "views": 19
-    },
-    {
-     "id": "btcPVwfeKxU",
-     "title": "The 'No Label' Trap #Shorts",
-     "date": "2026-12-19T19:04:24+00:00",
-     "views": 8
+     "views": 25
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-21T21:05:56.176632Z",
+   "at": "2026-12-22T02:42:03.006417Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "ValueError",
+   "error": "HTTPError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-21T21:05:56.176632Z",
+   "at": "2026-12-22T02:42:03.006417Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6406,
+   "subs": 6405,
    "likes": 45200,
    "videos": 143,
    "name": "رشاد الجمل",
-   "views": 1455810
+   "views": 1455970
   }
  }
 }
