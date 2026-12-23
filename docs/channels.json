@@ -1,107 +1,119 @@
 {
- "updated": "2026-12-23T01:25:50.942531Z",
+ "updated": "2026-12-23T10:09:11.398341Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-23T01:25:50.942531Z",
+   "at": "2026-12-23T10:09:11.398341Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 589,
+   "subs": 591,
    "subs_rounded": true,
-   "recent_views_total": 8954,
+   "recent_views_total": 8935,
    "recent_videos": [
+    {
+     "id": "7Nfs1HsLf1A",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 118 | القارئ ياسر الدوسري #Shorts",
+     "date": "2026-12-23T04:17:48+00:00",
+     "views": 40
+    },
     {
      "id": "38aQrsJz2Ew",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 117 | ياسر الدوسري #Shorts",
      "date": "2026-12-22T17:41:35+00:00",
-     "views": 8
+     "views": 9
     },
     {
      "id": "edmeURv-oDo",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 117 | ياسر الدوسري #Shorts",
      "date": "2026-12-22T17:39:03+00:00",
-     "views": 681
+     "views": 845
     },
     {
      "id": "aDAx2ScTSuk",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 116 | القارئ ناصر القطامي #Shorts",
      "date": "2026-12-22T15:48:01+00:00",
-     "views": 335
+     "views": 439
     },
     {
      "id": "gc_r8SGnwJM",
      "title": "سورة آلِ عِمۡرَانَ (114-115) | تلاوة بصوت أحمد العجمي #Shorts",
      "date": "2026-12-22T13:02:50+00:00",
-     "views": 126
+     "views": 142
     },
     {
      "id": "evznj1Iac3Q",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 113 | ناصر القطامي #Shorts",
      "date": "2026-12-22T10:47:17+00:00",
-     "views": 470
+     "views": 541
     },
     {
      "id": "0sv_ld-0-9Y",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 112 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-22T04:48:29+00:00",
-     "views": 59
+     "views": 66
     },
     {
      "id": "U_35EMIbkq0",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 111 | محمد عبد الكريم #Shorts",
      "date": "2026-12-21T17:16:38+00:00",
-     "views": 821
+     "views": 833
     },
     {
      "id": "0w07CFnbazo",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 110 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-21T15:32:46+00:00",
-     "views": 916
+     "views": 926
     },
     {
      "id": "ht9bKhDMWkI",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 107-109 | القارئ فارس عباد #Shorts",
      "date": "2026-12-21T14:03:00+00:00",
-     "views": 926
-    },
-    {
-     "id": "4eQK9D513Tc",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 106 | القارئ خالد الجليل #Shorts",
-     "date": "2026-12-21T10:32:04+00:00",
-     "views": 661
+     "views": 948
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-23T01:25:50.942531Z",
+   "at": "2026-12-23T10:09:11.398341Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
-   "subs": 20,
+   "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 552,
+   "recent_views_total": 524,
    "recent_videos": [
+    {
+     "id": "E789rpqQLys",
+     "title": "The Goal Gradient Effect #Shorts",
+     "date": "2026-12-23T06:59:06+00:00",
+     "views": 0
+    },
+    {
+     "id": "Qk2PtAe7O9Y",
+     "title": "The Zeigarnik Effect #Shorts",
+     "date": "2026-12-23T01:53:59+00:00",
+     "views": 12
+    },
     {
      "id": "knidgcfcVck",
      "title": "The Spotlight Effect #Shorts",
      "date": "2026-12-22T22:41:27+00:00",
-     "views": 2
+     "views": 12
     },
     {
      "id": "AZ-_eOnlMXM",
      "title": "The Illusion of Self #Shorts",
      "date": "2026-12-22T20:46:36+00:00",
-     "views": 40
+     "views": 53
     },
     {
      "id": "JVbQyInBYos",
      "title": "Ego Depletion #Shorts",
      "date": "2026-12-22T20:01:16+00:00",
-     "views": 1
+     "views": 3
     },
     {
      "id": "JNa847XWK0o",
      "title": "Why People Cheat #Shorts",
      "date": "2026-12-22T07:23:28+00:00",
-     "views": 22
+     "views": 23
     },
     {
      "id": "VbEo4CTY11w",
@@ -119,31 +131,19 @@
      "id": "Ju6l6ar4dV0",
      "title": "The Silent Treatment #Shorts",
      "date": "2026-12-21T22:28:10+00:00",
-     "views": 59
+     "views": 61
     },
     {
      "id": "RUEaI7a7rQQ",
      "title": "The Nice Guy Syndrome #Shorts",
      "date": "2026-12-21T20:57:17+00:00",
      "views": 4
-    },
-    {
-     "id": "AK4fd3Mp_Cc",
-     "title": "The Love vs. Trauma Bond #Shorts",
-     "date": "2026-12-21T07:00:29+00:00",
-     "views": 17
-    },
-    {
-     "id": "4TAefbPya1k",
-     "title": "The Vulnerability Factor #Shorts",
-     "date": "2026-12-21T00:52:23+00:00",
-     "views": 4
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-23T01:25:50.942531Z",
+   "at": "2026-12-23T10:09:11.398341Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-23T01:25:50.942531Z",
+   "at": "2026-12-23T10:09:11.398341Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6407,
    "likes": 45200,
    "videos": 143,
    "name": "رشاد الجمل",
-   "views": 1456238
+   "views": 1456377
   }
  }
 }
