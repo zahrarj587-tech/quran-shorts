@@ -1,107 +1,119 @@
 {
- "updated": "2026-12-24T01:29:48.094073Z",
+ "updated": "2026-12-24T10:27:29.216663Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-24T01:29:48.094073Z",
+   "at": "2026-12-24T10:27:29.216663Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 600,
    "subs_rounded": true,
-   "recent_views_total": 7663,
+   "recent_views_total": 7330,
    "recent_videos": [
+    {
+     "id": "VLMX71xHylA",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 125 | محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-24T04:47:45+00:00",
+     "views": 46
+    },
     {
      "id": "d6KmDawKXoQ",
      "title": "آيات من سورة آلِ عِمۡرَانَ (123-124) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-23T17:47:42+00:00",
-     "views": 68
+     "views": 123
     },
     {
      "id": "9QDo02RIML4",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 122 | القارئ محمود خليل الحصري #Shorts",
      "date": "2026-12-23T16:07:27+00:00",
-     "views": 72
+     "views": 88
     },
     {
      "id": "X3qcwS68up4",
      "title": "سورة آلِ عِمۡرَانَ (120-121) | تلاوة بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-23T14:32:47+00:00",
-     "views": 618
+     "views": 715
     },
     {
      "id": "TTg4MVnVnQU",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 119 | ياسر الدوسري #Shorts",
      "date": "2026-12-23T10:32:45+00:00",
-     "views": 318
+     "views": 341
     },
     {
      "id": "7Nfs1HsLf1A",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 118 | القارئ ياسر الدوسري #Shorts",
      "date": "2026-12-23T04:17:48+00:00",
-     "views": 493
+     "views": 527
     },
     {
      "id": "38aQrsJz2Ew",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 117 | ياسر الدوسري #Shorts",
      "date": "2026-12-22T17:41:35+00:00",
-     "views": 9
+     "views": 10
     },
     {
      "id": "edmeURv-oDo",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 117 | ياسر الدوسري #Shorts",
      "date": "2026-12-22T17:39:03+00:00",
-     "views": 861
+     "views": 901
     },
     {
      "id": "aDAx2ScTSuk",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 116 | القارئ ناصر القطامي #Shorts",
      "date": "2026-12-22T15:48:01+00:00",
-     "views": 697
+     "views": 718
     },
     {
      "id": "gc_r8SGnwJM",
      "title": "سورة آلِ عِمۡرَانَ (114-115) | تلاوة بصوت أحمد العجمي #Shorts",
      "date": "2026-12-22T13:02:50+00:00",
-     "views": 290
-    },
-    {
-     "id": "evznj1Iac3Q",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 113 | ناصر القطامي #Shorts",
-     "date": "2026-12-22T10:47:17+00:00",
-     "views": 653
+     "views": 299
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-24T01:29:48.094073Z",
+   "at": "2026-12-24T10:27:29.216663Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 307,
+   "recent_views_total": 308,
    "recent_videos": [
+    {
+     "id": "9ANp_aCCUzQ",
+     "title": "first impression trick #Shorts",
+     "date": "2026-12-24T07:09:42+00:00",
+     "views": 0
+    },
+    {
+     "id": "bIJf3Kx76-E",
+     "title": "The Just-World Fallacy #Shorts",
+     "date": "2026-12-24T02:05:25+00:00",
+     "views": 5
+    },
     {
      "id": "8TLqsSEcUE0",
      "title": "The Negativity Bias #Shorts",
      "date": "2026-12-23T22:28:47+00:00",
-     "views": 8
+     "views": 11
     },
     {
      "id": "kewuNHJgatE",
      "title": "The Dopamine Loop #Shorts",
      "date": "2026-12-23T20:32:23+00:00",
-     "views": 4
+     "views": 10
     },
     {
      "id": "6aFcG7ttAfU",
      "title": "Groupthink #Shorts",
      "date": "2026-12-23T18:53:13+00:00",
-     "views": 9
+     "views": 17
     },
     {
      "id": "E789rpqQLys",
      "title": "The Goal Gradient Effect #Shorts",
      "date": "2026-12-23T06:59:06+00:00",
-     "views": 28
+     "views": 29
     },
     {
      "id": "Qk2PtAe7O9Y",
@@ -113,7 +125,7 @@
      "id": "knidgcfcVck",
      "title": "The Spotlight Effect #Shorts",
      "date": "2026-12-22T22:41:27+00:00",
-     "views": 15
+     "views": 16
     },
     {
      "id": "AZ-_eOnlMXM",
@@ -126,42 +138,30 @@
      "title": "Ego Depletion #Shorts",
      "date": "2026-12-22T20:01:16+00:00",
      "views": 6
-    },
-    {
-     "id": "JNa847XWK0o",
-     "title": "Why People Cheat #Shorts",
-     "date": "2026-12-22T07:23:28+00:00",
-     "views": 24
-    },
-    {
-     "id": "VbEo4CTY11w",
-     "title": "The Cost of Success #Shorts",
-     "date": "2026-12-22T02:58:11+00:00",
-     "views": 3
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-24T01:29:48.094073Z",
+   "at": "2026-12-24T10:27:29.216663Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "ValueError",
+   "error": "HTTPError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-24T01:29:48.094073Z",
+   "at": "2026-12-24T10:27:29.216663Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6408,
    "likes": 44800,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1456689
+   "views": 1456952
   }
  }
 }
