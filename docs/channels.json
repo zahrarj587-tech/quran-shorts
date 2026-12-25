@@ -1,113 +1,119 @@
 {
- "updated": "2026-12-25T10:39:11.492536Z",
+ "updated": "2026-12-25T18:44:58.617559Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-25T10:39:11.492536Z",
+   "at": "2026-12-25T18:44:58.617559Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 608,
+   "subs": 610,
    "subs_rounded": true,
-   "recent_views_total": 5368,
+   "recent_views_total": 3935,
    "recent_videos": [
+    {
+     "id": "KgsLQodC-Ls",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 144 | القارئ إدريس أبكر #Shorts",
+     "date": "2026-12-25T17:17:36+00:00",
+     "views": 12
+    },
+    {
+     "id": "c53G4FE6tLg",
+     "title": "سورة آلِ عِمۡرَانَ (142-143) | تلاوة بصوت ناصر القطامي #Shorts",
+     "date": "2026-12-25T16:02:35+00:00",
+     "views": 17
+    },
+    {
+     "id": "f8124LwEy4A",
+     "title": "سورة آلِ عِمۡرَانَ (140-141) | تلاوة بصوت فارس عباد #Shorts",
+     "date": "2026-12-25T13:47:07+00:00",
+     "views": 199
+    },
+    {
+     "id": "1lpkofXfrSk",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 137-139 | القارئ محمد الطبلاوي #Shorts",
+     "date": "2026-12-25T11:02:45+00:00",
+     "views": 64
+    },
     {
      "id": "lHe9OPaiv0g",
      "title": "آيات من سورة آلِ عِمۡرَانَ (135-136) بصوت فارس عباد #Shorts",
      "date": "2026-12-25T04:02:36+00:00",
-     "views": 24
+     "views": 92
     },
     {
      "id": "387U6TbIzUY",
      "title": "آيات من سورة آلِ عِمۡرَانَ (133-134) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-24T16:48:14+00:00",
-     "views": 216
+     "views": 225
     },
     {
      "id": "TyvX2ex3WA8",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 130-132 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-24T15:33:37+00:00",
-     "views": 92
+     "views": 99
     },
     {
      "id": "leoYqPDCxUE",
      "title": "سورة آلِ عِمۡرَانَ (128-129) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T13:19:20+00:00",
-     "views": 131
+     "views": 141
     },
     {
      "id": "Vk9VGsQWXKA",
      "title": "سورة آلِ عِمۡرَانَ (126-127) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T11:32:48+00:00",
-     "views": 344
+     "views": 395
     },
     {
      "id": "VLMX71xHylA",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 125 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-24T04:47:45+00:00",
-     "views": 120
-    },
-    {
-     "id": "d6KmDawKXoQ",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (123-124) بصوت محمد الطبلاوي #Shorts",
-     "date": "2026-12-23T17:47:42+00:00",
-     "views": 212
-    },
-    {
-     "id": "9QDo02RIML4",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 122 | القارئ محمود خليل الحصري #Shorts",
-     "date": "2026-12-23T16:07:27+00:00",
-     "views": 101
-    },
-    {
-     "id": "X3qcwS68up4",
-     "title": "سورة آلِ عِمۡرَانَ (120-121) | تلاوة بصوت ياسر الدوسري #Shorts",
-     "date": "2026-12-23T14:32:47+00:00",
-     "views": 836
-    },
-    {
-     "id": "TTg4MVnVnQU",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 119 | ياسر الدوسري #Shorts",
-     "date": "2026-12-23T10:32:45+00:00",
-     "views": 507
+     "views": 122
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-25T10:39:11.492536Z",
+   "at": "2026-12-25T18:44:58.617559Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 290,
+   "recent_views_total": 316,
    "recent_videos": [
+    {
+     "id": "POqcejORhTw",
+     "title": "The Hedonic Treadmill #Shorts",
+     "date": "2026-12-25T18:34:02+00:00",
+     "views": 1
+    },
     {
      "id": "kyETLgZC8Nk",
      "title": "crossroad choice #Shorts",
      "date": "2026-12-25T07:31:33+00:00",
-     "views": 0
+     "views": 3
     },
     {
      "id": "yIN64N08VFQ",
      "title": "the quiet signal #Shorts",
      "date": "2026-12-25T02:01:06+00:00",
-     "views": 11
+     "views": 12
     },
     {
      "id": "_OqzO4Fezzw",
      "title": "The Fear of Death #Shorts",
      "date": "2026-12-24T22:25:44+00:00",
-     "views": 54
+     "views": 60
     },
     {
      "id": "C3PZfdINi58",
      "title": "Confirmation Bias #Shorts",
      "date": "2026-12-24T20:31:43+00:00",
-     "views": 14
+     "views": 27
     },
     {
      "id": "XbmoKDztxsM",
      "title": "The Rosy Retrospection #Shorts",
      "date": "2026-12-24T18:30:23+00:00",
-     "views": 11
+     "views": 16
     },
     {
      "id": "9ANp_aCCUzQ",
@@ -131,37 +137,31 @@
      "id": "kewuNHJgatE",
      "title": "The Dopamine Loop #Shorts",
      "date": "2026-12-23T20:32:23+00:00",
-     "views": 21
-    },
-    {
-     "id": "6aFcG7ttAfU",
-     "title": "Groupthink #Shorts",
-     "date": "2026-12-23T18:53:13+00:00",
-     "views": 28
+     "views": 22
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-25T10:39:11.492536Z",
+   "at": "2026-12-25T18:44:58.617559Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-25T10:39:11.492536Z",
+   "at": "2026-12-25T18:44:58.617559Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6409,
    "likes": 44800,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1457571
+   "views": 1326377
   }
  }
 }
