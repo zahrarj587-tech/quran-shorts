@@ -1,95 +1,107 @@
 {
- "updated": "2026-12-24T18:47:44.104306Z",
+ "updated": "2026-12-25T01:22:05.777381Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-24T18:47:44.104306Z",
+   "at": "2026-12-25T01:22:05.777381Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 603,
+   "subs": 607,
    "subs_rounded": true,
-   "recent_views_total": 5140,
+   "recent_views_total": 5877,
    "recent_videos": [
     {
      "id": "387U6TbIzUY",
      "title": "آيات من سورة آلِ عِمۡرَانَ (133-134) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-24T16:48:14+00:00",
-     "views": 15
+     "views": 148
     },
     {
      "id": "TyvX2ex3WA8",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 130-132 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-24T15:33:37+00:00",
-     "views": 30
+     "views": 88
     },
     {
      "id": "leoYqPDCxUE",
      "title": "سورة آلِ عِمۡرَانَ (128-129) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T13:19:20+00:00",
-     "views": 57
+     "views": 116
     },
     {
      "id": "Vk9VGsQWXKA",
      "title": "سورة آلِ عِمۡرَانَ (126-127) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T11:32:48+00:00",
-     "views": 132
+     "views": 312
     },
     {
      "id": "VLMX71xHylA",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 125 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-24T04:47:45+00:00",
-     "views": 87
+     "views": 116
     },
     {
      "id": "d6KmDawKXoQ",
      "title": "آيات من سورة آلِ عِمۡرَانَ (123-124) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-23T17:47:42+00:00",
-     "views": 168
+     "views": 208
     },
     {
      "id": "9QDo02RIML4",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 122 | القارئ محمود خليل الحصري #Shorts",
      "date": "2026-12-23T16:07:27+00:00",
-     "views": 99
+     "views": 101
     },
     {
      "id": "X3qcwS68up4",
      "title": "سورة آلِ عِمۡرَانَ (120-121) | تلاوة بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-23T14:32:47+00:00",
-     "views": 822
+     "views": 831
     },
     {
      "id": "TTg4MVnVnQU",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 119 | ياسر الدوسري #Shorts",
      "date": "2026-12-23T10:32:45+00:00",
-     "views": 417
+     "views": 502
     },
     {
      "id": "7Nfs1HsLf1A",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 118 | القارئ ياسر الدوسري #Shorts",
      "date": "2026-12-23T04:17:48+00:00",
-     "views": 619
+     "views": 734
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-24T18:47:44.104306Z",
+   "at": "2026-12-25T01:22:05.777381Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 325,
+   "recent_views_total": 274,
    "recent_videos": [
+    {
+     "id": "_OqzO4Fezzw",
+     "title": "The Fear of Death #Shorts",
+     "date": "2026-12-24T22:25:44+00:00",
+     "views": 37
+    },
+    {
+     "id": "C3PZfdINi58",
+     "title": "Confirmation Bias #Shorts",
+     "date": "2026-12-24T20:31:43+00:00",
+     "views": 8
+    },
     {
      "id": "XbmoKDztxsM",
      "title": "The Rosy Retrospection #Shorts",
      "date": "2026-12-24T18:30:23+00:00",
-     "views": 1
+     "views": 4
     },
     {
      "id": "9ANp_aCCUzQ",
      "title": "first impression trick #Shorts",
      "date": "2026-12-24T07:09:42+00:00",
-     "views": 3
+     "views": 5
     },
     {
      "id": "bIJf3Kx76-E",
@@ -107,13 +119,13 @@
      "id": "kewuNHJgatE",
      "title": "The Dopamine Loop #Shorts",
      "date": "2026-12-23T20:32:23+00:00",
-     "views": 16
+     "views": 19
     },
     {
      "id": "6aFcG7ttAfU",
      "title": "Groupthink #Shorts",
      "date": "2026-12-23T18:53:13+00:00",
-     "views": 24
+     "views": 28
     },
     {
      "id": "E789rpqQLys",
@@ -126,42 +138,30 @@
      "title": "The Zeigarnik Effect #Shorts",
      "date": "2026-12-23T01:53:59+00:00",
      "views": 17
-    },
-    {
-     "id": "knidgcfcVck",
-     "title": "The Spotlight Effect #Shorts",
-     "date": "2026-12-22T22:41:27+00:00",
-     "views": 16
-    },
-    {
-     "id": "AZ-_eOnlMXM",
-     "title": "The Illusion of Self #Shorts",
-     "date": "2026-12-22T20:46:36+00:00",
-     "views": 58
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-24T18:47:44.104306Z",
+   "at": "2026-12-25T01:22:05.777381Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-24T18:47:44.104306Z",
+   "at": "2026-12-25T01:22:05.777381Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6408,
+   "subs": 6409,
    "likes": 44800,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1457159
+   "views": 1457382
   }
  }
 }
