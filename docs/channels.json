@@ -1,49 +1,55 @@
 {
- "updated": "2026-12-25T01:22:05.777381Z",
+ "updated": "2026-12-25T10:39:11.492536Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-25T01:22:05.777381Z",
+   "at": "2026-12-25T10:39:11.492536Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 607,
+   "subs": 608,
    "subs_rounded": true,
-   "recent_views_total": 5877,
+   "recent_views_total": 5368,
    "recent_videos": [
+    {
+     "id": "lHe9OPaiv0g",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (135-136) بصوت فارس عباد #Shorts",
+     "date": "2026-12-25T04:02:36+00:00",
+     "views": 24
+    },
     {
      "id": "387U6TbIzUY",
      "title": "آيات من سورة آلِ عِمۡرَانَ (133-134) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-24T16:48:14+00:00",
-     "views": 148
+     "views": 216
     },
     {
      "id": "TyvX2ex3WA8",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 130-132 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-24T15:33:37+00:00",
-     "views": 88
+     "views": 92
     },
     {
      "id": "leoYqPDCxUE",
      "title": "سورة آلِ عِمۡرَانَ (128-129) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T13:19:20+00:00",
-     "views": 116
+     "views": 131
     },
     {
      "id": "Vk9VGsQWXKA",
      "title": "سورة آلِ عِمۡرَانَ (126-127) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T11:32:48+00:00",
-     "views": 312
+     "views": 344
     },
     {
      "id": "VLMX71xHylA",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 125 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-24T04:47:45+00:00",
-     "views": 116
+     "views": 120
     },
     {
      "id": "d6KmDawKXoQ",
      "title": "آيات من سورة آلِ عِمۡرَانَ (123-124) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-23T17:47:42+00:00",
-     "views": 208
+     "views": 212
     },
     {
      "id": "9QDo02RIML4",
@@ -55,47 +61,53 @@
      "id": "X3qcwS68up4",
      "title": "سورة آلِ عِمۡرَانَ (120-121) | تلاوة بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-23T14:32:47+00:00",
-     "views": 831
+     "views": 836
     },
     {
      "id": "TTg4MVnVnQU",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 119 | ياسر الدوسري #Shorts",
      "date": "2026-12-23T10:32:45+00:00",
-     "views": 502
-    },
-    {
-     "id": "7Nfs1HsLf1A",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 118 | القارئ ياسر الدوسري #Shorts",
-     "date": "2026-12-23T04:17:48+00:00",
-     "views": 734
+     "views": 507
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-25T01:22:05.777381Z",
+   "at": "2026-12-25T10:39:11.492536Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 274,
+   "recent_views_total": 290,
    "recent_videos": [
+    {
+     "id": "kyETLgZC8Nk",
+     "title": "crossroad choice #Shorts",
+     "date": "2026-12-25T07:31:33+00:00",
+     "views": 0
+    },
+    {
+     "id": "yIN64N08VFQ",
+     "title": "the quiet signal #Shorts",
+     "date": "2026-12-25T02:01:06+00:00",
+     "views": 11
+    },
     {
      "id": "_OqzO4Fezzw",
      "title": "The Fear of Death #Shorts",
      "date": "2026-12-24T22:25:44+00:00",
-     "views": 37
+     "views": 54
     },
     {
      "id": "C3PZfdINi58",
      "title": "Confirmation Bias #Shorts",
      "date": "2026-12-24T20:31:43+00:00",
-     "views": 8
+     "views": 14
     },
     {
      "id": "XbmoKDztxsM",
      "title": "The Rosy Retrospection #Shorts",
      "date": "2026-12-24T18:30:23+00:00",
-     "views": 4
+     "views": 11
     },
     {
      "id": "9ANp_aCCUzQ",
@@ -119,49 +131,37 @@
      "id": "kewuNHJgatE",
      "title": "The Dopamine Loop #Shorts",
      "date": "2026-12-23T20:32:23+00:00",
-     "views": 19
+     "views": 21
     },
     {
      "id": "6aFcG7ttAfU",
      "title": "Groupthink #Shorts",
      "date": "2026-12-23T18:53:13+00:00",
      "views": 28
-    },
-    {
-     "id": "E789rpqQLys",
-     "title": "The Goal Gradient Effect #Shorts",
-     "date": "2026-12-23T06:59:06+00:00",
-     "views": 29
-    },
-    {
-     "id": "Qk2PtAe7O9Y",
-     "title": "The Zeigarnik Effect #Shorts",
-     "date": "2026-12-23T01:53:59+00:00",
-     "views": 17
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-25T01:22:05.777381Z",
+   "at": "2026-12-25T10:39:11.492536Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "ValueError",
+   "error": "HTTPError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-25T01:22:05.777381Z",
+   "at": "2026-12-25T10:39:11.492536Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6409,
    "likes": 44800,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1457382
+   "views": 1457571
   }
  }
 }
