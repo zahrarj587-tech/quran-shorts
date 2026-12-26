@@ -1,49 +1,55 @@
 {
- "updated": "2026-12-26T01:13:29.478815Z",
+ "updated": "2026-12-26T10:05:52.828576Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-26T01:13:29.478815Z",
+   "at": "2026-12-26T10:05:52.828576Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 616,
+   "subs": 617,
    "subs_rounded": true,
-   "recent_views_total": 4776,
+   "recent_views_total": 4453,
    "recent_videos": [
+    {
+     "id": "i_LuAdkCSyM",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 145 | محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-26T04:32:55+00:00",
+     "views": 37
+    },
     {
      "id": "KgsLQodC-Ls",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 144 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-25T17:17:36+00:00",
-     "views": 323
+     "views": 437
     },
     {
      "id": "c53G4FE6tLg",
      "title": "سورة آلِ عِمۡرَانَ (142-143) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-25T16:02:35+00:00",
-     "views": 126
+     "views": 182
     },
     {
      "id": "f8124LwEy4A",
      "title": "سورة آلِ عِمۡرَانَ (140-141) | تلاوة بصوت فارس عباد #Shorts",
      "date": "2026-12-25T13:47:07+00:00",
-     "views": 409
+     "views": 531
     },
     {
      "id": "1lpkofXfrSk",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 137-139 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-25T11:02:45+00:00",
-     "views": 118
+     "views": 128
     },
     {
      "id": "lHe9OPaiv0g",
      "title": "آيات من سورة آلِ عِمۡرَانَ (135-136) بصوت فارس عباد #Shorts",
      "date": "2026-12-25T04:02:36+00:00",
-     "views": 144
+     "views": 215
     },
     {
      "id": "387U6TbIzUY",
      "title": "آيات من سورة آلِ عِمۡرَانَ (133-134) بصوت محمد الطبلاوي #Shorts",
      "date": "2026-12-24T16:48:14+00:00",
-     "views": 242
+     "views": 244
     },
     {
      "id": "TyvX2ex3WA8",
@@ -55,53 +61,59 @@
      "id": "leoYqPDCxUE",
      "title": "سورة آلِ عِمۡرَانَ (128-129) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T13:19:20+00:00",
-     "views": 151
+     "views": 155
     },
     {
      "id": "Vk9VGsQWXKA",
      "title": "سورة آلِ عِمۡرَانَ (126-127) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-24T11:32:48+00:00",
-     "views": 436
-    },
-    {
-     "id": "VLMX71xHylA",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 125 | محمد صديق المنشاوي #Shorts",
-     "date": "2026-12-24T04:47:45+00:00",
-     "views": 125
+     "views": 438
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-26T01:13:29.478815Z",
+   "at": "2026-12-26T10:05:52.828576Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 272,
+   "recent_views_total": 309,
    "recent_videos": [
+    {
+     "id": "loT9x38IR3E",
+     "title": "The Time Perception #Shorts",
+     "date": "2026-12-26T07:08:24+00:00",
+     "views": 19
+    },
+    {
+     "id": "1llv13gE_Lk",
+     "title": "The Alarming Truth of Isolation #Shorts",
+     "date": "2026-12-26T01:58:00+00:00",
+     "views": 22
+    },
     {
      "id": "ITHzaqK-c1M",
      "title": "The Fundamental Attribution Error #Shorts",
      "date": "2026-12-25T22:23:49+00:00",
-     "views": 8
+     "views": 23
     },
     {
      "id": "qoL5UzCs_hA",
      "title": "The Promise Effect #Shorts",
      "date": "2026-12-25T20:29:00+00:00",
-     "views": 7
+     "views": 12
     },
     {
      "id": "POqcejORhTw",
      "title": "The Hedonic Treadmill #Shorts",
      "date": "2026-12-25T18:34:02+00:00",
-     "views": 15
+     "views": 30
     },
     {
      "id": "kyETLgZC8Nk",
      "title": "crossroad choice #Shorts",
      "date": "2026-12-25T07:31:33+00:00",
-     "views": 3
+     "views": 4
     },
     {
      "id": "yIN64N08VFQ",
@@ -119,31 +131,19 @@
      "id": "C3PZfdINi58",
      "title": "Confirmation Bias #Shorts",
      "date": "2026-12-24T20:31:43+00:00",
-     "views": 27
+     "views": 28
     },
     {
      "id": "XbmoKDztxsM",
      "title": "The Rosy Retrospection #Shorts",
      "date": "2026-12-24T18:30:23+00:00",
      "views": 17
-    },
-    {
-     "id": "9ANp_aCCUzQ",
-     "title": "first impression trick #Shorts",
-     "date": "2026-12-24T07:09:42+00:00",
-     "views": 5
-    },
-    {
-     "id": "bIJf3Kx76-E",
-     "title": "The Just-World Fallacy #Shorts",
-     "date": "2026-12-24T02:05:25+00:00",
-     "views": 6
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-26T01:13:29.478815Z",
+   "at": "2026-12-26T10:05:52.828576Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-26T01:13:29.478815Z",
+   "at": "2026-12-26T10:05:52.828576Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6410,
    "likes": 44800,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1457875
+   "views": 1458046
   }
  }
 }
