@@ -1,89 +1,101 @@
 {
- "updated": "2026-12-26T17:41:29.579812Z",
+ "updated": "2026-12-26T21:53:29.086318Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-26T17:41:29.579812Z",
+   "at": "2026-12-26T21:53:29.086318Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 618,
+   "subs": 619,
    "subs_rounded": true,
-   "recent_views_total": 3008,
+   "recent_views_total": 3287,
    "recent_videos": [
     {
      "id": "I3gXQt5mIls",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 152 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-26T17:19:42+00:00",
-     "views": 3
+     "views": 23
     },
     {
      "id": "-KlnPaz0Cbw",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 151 | محمود خليل الحصري #Shorts",
      "date": "2026-12-26T16:03:53+00:00",
-     "views": 0
+     "views": 45
     },
     {
      "id": "0XImWL_Fma8",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 148-150 | محمد عبد الكريم #Shorts",
      "date": "2026-12-26T14:32:57+00:00",
-     "views": 11
+     "views": 30
     },
     {
      "id": "rNl7vV6ddps",
      "title": "سورة آلِ عِمۡرَانَ (146-147) | تلاوة بصوت خالد الجليل #Shorts",
      "date": "2026-12-26T11:17:51+00:00",
-     "views": 24
+     "views": 42
     },
     {
      "id": "i_LuAdkCSyM",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 145 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-26T04:32:55+00:00",
-     "views": 162
+     "views": 274
     },
     {
      "id": "KgsLQodC-Ls",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 144 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-25T17:17:36+00:00",
-     "views": 514
+     "views": 536
     },
     {
      "id": "c53G4FE6tLg",
      "title": "سورة آلِ عِمۡرَانَ (142-143) | تلاوة بصوت ناصر القطامي #Shorts",
      "date": "2026-12-25T16:02:35+00:00",
-     "views": 210
+     "views": 220
     },
     {
      "id": "f8124LwEy4A",
      "title": "سورة آلِ عِمۡرَانَ (140-141) | تلاوة بصوت فارس عباد #Shorts",
      "date": "2026-12-25T13:47:07+00:00",
-     "views": 627
+     "views": 634
     },
     {
      "id": "1lpkofXfrSk",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 137-139 | القارئ محمد الطبلاوي #Shorts",
      "date": "2026-12-25T11:02:45+00:00",
-     "views": 128
+     "views": 132
     },
     {
      "id": "lHe9OPaiv0g",
      "title": "آيات من سورة آلِ عِمۡرَانَ (135-136) بصوت فارس عباد #Shorts",
      "date": "2026-12-25T04:02:36+00:00",
-     "views": 230
+     "views": 241
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-26T17:41:29.579812Z",
+   "at": "2026-12-26T21:53:29.086318Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 308,
+   "recent_views_total": 283,
    "recent_videos": [
+    {
+     "id": "5wWWn_a8ek0",
+     "title": "Self-Sabotage #Shorts",
+     "date": "2026-12-26T21:18:17+00:00",
+     "views": 0
+    },
+    {
+     "id": "7YsIJ2LC5V0",
+     "title": "The Music Memory #Shorts",
+     "date": "2026-12-26T19:22:52+00:00",
+     "views": 1
+    },
     {
      "id": "aY-XgWk4o7U",
      "title": "the hidden pause #Shorts",
      "date": "2026-12-26T17:31:34+00:00",
-     "views": 0
+     "views": 1
     },
     {
      "id": "loT9x38IR3E",
@@ -95,13 +107,13 @@
      "id": "1llv13gE_Lk",
      "title": "The Alarming Truth of Isolation #Shorts",
      "date": "2026-12-26T01:58:00+00:00",
-     "views": 33
+     "views": 38
     },
     {
      "id": "ITHzaqK-c1M",
      "title": "The Fundamental Attribution Error #Shorts",
      "date": "2026-12-25T22:23:49+00:00",
-     "views": 29
+     "views": 36
     },
     {
      "id": "qoL5UzCs_hA",
@@ -113,7 +125,7 @@
      "id": "POqcejORhTw",
      "title": "The Hedonic Treadmill #Shorts",
      "date": "2026-12-25T18:34:02+00:00",
-     "views": 34
+     "views": 33
     },
     {
      "id": "kyETLgZC8Nk",
@@ -126,42 +138,30 @@
      "title": "the quiet signal #Shorts",
      "date": "2026-12-25T02:01:06+00:00",
      "views": 12
-    },
-    {
-     "id": "_OqzO4Fezzw",
-     "title": "The Fear of Death #Shorts",
-     "date": "2026-12-24T22:25:44+00:00",
-     "views": 60
-    },
-    {
-     "id": "C3PZfdINi58",
-     "title": "Confirmation Bias #Shorts",
-     "date": "2026-12-24T20:31:43+00:00",
-     "views": 29
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-26T17:41:29.579812Z",
+   "at": "2026-12-26T21:53:29.086318Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "ValueError",
+   "error": "HTTPError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-26T17:41:29.579812Z",
+   "at": "2026-12-26T21:53:29.086318Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6408,
+   "subs": 6407,
    "likes": 44800,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1458246
+   "views": 1458323
   }
  }
 }
