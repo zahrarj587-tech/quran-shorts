@@ -1,113 +1,125 @@
 {
- "updated": "2026-12-28T01:11:01.439668Z",
+ "updated": "2026-12-28T11:37:21.114821Z",
  "channels": {
   "youtube_quran": {
    "ok": true,
-   "at": "2026-12-28T01:11:01.439668Z",
+   "at": "2026-12-28T11:37:21.114821Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 623,
    "subs_rounded": true,
-   "recent_views_total": 4873,
+   "recent_views_total": 4552,
    "recent_videos": [
+    {
+     "id": "DxuC1YrbMCM",
+     "title": "سورة آلِ عِمۡرَانَ (160-161) | تلاوة بصوت فارس عباد #Shorts",
+     "date": "2026-12-28T11:32:46+00:00",
+     "views": 0
+    },
+    {
+     "id": "erccMR89GsM",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 159 | محمد صديق المنشاوي #Shorts",
+     "date": "2026-12-28T03:48:31+00:00",
+     "views": 8
+    },
     {
      "id": "NSWJ--Gltv4",
      "title": "آيات من سورة آلِ عِمۡرَانَ (157-158) بصوت أحمد العجمي #Shorts",
      "date": "2026-12-27T17:32:14+00:00",
-     "views": 148
+     "views": 234
     },
     {
      "id": "5HylDWBju-4",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 156 | القارئ فارس عباد #Shorts",
      "date": "2026-12-27T15:18:14+00:00",
-     "views": 760
+     "views": 822
     },
     {
      "id": "OEfSDrRAR2k",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 155 | فارس عباد #Shorts",
      "date": "2026-12-27T13:47:00+00:00",
-     "views": 686
+     "views": 688
     },
     {
      "id": "YLp05MjCEFY",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 153 | محمد صديق المنشاوي #Shorts",
      "date": "2026-12-27T04:32:51+00:00",
-     "views": 64
+     "views": 69
     },
     {
      "id": "I3gXQt5mIls",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 152 | القارئ أحمد العجمي #Shorts",
      "date": "2026-12-26T17:19:42+00:00",
-     "views": 66
+     "views": 71
     },
     {
      "id": "-KlnPaz0Cbw",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 151 | محمود خليل الحصري #Shorts",
      "date": "2026-12-26T16:03:53+00:00",
-     "views": 258
+     "views": 260
     },
     {
      "id": "0XImWL_Fma8",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 148-150 | محمد عبد الكريم #Shorts",
      "date": "2026-12-26T14:32:57+00:00",
-     "views": 71
+     "views": 72
     },
     {
      "id": "rNl7vV6ddps",
      "title": "سورة آلِ عِمۡرَانَ (146-147) | تلاوة بصوت خالد الجليل #Shorts",
      "date": "2026-12-26T11:17:51+00:00",
-     "views": 141
-    },
-    {
-     "id": "i_LuAdkCSyM",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 145 | محمد صديق المنشاوي #Shorts",
-     "date": "2026-12-26T04:32:55+00:00",
-     "views": 464
-    },
-    {
-     "id": "KgsLQodC-Ls",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 144 | القارئ إدريس أبكر #Shorts",
-     "date": "2026-12-25T17:17:36+00:00",
-     "views": 631
+     "views": 142
     }
    ]
   },
   "youtube_psych": {
    "ok": true,
-   "at": "2026-12-28T01:11:01.439668Z",
+   "at": "2026-12-28T11:37:21.114821Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 300,
+   "recent_views_total": 331,
    "recent_videos": [
+    {
+     "id": "vEun37DS8v4",
+     "title": "The Mirroring Effect #Shorts",
+     "date": "2026-12-28T07:52:02+00:00",
+     "views": 4
+    },
+    {
+     "id": "5MkKIK0Q6lQ",
+     "title": "The Neck Touch #Shorts",
+     "date": "2026-12-28T01:51:54+00:00",
+     "views": 12
+    },
     {
      "id": "7PBrjpoFXh4",
      "title": "The Duchenne Smile #Shorts",
      "date": "2026-12-27T21:47:19+00:00",
-     "views": 0
+     "views": 3
     },
     {
      "id": "1PJGsEza4Sg",
      "title": "The Feet Never Lie #Shorts",
      "date": "2026-12-27T19:32:09+00:00",
-     "views": 5
+     "views": 6
     },
     {
      "id": "4GQ44rfCTOQ",
      "title": "The Barrier Signal #Shorts",
      "date": "2026-12-27T17:56:51+00:00",
-     "views": 37
+     "views": 46
     },
     {
      "id": "N-UKrBXheXg",
      "title": "The Power of the Gaze #Shorts",
      "date": "2026-12-27T06:57:56+00:00",
-     "views": 19
+     "views": 24
     },
     {
      "id": "uqMduWv4n5w",
      "title": "The Comfort Zone #Shorts",
      "date": "2026-12-27T01:09:17+00:00",
-     "views": 38
+     "views": 39
     },
     {
      "id": "5wWWn_a8ek0",
@@ -119,49 +131,37 @@
      "id": "7YsIJ2LC5V0",
      "title": "The Music Memory #Shorts",
      "date": "2026-12-26T19:22:52+00:00",
-     "views": 8
+     "views": 13
     },
     {
      "id": "aY-XgWk4o7U",
      "title": "the hidden pause #Shorts",
      "date": "2026-12-26T17:31:34+00:00",
      "views": 10
-    },
-    {
-     "id": "loT9x38IR3E",
-     "title": "The Time Perception #Shorts",
-     "date": "2026-12-26T07:08:24+00:00",
-     "views": 33
-    },
-    {
-     "id": "1llv13gE_Lk",
-     "title": "The Alarming Truth of Isolation #Shorts",
-     "date": "2026-12-26T01:58:00+00:00",
-     "views": 46
     }
    ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-28T01:11:01.439668Z",
+   "at": "2026-12-28T11:37:21.114821Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
   },
   "instagram_quran": {
    "ok": false,
-   "error": "HTTPError",
+   "error": "ValueError",
    "url": "https://www.instagram.com/almushaf_2/"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-28T01:11:01.439668Z",
+   "at": "2026-12-28T11:37:21.114821Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6406,
    "likes": 44800,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1458859
+   "views": 1459028
   }
  }
 }
