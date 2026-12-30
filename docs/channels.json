@@ -1,14 +1,38 @@
 {
- "updated": "2026-12-30T06:35:26.971668Z",
+ "updated": "2026-12-30T17:03:03.278894Z",
  "channels": {
   "youtube_quran": {
-   "ok": false,
-   "at": "2026-12-29T23:41:58.379982Z",
+   "ok": true,
+   "at": "2026-12-30T17:03:03.278894Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 628,
+   "subs": 632,
    "subs_rounded": true,
-   "recent_views_total": 5594,
+   "recent_views_total": 4542,
    "recent_videos": [
+    {
+     "id": "utYI64FX5SI",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 180 | القارئ محمد الطبلاوي #Shorts",
+     "date": "2026-12-30T15:42:32+00:00",
+     "views": 9
+    },
+    {
+     "id": "YOczdyzTT4w",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 179 | فارس عباد #Shorts",
+     "date": "2026-12-30T13:03:16+00:00",
+     "views": 113
+    },
+    {
+     "id": "D9tPyK3Cleg",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (177-178) بصوت ياسر الدوسري #Shorts",
+     "date": "2026-12-30T11:48:12+00:00",
+     "views": 244
+    },
+    {
+     "id": "pNFUUbRweAU",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 176 | القارئ محمد الطبلاوي #Shorts",
+     "date": "2026-12-30T04:38:37+00:00",
+     "views": 221
+    },
     {
      "id": "F9ND8l5QxhE",
      "title": "سورة آلِ عِمۡرَانَ (174-175) | تلاوة بصوت ياسر الدوسري #Shorts",
@@ -19,90 +43,77 @@
      "id": "FedoYF4nsl0",
      "title": "سورة آلِ عِمۡرَانَ (174-175) | تلاوة بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-29T17:03:52+00:00",
-     "views": 150
+     "views": 206
     },
     {
      "id": "GN0T1CO5U14",
      "title": "سورة آلِ عِمۡرَانَ (172-173) | تلاوة بصوت أحمد العجمي #Shorts",
      "date": "2026-12-29T15:47:52+00:00",
-     "views": 75
+     "views": 111
     },
     {
      "id": "HhL3k-Ny6HI",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 169-171 | القارئ خالد الجليل #Shorts",
      "date": "2026-12-29T13:48:08+00:00",
-     "views": 59
+     "views": 132
     },
     {
      "id": "jsRNq7XKg7w",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 168 | القارئ محمود خليل الحصري #Shorts",
      "date": "2026-12-29T10:47:40+00:00",
-     "views": 178
+     "views": 225
     },
     {
      "id": "Kej44co7lXM",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 167 | فارس عباد #Shorts",
      "date": "2026-12-29T03:47:12+00:00",
-     "views": 507
-    },
-    {
-     "id": "M1d5MU5BysE",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (165-166) بصوت ناصر القطامي #Shorts",
-     "date": "2026-12-28T17:47:33+00:00",
-     "views": 881
-    },
-    {
-     "id": "RknTQa9HKno",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 164 | القارئ محمد صديق المنشاوي #Shorts",
-     "date": "2026-12-28T16:17:49+00:00",
-     "views": 828
-    },
-    {
-     "id": "0gAhsTWlxf0",
-     "title": "سورة آلِ عِمۡرَانَ (162-163) | تلاوة بصوت إدريس أبكر #Shorts",
-     "date": "2026-12-28T14:03:23+00:00",
-     "views": 355
-    },
-    {
-     "id": "DxuC1YrbMCM",
-     "title": "سورة آلِ عِمۡرَانَ (160-161) | تلاوة بصوت فارس عباد #Shorts",
-     "date": "2026-12-28T11:32:46+00:00",
-     "views": 237
+     "views": 600
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "youtube_psych": {
-   "ok": false,
-   "at": "2026-12-29T23:41:58.379982Z",
+   "ok": true,
+   "at": "2026-12-30T17:03:03.278894Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 251,
+   "recent_views_total": 263,
    "recent_videos": [
+    {
+     "id": "im8t54GrLG0",
+     "title": "The Proximity Principle #Shorts",
+     "date": "2026-12-30T07:44:58+00:00",
+     "views": 0
+    },
+    {
+     "id": "dz2bnuNEN_g",
+     "title": "The Voice of Authority #Shorts",
+     "date": "2026-12-30T02:22:52+00:00",
+     "views": 9
+    },
     {
      "id": "6aQm7g7B3LE",
      "title": "The Micro-Expression of Disgust #Shorts",
      "date": "2026-12-29T23:17:33+00:00",
-     "views": 1
+     "views": 35
     },
     {
      "id": "vgp3MchL6oM",
      "title": "The Open Palm #Shorts",
      "date": "2026-12-29T21:48:01+00:00",
-     "views": 0
+     "views": 9
     },
     {
      "id": "4nrwV4w0GLU",
      "title": "The Head Tilt #Shorts",
      "date": "2026-12-29T19:48:30+00:00",
-     "views": 4
+     "views": 14
     },
     {
      "id": "ixZo_XUvITg",
      "title": "Power Posture #Shorts",
      "date": "2026-12-29T07:59:44+00:00",
-     "views": 11
+     "views": 17
     },
     {
      "id": "83b6nQeFL9A",
@@ -114,38 +125,25 @@
      "id": "HroLzqoxQCs",
      "title": "The Dilated Pupil Effect #Shorts",
      "date": "2026-12-29T01:26:44+00:00",
-     "views": 12
+     "views": 21
     },
     {
      "id": "LeixB6--Mcw",
      "title": "The Dominant Handshake #Shorts",
      "date": "2026-12-29T00:11:02+00:00",
-     "views": 38
+     "views": 42
     },
     {
      "id": "FEVG8oxdxO4",
      "title": "The Lie Detection Myth #Shorts",
      "date": "2026-12-28T22:12:41+00:00",
      "views": 12
-    },
-    {
-     "id": "vEun37DS8v4",
-     "title": "The Mirroring Effect #Shorts",
-     "date": "2026-12-28T07:52:02+00:00",
-     "views": 10
-    },
-    {
-     "id": "5MkKIK0Q6lQ",
-     "title": "The Neck Touch #Shorts",
-     "date": "2026-12-28T01:51:54+00:00",
-     "views": 22
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-30T06:35:26.971668Z",
+   "at": "2026-12-30T17:03:03.278894Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -157,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-30T06:35:26.971668Z",
+   "at": "2026-12-30T17:03:03.278894Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6401,
-   "likes": 44800,
+   "likes": 44900,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1459915
+   "views": 1459999
   }
  }
 }
