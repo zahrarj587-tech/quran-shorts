@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T23:39:30.382492Z",
+ "updated": "2026-12-31T06:28:34.796608Z",
  "channels": {
   "youtube_quran": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-30T23:39:30.382492Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
    "subs": 633,
@@ -69,10 +69,11 @@
      "date": "2026-12-29T13:48:08+00:00",
      "views": 154
     }
-   ]
+   ],
+   "error": "HTTPError"
   },
   "youtube_psych": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-30T23:39:30.382492Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
@@ -139,11 +140,12 @@
      "date": "2026-12-29T04:06:00+00:00",
      "views": 4
     }
-   ]
+   ],
+   "error": "HTTPError"
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2026-12-30T23:39:30.382492Z",
+   "at": "2026-12-31T06:28:34.796608Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -155,13 +157,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-30T23:39:30.382492Z",
+   "at": "2026-12-31T06:28:34.796608Z",
    "url": "https://www.tiktok.com/@r__elgamal",
    "subs": 6402,
    "likes": 44900,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1460104
+   "views": 1460154
   }
  }
 }
