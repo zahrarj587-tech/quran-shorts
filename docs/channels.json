@@ -1,151 +1,149 @@
 {
- "updated": "2027-01-01T06:59:09.857709Z",
+ "updated": "2027-01-01T17:28:28.967839Z",
  "channels": {
   "youtube_quran": {
-   "ok": false,
-   "at": "2026-12-31T23:39:06.454191Z",
+   "ok": true,
+   "at": "2027-01-01T17:28:28.967839Z",
    "url": "https://www.youtube.com/@AlMushaf-2",
-   "subs": 646,
+   "subs": 651,
    "subs_rounded": true,
-   "recent_views_total": 4634,
+   "recent_views_total": 5366,
    "recent_videos": [
+    {
+     "id": "a6Jlr5kO6V8",
+     "title": "آيات من سورة آلِ عِمۡرَانَ (193-194) بصوت محمد عبد الكريم #Shorts",
+     "date": "2027-01-01T16:17:48+00:00",
+     "views": 8
+    },
+    {
+     "id": "DCh8PhYrf7E",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 192 | القارئ محمود خليل الحصري #Shorts",
+     "date": "2027-01-01T13:47:44+00:00",
+     "views": 80
+    },
+    {
+     "id": "K79sfCH7NrQ",
+     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 191 | محمد الطبلاوي #Shorts",
+     "date": "2027-01-01T11:33:12+00:00",
+     "views": 176
+    },
+    {
+     "id": "i2d9fwFXcNw",
+     "title": "من سورة آلِ عِمۡرَانَ، الآيات 190 | القارئ محمد صديق المنشاوي #Shorts",
+     "date": "2027-01-01T03:59:51+00:00",
+     "views": 127
+    },
     {
      "id": "ZOr8d6rU8BI",
      "title": "سورة آلِ عِمۡرَانَ (188-189) | تلاوة بصوت ياسر الدوسري #Shorts",
      "date": "2026-12-31T18:03:41+00:00",
-     "views": 788
+     "views": 1213
     },
     {
      "id": "-mpkDaUIgmg",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 187 | إدريس أبكر #Shorts",
      "date": "2026-12-31T16:17:28+00:00",
-     "views": 252
+     "views": 448
     },
     {
      "id": "KvJYLpawfRc",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 186 | القارئ محمد صديق المنشاوي #Shorts",
      "date": "2026-12-31T14:32:48+00:00",
-     "views": 192
+     "views": 354
     },
     {
      "id": "uzVFO4PDCxI",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 185 | محمود خليل الحصري #Shorts",
      "date": "2026-12-31T13:19:10+00:00",
-     "views": 220
+     "views": 404
     },
     {
      "id": "NcjedYAmcG8",
      "title": "من سورة آلِ عِمۡرَانَ، الآيات 184 | القارئ إدريس أبكر #Shorts",
      "date": "2026-12-31T10:16:27+00:00",
-     "views": 334
+     "views": 470
     },
     {
      "id": "mKNJJqsEwfA",
      "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 183 | أحمد العجمي #Shorts",
      "date": "2026-12-31T04:33:36+00:00",
-     "views": 76
-    },
-    {
-     "id": "0mIxCV17RIk",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (181-182) بصوت ناصر القطامي #Shorts",
-     "date": "2026-12-30T17:47:16+00:00",
-     "views": 2
-    },
-    {
-     "id": "pKzHEHXU_Tw",
-     "title": "آيات من سورة آلِ عِمۡرَانَ (181-182) بصوت ناصر القطامي #Shorts",
-     "date": "2026-12-30T17:44:26+00:00",
-     "views": 47
-    },
-    {
-     "id": "utYI64FX5SI",
-     "title": "من سورة آلِ عِمۡرَانَ، الآيات 180 | القارئ محمد الطبلاوي #Shorts",
-     "date": "2026-12-30T15:42:32+00:00",
-     "views": 466
-    },
-    {
-     "id": "YOczdyzTT4w",
-     "title": "تلاوة خاشعة من سورة آلِ عِمۡرَانَ، الآيات 179 | فارس عباد #Shorts",
-     "date": "2026-12-30T13:03:16+00:00",
-     "views": 443
+     "views": 134
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "youtube_psych": {
-   "ok": false,
-   "at": "2026-12-31T23:39:06.454191Z",
+   "ok": true,
+   "at": "2027-01-01T17:28:28.967839Z",
    "url": "https://www.youtube.com/@BehaviorLab7",
    "subs": 21,
    "subs_rounded": true,
-   "recent_views_total": 229,
+   "recent_views_total": 378,
    "recent_videos": [
+    {
+     "id": "mxrRbSp9ucY",
+     "title": "The Sun Tzu Strategy #Shorts",
+     "date": "2027-01-01T07:57:34+00:00",
+     "views": 35
+    },
+    {
+     "id": "fFYy-TkpGcg",
+     "title": "weather and mood #Shorts",
+     "date": "2027-01-01T02:21:22+00:00",
+     "views": 2
+    },
     {
      "id": "QHEBwgnJMdA",
      "title": "The Lonely Path of Growth #Shorts",
      "date": "2026-12-31T23:02:50+00:00",
-     "views": 6
+     "views": 52
     },
     {
      "id": "qBwI15VQoTE",
      "title": "The Indifference Principle #Shorts",
      "date": "2026-12-31T21:16:52+00:00",
-     "views": 3
+     "views": 39
     },
     {
      "id": "3oicrcp9djA",
      "title": "The Dark Art of Negotiation #Shorts",
      "date": "2026-12-31T19:40:55+00:00",
-     "views": 6
+     "views": 43
     },
     {
      "id": "w0gqSjscHRU",
      "title": "handshake secret #Shorts",
      "date": "2026-12-31T07:47:23+00:00",
-     "views": 8
+     "views": 12
     },
     {
      "id": "XwR8famqHTc",
      "title": "The Hidden Agenda #Shorts",
      "date": "2026-12-31T02:05:04+00:00",
-     "views": 37
+     "views": 38
     },
     {
      "id": "L5HPUl-r-ak",
      "title": "The Empathy Trap #Shorts",
      "date": "2026-12-30T23:10:59+00:00",
-     "views": 16
+     "views": 19
     },
     {
      "id": "4HVts-h-MhE",
      "title": "The Alpha Presence #Shorts",
      "date": "2026-12-30T21:11:32+00:00",
-     "views": 49
+     "views": 55
     },
     {
      "id": "V-nDrebg0zU",
      "title": "The Strategic Silence #Shorts",
      "date": "2026-12-30T19:14:49+00:00",
      "views": 4
-    },
-    {
-     "id": "im8t54GrLG0",
-     "title": "The Proximity Principle #Shorts",
-     "date": "2026-12-30T07:44:58+00:00",
-     "views": 1
-    },
-    {
-     "id": "dz2bnuNEN_g",
-     "title": "The Voice of Authority #Shorts",
-     "date": "2026-12-30T02:22:52+00:00",
-     "views": 10
     }
-   ],
-   "error": "HTTPError"
+   ]
   },
   "facebook_quran": {
    "ok": true,
-   "at": "2027-01-01T06:59:09.857709Z",
+   "at": "2027-01-01T17:28:28.967839Z",
    "url": "https://www.facebook.com/share/1Gr4LVx27i/",
    "subs": 13,
    "likes": null
@@ -157,13 +155,13 @@
   },
   "tiktok": {
    "ok": true,
-   "at": "2027-01-01T06:59:09.857709Z",
+   "at": "2027-01-01T17:28:28.967839Z",
    "url": "https://www.tiktok.com/@r__elgamal",
-   "subs": 6402,
+   "subs": 6404,
    "likes": 44900,
    "videos": 144,
    "name": "رشاد الجمل",
-   "views": 1460554
+   "views": 1460628
   }
  }
 }
